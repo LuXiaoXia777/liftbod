@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "column_groups": [],
+    "column_widths": [
+      {
+        "cols": "A:A",
+        "type": "custom",
+        "width": 135
+      },
+      {
+        "cols": "B:B",
+        "type": "custom",
+        "width": 380
+      },
+      {
+        "cols": "C:C",
+        "type": "custom",
+        "width": 240
+      },
+      {
+        "cols": "D:D",
+        "type": "custom",
+        "width": 160
+      },
+      {
+        "cols": "E:E",
+        "type": "custom",
+        "width": 220
+      },
+      {
+        "cols": "F:F",
+        "type": "custom",
+        "width": 380
+      },
+      {
+        "cols": "G:G",
+        "type": "custom",
+        "width": 140
+      },
+      {
+        "cols": "H:T",
+        "type": "default",
+        "width": 105
+      }
+    ],
+    "hidden_columns": [],
+    "hidden_rows": [],
+    "merged_cells": [],
+    "range": "A1:T200",
+    "revision": 41,
+    "row_groups": [],
+    "row_heights": [
+      {
+        "rows": "1:200",
+        "type": "auto"
+      }
+    ],
+    "sheet_id": "dMbFst",
+    "sheet_name": "Hevy"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

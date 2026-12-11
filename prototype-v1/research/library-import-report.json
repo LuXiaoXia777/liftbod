@@ -1,0 +1,29 @@
+{
+  "source": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+  "readRows": 104,
+  "added": 100,
+  "existing": 12,
+  "total": 112,
+  "reused": [
+    {
+      "sourceName": "Barbell Bench Press",
+      "existingId": "bench",
+      "recordId": "reczz28gbP1YuGjw"
+    },
+    {
+      "sourceName": "Barbell Romanian Deadlift",
+      "existingId": "rdl",
+      "recordId": "reczz28gbP3ziJ5D"
+    },
+    {
+      "sourceName": "Barbell Squat",
+      "existingId": "squat",
+      "recordId": "reczz28gbP3zeDT5"
+    },
+    {
+      "sourceName": "Cable seated row",
+      "existingId": "row",
+      "recordId": "reczz28gbP3zjWFf"
+    }
+  ]
+}

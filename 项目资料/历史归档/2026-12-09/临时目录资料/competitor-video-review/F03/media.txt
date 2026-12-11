@@ -1,0 +1,60 @@
+### Result
+"{\"url\":\"https://www.tiktok.com/@fitbodapp/video/7638775088375958798\",\"videos\":[{\"duration\":21.366666,\"time\":8.2938,\"paused\":false,\"ready\":4,\"src\":\"blob:https://www.tiktok.com/a3e19ed0-f481-4c2a-8ccd-1483846a8d79\"},{\"duration\":10.215374,\"time\":0.133333,\"paused\":true,\"ready\":4,\"src\":\"blob:https://www.tiktok.com/2435fe10-a6a3-4777-9a20-a188e8a53121\"}],\"text\":\"TikTok\\n搜索\\n推荐\\nShop\\n探索\\n已关注\\n短剧\\n直播\\n上传\\n主页\\n更多\\n登录\\n公司\\n计划\\n条款和政策\\n© 2026 TikTok\\n获取金币\\n获取应用\\n\\nFitbod App\\n\\n· 5-12\\nWhere do you rank? 🥇Step right up and test your strength! 🎪Your lift vs.190M+ logged workouts. 🤔🔗 Visit: fitbod.me/strength-tester\\n\\n#fitnod\\n\\n \\n\\n#fitbodapp\\n\\n \\n\\n#fitbodstrengthtester\\n\\n \\n\\n#strengthtraining\\n\\n \\n\\n#fitness\\n\\n \\n\\n#powerlifting\\n\\n \\n\\n#fitnesscommunity\\n\\n更多\\n\\n查看翻译\\n\\n00:08 / 00:21\\n\\n15\\n1\\n11\\n3\\n\\nEL PROFESSOR 2.0\\n\\n· 3 天前\\nMusicians with bizarre stage names\\n\\n查看翻译\\n\\noriginal sound - EL PROFESSOR 2.0\\n\\n00:00 / 00:00\\n\\n437\\n13\\n103\\n22\\n评论\\n猜你喜欢\\nMusicians with bizarre stage names\\nEL PROFESSOR 2.0\\n437\\n·\\n3 天前\\nAbdul El-Sayed: “Whether your name is Donald, or whatever JD stands for, Habibi.” #michigan #abdulelsayed #democrat #midterms #unitedstates\\nForesight Media Group\\n60.5K\\n·\\n11-7\\n#fyp #viral #carmeet tuff bro this was so funny\\nN-nk\\n42.6K\\n·\\n11-27\\nDavid Benavidez embraces his partner after the Press Conference for his fight against Michael Cieslak. #DavidBenavidez #Boxing #JaiOpetaia\\njaimarcus.mcallister\\n15.9K\\n·\\n4 天前\\nКожен у нашій команді — професіонал своєї справи. І не лише в роботі з піддонами! 😎🔥 Хто вас здивував найбільше? #піддони #команда #виробництво #B2B #Одеса\\ng_pallets.ua\\n35K\\n·\\n3 天前\\nEl caso Erik Maund: el millonario que contrató sicarios por 750.000 dólares para asesinar a su amante Layla Love y a su novio Bill Lanway, después de que intentaran extorsionarlo por su infidelidad 💀 #truecrime #casosreales #casos\\nLazarus Misterios\\n40.2K\\n·\\n4 天前\\nWell I guess 13 more hours to go🥰🥳🥳#snucktoflorida #fypシ #foryoupage #oops\\nzeweenie🪶\\n509.4K\\n·\\n11-30\\nImagínate que por saber dibujar te lleves unos KINDER BUENO a tu casaaa!! Tú adivinarías el dibujo? ✍️🤠 #fyp #cine #peliculas\\nBalli\\n289.7K\\n·\\n11-11\\n滚动、使用 ↑ ↓ 键或点击右侧箭头浏览首页推荐。\\n知道了\"}"
+### Ran Playwright code
+```js
+await page.evaluate('() => (JSON.stringify({url:location.href,videos:Array.from(document.querySelectorAll("video")).map(v=>({duration:v.duration,time:v.currentTime,paused:v.paused,ready:v.readyState,src:v.currentSrc})),text:document.body.innerText.slice(-3000)}))');
+```
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+- 34: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=3)
+- 35: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 36: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 37: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=joinladder&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 38: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Boostcamp&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 39: [site:fitbod.me/blog/ - Google 搜索](https://www.google.com/search?q=site%3Afitbod.me%2Fblog%2F&sei=7ooWa_mCA_6ckPIP_IiLkQ8)
+- 40: [site:hevyapp.com workout - Google 搜索](https://www.google.com/search?q=site%3Ahevyapp.com+workout)
+- 41: [site:blog.joinladder.com - Google 搜索](https://www.google.com/search?q=site%3Ablog.joinladder.com)
+- 42: [site:boostcamp.app/blogs/ - Google 搜索](https://www.google.com/search?q=site%3Aboostcamp.app%2Fblogs%2F)
+- 43: [Stop copying someone else’s routine - start following your own with Fitbod - YouTube](https://www.youtube.com/shorts/hZBIFjbaaIw)
+- 44: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1324156818652081&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=1680675265485923)
+- 45: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1287937086852147&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=343527148842178)
+- 46: (current) [登录 | TikTok](https://www.tiktok.com/@fitbodapp/video/7638775088375958798)
+### Page
+- Page URL: https://www.tiktok.com/@fitbodapp/video/7638775088375958798
+- Page Title: 登录 | TikTok
+- Console: 14 errors, 42 warnings
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-08T03-02-45-319Z.log#L52-L101

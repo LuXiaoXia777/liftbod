@@ -1,0 +1,21 @@
+[TikTok] Extracting URL: https://www.tiktok.com/@joinladder/video/7566632802796555550
+[TikTok] 7566632802796555550: Downloading webpage
+[info] 7566632802796555550: Downloading 1 format(s): bytevc1_1080p_1045901-1
+[download] Destination: /tmp/competitor-video-review/L04/source.mp4
+
+[download]   0.0% of    8.83MiB at  340.39KiB/s ETA 00:36
+[download]   0.0% of    8.83MiB at  167.44KiB/s ETA 00:53
+[download]   0.1% of    8.83MiB at  347.65KiB/s ETA 00:25
+[download]   0.2% of    8.83MiB at  257.07KiB/s ETA 00:35
+[download]   0.3% of    8.83MiB at  181.39KiB/s ETA 00:49
+[download]   0.7% of    8.83MiB at  191.80KiB/s ETA 00:46
+[download]   1.4% of    8.83MiB at  268.32KiB/s ETA 00:33
+[download]   2.8% of    8.83MiB at  426.30KiB/s ETA 00:20
+[download]   5.7% of    8.83MiB at  678.16KiB/s ETA 00:12
+[download]  11.3% of    8.83MiB at    1.09MiB/s ETA 00:07
+[download]  22.7% of    8.83MiB at    1.85MiB/s ETA 00:03
+[download]  45.3% of    8.83MiB at    3.23MiB/s ETA 00:01
+[download]  90.6% of    8.83MiB at    5.69MiB/s ETA 00:00
+[download] 100.0% of    8.83MiB at    6.06MiB/s ETA 00:00
+[download] 100% of    8.83MiB in 00:00:02 at 3.94MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies

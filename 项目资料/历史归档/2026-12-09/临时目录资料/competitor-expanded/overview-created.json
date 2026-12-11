@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "column_count": 8,
+    "index": 0,
+    "revision": 44,
+    "row_count": 40,
+    "sheet_id": "i9UBDa"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

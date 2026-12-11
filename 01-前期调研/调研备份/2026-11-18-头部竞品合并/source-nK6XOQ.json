@@ -1,0 +1,1709 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "approx_char_count": 21432,
+    "has_more": false,
+    "ranges": [
+      {
+        "actual_range": "A1:K18",
+        "cells": [
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "logo"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 512,
+                  "image_name": "",
+                  "image_token": "K0SSbFH1woZoIUxEeCgc2NThnRg",
+                  "image_width": 512,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "名称"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "LADDER Strength Training Plans"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "点点链接"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://app.diandian.com/app/np2ugujvkqglmi7/ios?market=1\u0026country=24\u0026system=4\u0026id=1502936453",
+                  "text": "https://app.diandian.com/app/np2ugujvkqglmi7/ios?market=1\u0026country=24\u0026system=4\u0026id=1502936453",
+                  "type": "link"
+                }
+              ],
+              "value": "https://app.diandian.com/app/np2ugujvkqglmi7/ios?market=1\u0026country=24\u0026system=4\u0026id=1502936453"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "截图"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "RcnhbqhZ9okHxbx1sKBc1HEsnEf",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "PTX3bfZnzoI0O5xZ2iocilicndf",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "DqDMbUnXwoc4q6xzfCvcYeqHnH1",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "G1hQbGQp1oXhG5xEHsAc8tTrn8f",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "TdpibHXAxoidudx2yikcAQ6Xnvb",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "Rlj7b7S6Jo5TL1x8TvIcjwjFnlh",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "QGB1bhGXJoJsHNxEiCPcBYrwnOd",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "HygAb2AiooaiZAx9pmHc2wVVn6e",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "EWoBb4Qe4o33FUxOjf3c2NwVn9c",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 696,
+                  "image_name": "",
+                  "image_token": "Pc9bbBsuuoFQd3x5DTDcajfznVf",
+                  "image_width": 392,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "主要功能"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 按目标和训练偏好匹配教练团队，每周更新训练计划。\n2. 真人动作示范、耳机语音指导和训练计时。\n3. 记录每组重量、次数和训练笔记，查看进步。\n4. 团队聊天、教练答疑和队友互动。\n5. 饮食记录，支持Apple Watch、Spotify和Apple Music。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "功能说明"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 不同教练团队有各自风格，例如壶铃、传统力量、力量结合普拉提等，选择团队也就是选择一套训练方向。\n2. 首页按天展示课程；训练前能预览动作、组数、次数和器械，训练时跟随视频、语音及计时完成。\n3. 训练日志保留重量和次数，方便下一次参考，也能查看个人纪录和变化曲线。\n4. 团队页面提供聊天和教练内容，训练之外也能交流问题。\n5. 官方介绍已包含营养记录，训练和饮食可以放在同一产品里管理。\n以上依据官方介绍和截图整理，教练响应速度及实际跟练体验尚未实测。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "产品类型"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "训练类：教练团队带练与力量训练计划"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "目标人群"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "主要面向有运动意愿、愿意规律训练，但没时间自己安排课程的人。\n也适合已经练了一段时间，希望有教练持续带练、有人交流并能看到力量进步的用户。\n居家和健身房都能用，具体要看所选团队的器械要求和训练时长。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "产品定位"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "按教练和团队持续提供每周力量训练。与一次生成计划的工具相比，用户买的是有人持续安排、讲解和带着练的服务，不能只把它理解为课程库或AI计划。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "核心路径"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "从官方介绍和截图看：填写目标与偏好 → 匹配并选择教练团队 → 开始7天试用 → 查看本周计划 → 跟练并记录每组表现 → 与教练、队友交流 → 订阅后继续训练。\n试用期间可以体验不同团队，帮助用户找到适合的训练风格；实际问卷长度和订阅提示位置待实测。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "商业模式"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 官方当前Pro为29.99美元/月或179.99美元/年，提供7天无需付款信息的试用。\n2. 月付可用一个团队、每月换队两次；年付包含所有团队、更多换队和保存回放权益。实际购买渠道价格仍需截图。\n3. 续费依赖持续更新的教练内容和团队体验，这部分需要长期投入。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "订阅价格"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 官方当前Pro：29.99美元/月，179.99美元/年。\n2. 7天试用无需填写付款信息。\n3. 月付为一个团队、每月换队两次；年付包含所有团队等更多权益。\n4. 商店可能仍列出其他内购档位，当前账号能购买什么以实际页面为准。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "公开数据"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 下载量：\u003e1万。\n2. 下载量最多的国家：美国（83%）。\n3. 收入：\u003e100万美元。\n4. 收入最多的国家：美国（89%）。\n以上为点点页面展示的估算范围，保留原页面的“\u003e”和取整占比。\n\n截至2026年11月16日，美区App Store信息：\n1. 平均评分约4.95分，商店显示5.0分，共223,449个评分。\n2. 开发者：Ladder Technologies, Inc.。\n3. 版本：4.16.3；要求iOS 18.0或以上。\n4. 语言为英语，支持iPhone、iPad和Apple Watch。\n5. 活跃和留存数据暂未取得，评分数量不能替代用户规模。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "用户反馈"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 11月有用户在试用一周后购买年付，认可多个团队的训练选择。\n2. 11月12日有用户反映换动作后视频更新了，语音却仍讲原动作；另有登录问题。相关评论早于当前4.16.4版本，需复测。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "竞争优势"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 每周安排好训练，减少用户自己规划的工作。\n2. 教练讲解、团队和持续更新组合在一起，提供连续服务。\n3. 教练品牌和内容积累是优势，小团队不能只复制页面就获得同样价值。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "可借鉴方向"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 先提供一个人群、一个周期的清楚计划，验证用户是否愿意跟完。\n2. 动作替换后视频、语音、次数和记录要同步变化。\n3. 没有持续教练供给时，不应承诺完整复制其每周多团队服务。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "增长与留存"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 以教练和团队作为选择入口，内容与教练本身有传播价值；渠道贡献和获客成本尚未取得。\n2. 每周新计划和团队互动给用户回来训练的理由，需实测是否真正减轻坚持的负担。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你实测"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 第一轮优先体验7天试用：记录选队、第一节开始耗时，以及是否理解后续一周安排。\n2. 替换一个动作，核对语音、视频和记录是否一致；再检查新手暂停、休息和调难度。\n3. 比较月付、年付页面及换队限制，记录用户为哪项服务愿意持续付费。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ]
+        ],
+        "col_indices": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K"
+        ],
+        "range": "A1:K18",
+        "row_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "truncated": false
+      }
+    ],
+    "returned_cell_count": 198,
+    "revision": 321,
+    "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

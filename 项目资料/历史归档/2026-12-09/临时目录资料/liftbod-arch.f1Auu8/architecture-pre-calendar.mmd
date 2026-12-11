@@ -1,0 +1,14 @@
+flowchart TB
+    App["Liftbod<br/>首次引导／登录"]
+    App --- Training["训练 Tab"]
+    App --- Calendar["日历 Tab"]
+    App --- Stats["统计 Tab"]
+    Training --- TrainingFeatures["今天练什么<br/>官方力量计划<br/>我的计划<br/>未来训练安排<br/>动作库／设置入口"]
+    Calendar --- CalendarFeatures["已完成记录<br/>历史补录<br/>当日心得"]
+    Stats --- StatsFeatures["目标进展<br/>训练概览<br/>动作进步"]
+    classDef app fill:#205542,stroke:#205542,color:#ffffff,stroke-width:1px;
+    classDef tab fill:#eef6f1,stroke:#9bb5a6,color:#142923,stroke-width:1px;
+    classDef contents fill:#ffffff,stroke:#cad7d0,color:#142923,stroke-width:1px;
+    class App app;
+    class Training,Calendar,Stats tab;
+    class TrainingFeatures,CalendarFeatures,StatsFeatures contents;

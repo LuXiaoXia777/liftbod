@@ -1,0 +1,279 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: (current) [Hevy | Facebook](https://www.facebook.com/hevyapp/)
+### Page
+- Page URL: https://www.facebook.com/hevyapp/
+- Page Title: Hevy | Facebook
+- Console: 1 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - generic [aria-hidden]:
+          - button [disabled]
+        - button "Facebook" [ref=e12] [cursor=pointer]:
+          - img "Facebook" [ref=e13]
+      - generic [ref=e18]:
+        - textbox "邮箱或手机号" [ref=e21]
+        - textbox "密码" [ref=e24]
+        - button "登录" [ref=e27] [cursor=pointer]
+        - link "忘记账户了？" [ref=e34] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+  - main [ref=e41]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - link [ref=e54] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=1740771788053733&set=a.454897576641167
+        - generic [ref=e63]:
+          - button [ref=e66] [cursor=pointer]
+          - generic [ref=e75]:
+            - heading [level=1] [ref=e80]: Hevy
+            - generic [ref=e82]:
+              - link [ref=e83] [cursor=pointer]:
+                - /url: https://www.facebook.com/hevyapp/followers/
+                - strong [ref=e84]: 1.2 万
+                - text: 位粉丝
+              - text: •
+              - link [ref=e85] [cursor=pointer]:
+                - /url: https://www.facebook.com/hevyapp/following/
+                - text: 关注
+                - strong [ref=e86]: "0"
+                - text: 人
+      - generic [ref=e94]:
+        - tablist [ref=e102]:
+          - generic [ref=e104]:
+            - generic [ref=e105]: 展开
+            - tab [selected] [ref=e111] [cursor=pointer]:
+              - generic [ref=e112]: 帖子
+            - tab [ref=e115] [cursor=pointer]:
+              - generic [ref=e116]: 简介
+            - tab [ref=e119] [cursor=pointer]:
+              - generic [ref=e120]: Reels
+            - tab [ref=e123] [cursor=pointer]:
+              - generic [ref=e124]: 照片
+        - button [ref=e129] [cursor=pointer]
+    - generic [ref=e138]:
+      - generic [ref=e141]:
+        - generic [ref=e145]:
+          - heading [level=2] [ref=e154]:
+            - generic [ref=e155]: 个人资料
+          - generic [ref=e157]:
+            - generic [ref=e161]:
+              - text: The social app to get stronger Join +17Million people training Hevy ⬇️
+              - link [ref=e162] [cursor=pointer]:
+                - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fhevyapp.app.link%2Ffb&h=AUCgVsYIG1Lqg2s9et8eQYf7G8QEaiGQ-u6HSelX-Qd-_5Pv3cWCyD96ZsQ5syUbXzh_AE-LOJ19-ybfCxy5UUYKE127vXrdvDSDdfDQst4xmqYrpcVp09tRL9DiOIfYiZG-FL4MAd4amG2kMVgQ_CwCkA
+                - text: https://hevyapp.app.link/fb
+            - list [ref=e165]:
+              - button [ref=e173] [cursor=pointer]:
+                - generic [ref=e174]:
+                  - strong [ref=e175]: 公共主页
+                  - text: · 应用公共主页
+              - generic [ref=e179]:
+                - generic [ref=e180]: HEVY STUDIOS S.L.
+                - generic [ref=e182]: 是这个公共主页的负责人
+              - generic [ref=e184]: hello@hevyapp.com
+              - link [ref=e194] [cursor=pointer]:
+                - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.hevyapp.com%2F&h=AUBDs4fjOMDKVtlyxMb12LzhzziuilWE4PuNEqLQq6MGbp4nVjxrFk0Mqoo3GZ5hj6uh5wt9_6nCaEdUMsbt1nGFwXSC4wD9fe4Yd4wmZwMCTOh7jxRWuSlIf04kgnzZ7q2WeVZkxjkmhiCjGfCP5hg_iBM
+                - generic [ref=e195]: hevyapp.com
+              - link [ref=e201] [cursor=pointer]:
+                - /url: https://www.facebook.com/hevyapp/reviews
+                - generic [ref=e204]:
+                  - text: 94% 推荐（13 条点评）
+                  - button [ref=e205]
+        - generic [ref=e211]:
+          - generic [ref=e218]:
+            - heading [level=2] [ref=e220]:
+              - link [ref=e223] [cursor=pointer]:
+                - /url: https://www.facebook.com/hevyapp/photos
+                - text: 照片
+            - link [ref=e228] [cursor=pointer]:
+              - /url: https://www.facebook.com/hevyapp/photos
+              - generic [ref=e229]: 查看所有照片
+          - generic [ref=e233]:
+            - link [aria-hidden] [ref=e236] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750503355861&set=pb.100063627848162.-2207520000
+            - link [aria-hidden] [ref=e242] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750500022528&set=pb.100063627848162.-2207520000
+            - link [aria-hidden] [ref=e248] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750496689195&set=pb.100063627848162.-2207520000
+            - link [aria-hidden] [ref=e254] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750493355862&set=pb.100063627848162.-2207520000
+            - link [aria-hidden] [ref=e260] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750490022529&set=pb.100063627848162.-2207520000
+            - link [aria-hidden] [ref=e266] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750486689196&set=pb.100063627848162.-2207520000
+            - link [aria-hidden] [ref=e272] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750483355863&set=pb.100063627848162.-2207520000
+            - link [aria-hidden] [ref=e278] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750480022530&set=pb.100063627848162.-2207520000
+            - link [aria-hidden] [ref=e284] [cursor=pointer]:
+              - /url: /photo/?fbid=1787750476689197&set=pb.100063627848162.-2207520000
+        - contentinfo [ref=e288]:
+          - list [ref=e290]:
+            - listitem [ref=e291]:
+              - link [ref=e292] [cursor=pointer]:
+                - /url: /privacy/policy/?entry_point=comet_dropdown
+                - text: 隐私政策
+              - generic [ref=e293]: ·
+            - listitem [ref=e295]:
+              - link [ref=e296] [cursor=pointer]:
+                - /url: /policies?ref=pf
+                - text: 服务条款
+              - generic [ref=e297]: ·
+            - listitem [ref=e299]:
+              - link [ref=e300] [cursor=pointer]:
+                - /url: /business/
+                - text: 广告
+              - generic [ref=e301]: ·
+            - listitem [ref=e303]:
+              - link [ref=e304] [cursor=pointer]:
+                - /url: /help/568137493302217
+                - generic [ref=e305]: Ad Choices
+              - generic [ref=e310]: ·
+            - listitem [ref=e312]:
+              - link [ref=e313] [cursor=pointer]:
+                - /url: /policies/cookies/
+                - text: Cookie
+              - generic [ref=e314]: ·
+            - listitem [ref=e316]:
+              - button [ref=e317] [cursor=pointer]: 更多
+      - generic [ref=e319]:
+        - article [ref=e326]:
+          - generic [ref=e334]:
+            - generic [ref=e336]:
+              - link [ref=e340] [cursor=pointer]:
+                - /url: /stories/103539115110350/UzpfSVNDOjExMzc5MTgwMzU4MTM5MDc=/?view_single=false&__cft__[0]=AZi7nWRwOaM_mc4mzUdDBzDKQ00MbAmzChcxiLrBEjEKh5KmWm7YieIv6X8rJFR-GlxgTi9JR5OpeWaoG78uBmC-UTOyahG4UkVp_Db__QRmHKmiwgG6pZb-YlbMD4-9YTleJYurb0ZmmgwTnx26Br5lNuCitushNbxmJXasjnH5GYIf58UpxeZpE0W2KLHEuBG6G8Q&__tn__=%3C%3C%2CP-R
+              - generic [ref=e348]:
+                - heading [level=2] [ref=e352]:
+                  - link [ref=e358] [cursor=pointer]:
+                    - /url: https://www.facebook.com/hevyapp?__cft__[0]=AZi7nWRwOaM_mc4mzUdDBzDKQ00MbAmzChcxiLrBEjEKh5KmWm7YieIv6X8rJFR-GlxgTi9JR5OpeWaoG78uBmC-UTOyahG4UkVp_Db__QRmHKmiwgG6pZb-YlbMD4-9YTleJYurb0ZmmgwTnx26Br5lNuCitushNbxmJXasjnH5GYIf58UpxeZpE0W2KLHEuBG6G8Q&__tn__=-UC%2CP-R
+                    - generic [ref=e359]: Hevy
+                - generic [ref=e362]:
+                  - generic [ref=e365]:
+                    - generic [aria-hidden] [ref=e366]: 1天，1 天前
+                    - generic [aria-hidden] [ref=e367]: 2026年12月6日周日02:00
+                    - link [ref=e368] [cursor=pointer]:
+                      - /url: https://www.facebook.com/reel/1464936928440997/?__cft__[0]=AZi7nWRwOaM_mc4mzUdDBzDKQ00MbAmzChcxiLrBEjEKh5KmWm7YieIv6X8rJFR-GlxgTi9JR5OpeWaoG78uBmC-UTOyahG4UkVp_Db__QRmHKmiwgG6pZb-YlbMD4-9YTleJYurb0ZmmgwTnx26Br5lNuCitushNbxmJXasjnH5GYIf58UpxeZpE0W2KLHEuBG6G8Q&__tn__=%2CO%2CP-R
+                      - text: 1天
+                  - generic [ref=e369]: ·
+            - generic [ref=e381]:
+              - generic [ref=e382]: Tag a person who motivates you You can also support each other on @hevyapp
+              - group [ref=e419]:
+                - button [ref=e425] [cursor=pointer]
+                - generic [ref=e427]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - button
+                    - generic: 0:00 / 0:00
+                  - generic:
+                    - generic:
+                      - slider
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link:
+                            - /url: https://www.facebook.com/reel/1464936928440997/?__cft__[0]=AZi7nWRwOaM_mc4mzUdDBzDKQ00MbAmzChcxiLrBEjEKh5KmWm7YieIv6X8rJFR-GlxgTi9JR5OpeWaoG78uBmC-UTOyahG4UkVp_Db__QRmHKmiwgG6pZb-YlbMD4-9YTleJYurb0ZmmgwTnx26Br5lNuCitushNbxmJXasjnH5GYIf58UpxeZpE0W2KLHEuBG6G8Q&__tn__=%2B%3FFH-R
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - slider
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button
+            - generic [ref=e430]:
+              - generic [ref=e432]:
+                - button [ref=e438] [cursor=pointer]:
+                  - generic [ref=e439]: "1"
+                - generic [ref=e445]:
+                  - button [ref=e447] [cursor=pointer]:
+                    - generic [ref=e448]: 表示心动
+                  - button [ref=e454] [cursor=pointer]:
+                    - generic [ref=e455]: 评论
+              - article [ref=e464]:
+                - link [aria-hidden] [ref=e468] [cursor=pointer]:
+                  - /url: https://www.facebook.com/people/LiftSync/61596896765023/?comment_id=Y29tbWVudDoxNzkwNDA0Nzg2NDIzNzY2XzE0Njk2Mzk0OTgwNjk2ODY%3D&__cft__[0]=AZi7nWRwOaM_mc4mzUdDBzDKQ00MbAmzChcxiLrBEjEKh5KmWm7YieIv6X8rJFR-GlxgTi9JR5OpeWaoG78uBmC-UTOyahG4UkVp_Db__QRmHKmiwgG6pZb-YlbMD4-9YTleJYurb0ZmmgwTnx26Br5lNuCitushNbxmJXasjnH5GYIf58UpxeZpE0W2KLHEuBG6G8Q&__tn__=R-R
+                - generic [ref=e474]:
+                  - generic [ref=e478]:
+                    - link [ref=e481] [cursor=pointer]:
+                      - /url: https://www.facebook.com/people/LiftSync/61596896765023/?comment_id=Y29tbWVudDoxNzkwNDA0Nzg2NDIzNzY2XzE0Njk2Mzk0OTgwNjk2ODY%3D&__cft__[0]=AZi7nWRwOaM_mc4mzUdDBzDKQ00MbAmzChcxiLrBEjEKh5KmWm7YieIv6X8rJFR-GlxgTi9JR5OpeWaoG78uBmC-UTOyahG4UkVp_Db__QRmHKmiwgG6pZb-YlbMD4-9YTleJYurb0ZmmgwTnx26Br5lNuCitushNbxmJXasjnH5GYIf58UpxeZpE0W2KLHEuBG6G8Q&__tn__=R-R
+                      - generic [ref=e482]: LiftSync
+                    - generic [ref=e484]: For most people it's one training partner who kept saying see you at 6. Best program there is.
+                  - list [ref=e489]:
+                    - listitem [ref=e490]:
+                      - link [ref=e493] [cursor=pointer]:
+                        - /url: https://www.facebook.com/reel/1464936928440997/?comment_id=1469639498069686&__cft__[0]=AZi7nWRwOaM_mc4mzUdDBzDKQ00MbAmzChcxiLrBEjEKh5KmWm7YieIv6X8rJFR-GlxgTi9JR5OpeWaoG78uBmC-UTOyahG4UkVp_Db__QRmHKmiwgG6pZb-YlbMD4-9YTleJYurb0ZmmgwTnx26Br5lNuCitushNbxmJXasjnH5GYIf58UpxeZpE0W2KLHEuBG6G8Q&__tn__=R-R
+                        - text: 22小时
+        - generic [ref=e495]:
+          - article [ref=e496]:
+            - status [ref=e497]
+          - article [ref=e510]:
+            - status [ref=e511]
+  - dialog [ref=e532]:
+    - button "关闭" [ref=e534] [cursor=pointer]
+    - generic [ref=e540]:
+      - generic [ref=e541]:
+        - generic [ref=e549]: 查看Hevy的更多内容
+        - generic [ref=e556]:
+          - generic: 邮箱或电话号码
+          - textbox "邮箱或电话号码" [active] [ref=e557]
+        - generic [ref=e562]:
+          - generic: 密码
+          - textbox "密码" [ref=e563]
+        - button "登录 Facebook" [ref=e565] [cursor=pointer]:
+          - generic [ref=e566]: 登录
+        - link "忘记密码了？" [ref=e570] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+        - generic [ref=e572]: 或
+        - button "创建新账户" [ref=e581] [cursor=pointer]
+      - generic [ref=e587]:
+        - img "用于通过手机登录的二维码" [ref=e589]
+        - generic [ref=e591]: 用手机相机扫描二维码，然后输入此验证码来登录。
+        - generic [ref=e593]: JQE-JZP-SGBB
+```

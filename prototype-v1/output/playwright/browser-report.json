@@ -1,0 +1,126 @@
+{
+  "browser": "157.0.8103.79",
+  "runDate": "2026-11-20",
+  "results": [
+    {
+      "name": "A01 complete official program → first login → save → calendar",
+      "status": "PASS"
+    },
+    {
+      "name": "A01 partial official workout saves without check-in",
+      "status": "PASS"
+    },
+    {
+      "name": "A02 profile and subscription do not reorder official list",
+      "status": "PASS"
+    },
+    {
+      "name": "A03 12-plan limit preserves attempted name and selected movements",
+      "status": "PASS"
+    },
+    {
+      "name": "A04/A05 library creates plan directly and cancellation retains selection",
+      "status": "PASS"
+    },
+    {
+      "name": "A06/A25 draft persists inputs and completion across file reload",
+      "status": "PASS"
+    },
+    {
+      "name": "A07 pending skip and draft discard do not delete templates",
+      "status": "PASS"
+    },
+    {
+      "name": "A08 invalid input cannot complete; rest starts and undo removes completion",
+      "status": "PASS"
+    },
+    {
+      "name": "A09 paywall cancel and success return to the original program",
+      "status": "PASS"
+    },
+    {
+      "name": "A10 expiry disables set entry but permits save",
+      "status": "PASS"
+    },
+    {
+      "name": "A11 save failure and retry create exactly one history record",
+      "status": "PASS"
+    },
+    {
+      "name": "A12 private note edits without altering completed sets",
+      "status": "PASS"
+    },
+    {
+      "name": "A13 deleting one of same-day records keeps remaining day",
+      "status": "PASS"
+    },
+    {
+      "name": "A14/A15 neutral muscle map remains unchanged across period filters",
+      "status": "PASS"
+    },
+    {
+      "name": "A15 units change display without modifying recorded kilograms",
+      "status": "PASS"
+    },
+    {
+      "name": "A16 deleting personal template keeps draft and history snapshots",
+      "status": "PASS"
+    },
+    {
+      "name": "A22 new personal exercise starts with five empty sets",
+      "status": "PASS"
+    },
+    {
+      "name": "A23 recent three sets retain per-set values but no completion",
+      "status": "PASS"
+    },
+    {
+      "name": "A24 adding a sixth set preserves earlier values and completion",
+      "status": "PASS"
+    },
+    {
+      "name": "A26 different targets and program calendars are independent",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra tutorial genuinely pauses and resumes local animation",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra manual history validation and save update calendar",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra first login cancellation retains draft and no history",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra phone-sized view keeps core controls in viewport",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra editor selection creates directly with no parameter form",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra replacing unfinished movement keeps completed work and template",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra onboarding answers resume at same question after refresh",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra paywall cancellation restores detail scroll position",
+      "status": "PASS"
+    },
+    {
+      "name": "Extra mobile demo purchase and reset controls remain usable",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "passed": 29,
+  "total": 29
+}

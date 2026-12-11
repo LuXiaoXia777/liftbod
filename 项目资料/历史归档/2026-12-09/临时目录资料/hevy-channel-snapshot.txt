@@ -1,0 +1,218 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: (current) [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+### Page
+- Page URL: https://www.youtube.com/@hevyapp
+- Page Title: Hevy - YouTube
+- Console: 3 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e23] [cursor=pointer]
+      - generic [ref=e27]:
+        - search [ref=e28]:
+          - generic [ref=e30]:
+            - combobox "搜索" [ref=e33]
+            - button "Search" [ref=e34] [cursor=pointer]
+        - generic [ref=e39]:
+          - button "通过语音搜索内容" [ref=e41] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e46]:
+        - button "设置" [ref=e51] [cursor=pointer]
+        - link "登录" [ref=e55] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540hevyapp&hl=zh-CN&ec=65620
+  - navigation [ref=e59]:
+    - generic [ref=e425]:
+      - link "首页" [ref=e427] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e433] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e439] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e445] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e60]:
+    - main [ref=e61]:
+      - generic [ref=e68]:
+        - generic [ref=e85]:
+          - heading "Hevy，已验证" [level=1] [ref=e87]:
+            - generic [ref=e88]: Hevy
+          - generic [ref=e92]:
+            - group [ref=e93]:
+              - generic [ref=e94]: "@hevyapp"
+            - generic [aria-hidden] [ref=e95]: •
+            - group [ref=e96]:
+              - generic "4,890位订阅者" [ref=e97]: 4890位订阅者
+              - generic [aria-hidden] [ref=e98]: •
+              - generic [ref=e99]: 48 个视频
+          - generic [ref=e101] [cursor=pointer]:
+            - generic [ref=e102]: Welcome! Hevy is a free social workout tracker that lets athletes log their workouts, analyze progress and be part of a community of +17M athletes. Get it on iOS and Android for free!
+            - button "说明。Welcome! Hevy is a free social workout tracker that lets ath…点按即可了解详情。" [ref=e103]:
+              - generic [ref=e104]: …更多
+          - generic [ref=e105]:
+            - link "hevyapp.com" [ref=e110] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IYTBkR2JvaVJPcWI5TUNRVFYyTlYyY3xBQnJ0NjluczBYUnRGQ2pSTVZLVzB1VTg1WkFiWVBqWGdRSW1pR1BteFlFY1F2SmprVTd6ODcyaFNOaURxT0xlaFZhRXZoa3NhaGRfTkpJMEdFT0tyMk5vcVAtMkZ1NGRucGFN&q=https%3A%2F%2Fwww.hevyapp.com%2F
+            - button "和另外 4 个链接" [ref=e115] [cursor=pointer]
+          - button "订阅" [ref=e119] [cursor=pointer]
+        - tablist [ref=e126]:
+          - tablist [ref=e130]:
+            - tab "首页" [selected] [ref=e131] [cursor=pointer]
+            - tab "视频" [ref=e133] [cursor=pointer]
+            - tab "Shorts" [ref=e135] [cursor=pointer]
+            - tab "播放列表" [ref=e137] [cursor=pointer]
+            - button "搜索" [ref=e142] [cursor=pointer]
+      - generic [ref=e151]:
+        - generic [ref=e155]:
+          - heading [level=2] [ref=e158]:
+            - link "视频" [ref=e161] [cursor=pointer]:
+              - /url: /@hevyapp/videos?view=0&sort=dd&shelf_id=2
+          - generic [ref=e167]:
+            - generic [ref=e169] [cursor=pointer]:
+              - link [aria-hidden] [ref=e170]:
+                - /url: /watch?v=zjCawAdEvhY
+                - img [ref=e176]:
+                  - generic [aria-hidden] [ref=e177]: 5:44
+              - generic [ref=e179]:
+                - generic [ref=e180]:
+                  - heading [level=3] [ref=e181]:
+                    - link "The Most Requested Hevy Feature Is Finally Here (+ 5 More Updates) | Product Updates 5分钟44秒钟" [ref=e182]:
+                      - /url: /watch?v=zjCawAdEvhY
+                      - text: The Most Requested Hevy Feature Is Finally Here (+ 5 More Updates) | Product Updates
+                  - group [ref=e185]:
+                    - generic "10万次观看" [ref=e187]: 10万
+                    - generic "1个月前" [ref=e188]
+                - button "其他操作" [ref=e191]
+            - generic [ref=e196] [cursor=pointer]:
+              - link [aria-hidden] [ref=e197]:
+                - /url: /watch?v=fGu5KnGDBZg
+                - img [ref=e203]:
+                  - generic [aria-hidden] [ref=e204]: 0:20
+              - generic [ref=e206]:
+                - generic [ref=e207]:
+                  - heading [level=3] [ref=e208]:
+                    - link "Don’t let the Gym Overwhelm You - Hevy Trainer 20秒钟" [ref=e209]:
+                      - /url: /watch?v=fGu5KnGDBZg
+                      - text: Don’t let the Gym Overwhelm You - Hevy Trainer
+                  - group [ref=e212]:
+                    - generic "1,651次观看" [ref=e214]: "1651"
+                    - generic "7个月前" [ref=e215]
+                - button "其他操作" [ref=e218]
+            - generic [ref=e223] [cursor=pointer]:
+              - link [aria-hidden] [ref=e224]:
+                - /url: /watch?v=DcGawOfDqk4
+                - img [ref=e230]:
+                  - generic [aria-hidden] [ref=e231]: 1:54
+              - generic [ref=e233]:
+                - generic [ref=e234]:
+                  - heading [level=3] [ref=e235]:
+                    - 'link "Hevy Trainer: Your Personalized Workout Coach for Strength & Muscle 1分钟54秒钟" [ref=e236]':
+                      - /url: /watch?v=DcGawOfDqk4
+                      - text: "Hevy Trainer: Your Personalized Workout Coach for Strength & Muscle"
+                  - group [ref=e239]:
+                    - generic "1.2万次观看" [ref=e241]: 1.2万
+                    - generic "8个月前" [ref=e242]
+                - button "其他操作" [ref=e245]
+        - generic [ref=e251]:
+          - generic [ref=e252]:
+            - heading "Shorts" [level=2] [ref=e256]
+            - button "其他操作" [ref=e262] [cursor=pointer]
+          - generic [ref=e265]:
+            - generic [ref=e268]:
+              - generic [ref=e270]:
+                - link [aria-hidden] [ref=e271] [cursor=pointer]:
+                  - /url: /shorts/DwJPm6MAB-E
+                - generic [ref=e275] [cursor=pointer]:
+                  - generic [ref=e276]:
+                    - heading [level=3] [ref=e277]:
+                      - link "The Fastest Way to Track your Workouts" [ref=e278]:
+                        - /url: /shorts/DwJPm6MAB-E
+                    - generic [aria-hidden] [ref=e279]: 1601次观看
+                  - button "其他操作" [ref=e281]
+              - generic [ref=e286]:
+                - link [aria-hidden] [ref=e287] [cursor=pointer]:
+                  - /url: /shorts/7YBvZWnq8fc
+                - generic [ref=e291] [cursor=pointer]:
+                  - generic [ref=e292]:
+                    - heading [level=3] [ref=e293]:
+                      - link "Hevy Trainer is now live and included in Hevy Pro" [ref=e294]:
+                        - /url: /shorts/7YBvZWnq8fc
+                    - generic [aria-hidden] [ref=e295]: 4729次观看
+                  - button "其他操作" [ref=e297]
+              - generic [ref=e302]:
+                - link [aria-hidden] [ref=e303] [cursor=pointer]:
+                  - /url: /shorts/pgQTVp6Gu0Q
+                - generic [ref=e307] [cursor=pointer]:
+                  - generic [ref=e308]:
+                    - heading [level=3] [ref=e309]:
+                      - link "Are yoh working your biceps properly? :thinking_face:#hevyapp" [ref=e310]:
+                        - /url: /shorts/pgQTVp6Gu0Q
+                    - generic [aria-hidden] [ref=e311]: 4035次观看
+                  - button "其他操作" [ref=e313]
+              - generic [ref=e318]:
+                - link [aria-hidden] [ref=e319] [cursor=pointer]:
+                  - /url: /shorts/waz0ULyoaz0
+                - generic [ref=e323] [cursor=pointer]:
+                  - generic [ref=e324]:
+                    - heading [level=3] [ref=e325]:
+                      - 'link "On the road to 315! How long will it take? 🤔 #hevyapp #benchpress" [ref=e326]':
+                        - /url: /shorts/waz0ULyoaz0
+                    - generic [aria-hidden] [ref=e327]: 6528次观看
+                  - button "其他操作" [ref=e329]
+              - generic [ref=e334]:
+                - link [aria-hidden] [ref=e335] [cursor=pointer]:
+                  - /url: /shorts/QAh3uLH5Mpk
+                - generic [ref=e339] [cursor=pointer]:
+                  - generic [ref=e340]:
+                    - heading [level=3] [ref=e341]:
+                      - 'link "Life hack to getting jacked #hevyapp" [ref=e342]':
+                        - /url: /shorts/QAh3uLH5Mpk
+                    - generic [aria-hidden] [ref=e343]: 9006次观看
+                  - button "其他操作" [ref=e345]
+              - generic [ref=e350]:
+                - link [aria-hidden] [ref=e351] [cursor=pointer]:
+                  - /url: /shorts/m8XL9S8mtH8
+                - generic [ref=e355] [cursor=pointer]:
+                  - generic [ref=e356]:
+                    - heading [level=3] [ref=e357]:
+                      - link "What do you love about Hevy?" [ref=e358]:
+                        - /url: /shorts/m8XL9S8mtH8
+                    - generic [aria-hidden] [ref=e359]: 21万次观看
+                  - button "其他操作" [ref=e361]
+            - button "下一批" [ref=e367] [cursor=pointer]
+        - generic [ref=e374]:
+          - heading [level=2] [ref=e377]:
+            - link "播放列表" [ref=e380] [cursor=pointer]:
+              - /url: /@hevyapp/playlists?view=1&sort=dd&shelf_id=5
+          - generic [ref=e388] [cursor=pointer]:
+            - link [aria-hidden] [ref=e389]:
+              - /url: /watch?v=DwJPm6MAB-E&list=PL3GK18dLu2zJtRNELiILuEHZlMSnUOFT1
+              - generic [ref=e391]: 3 个视频
+            - generic [ref=e403]:
+              - generic [ref=e404]:
+                - heading [level=3] [ref=e405]:
+                  - link "New Product Features" [ref=e406]:
+                    - /url: /watch?v=DwJPm6MAB-E&list=PL3GK18dLu2zJtRNELiILuEHZlMSnUOFT1
+                - generic [ref=e408]:
+                  - group [ref=e409]:
+                    - link "播放列表" [ref=e412]:
+                      - /url: /@hevyapp
+                  - group [ref=e413]:
+                    - link "查看完整播放列表" [ref=e416]:
+                      - /url: /playlist?list=PL3GK18dLu2zJtRNELiILuEHZlMSnUOFT1
+              - button "其他操作" [ref=e419]
+    - text: •
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T09-50-01-841Z.log#L4-L5

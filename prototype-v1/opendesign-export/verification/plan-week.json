@@ -1,0 +1,9 @@
+{
+  "passed": [
+    "single week row",
+    "week navigation",
+    "3 times 5 summary",
+    "start opens training with matching groups"
+  ],
+  "errors": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用 App 原型交付"
+  short_description: "从 PRD 构建全页面高保真交互原型与离线交付包"
+  default_prompt: "使用 $build-complete-app-prototype 根据我的 PRD 设计完整 App 原型，并交付全页面图、离线交互文件和源码。"

@@ -1,0 +1,367 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: (current) [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+### Page
+- Page URL: https://www.tiktok.com/@hevyapp
+- Page Title: Hevy (@hevyapp) | TikTok
+- Console: 11 errors, 30 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - region "Notifications alt+T"
+  - generic [ref=e3]:
+    - generic [ref=e114]:
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - link "前往 TikTok【推荐】页" [ref=e118] [cursor=pointer]:
+            - /url: /
+            - strong: TikTok
+          - button "收起侧边栏" [ref=e123] [cursor=pointer]
+        - searchbox "搜索" [ref=e128] [cursor=pointer]
+      - generic [ref=e135]:
+        - generic [ref=e136]:
+          - link [ref=e138] [cursor=pointer]:
+            - /url: /
+            - listitem "推荐" [ref=e139]
+          - link [ref=e147] [cursor=pointer]:
+            - /url: https://shop.tiktok.com/us
+            - listitem "Shop" [ref=e148]
+          - link [ref=e156] [cursor=pointer]:
+            - /url: /explore
+            - listitem "探索" [ref=e157]
+          - link [ref=e166] [cursor=pointer]:
+            - /url: /following
+            - listitem "已关注" [ref=e167]
+          - link [ref=e176] [cursor=pointer]:
+            - /url: /shortdrama
+            - listitem "短剧" [ref=e177]
+          - link [ref=e187] [cursor=pointer]:
+            - /url: /live
+            - listitem "直播" [ref=e188]
+          - link [ref=e198] [cursor=pointer]:
+            - /url: /tiktokstudio/upload?from=webapp&tab=video
+            - listitem "上传" [ref=e199]
+          - link [ref=e208] [cursor=pointer]:
+            - /url: /@
+            - listitem "主页" [ref=e209]
+          - listitem "更多" [ref=e217] [cursor=pointer]
+        - button "登录" [ref=e228] [cursor=pointer]
+        - generic [ref=e232]:
+          - heading "公司" [level=4] [ref=e233] [cursor=pointer]
+          - heading "计划" [level=4] [ref=e234] [cursor=pointer]
+          - heading "条款和政策" [level=4] [ref=e235] [cursor=pointer]
+          - generic [ref=e236]: © 2026 TikTok
+      - generic [ref=e238]:
+        - button "获取金币" [ref=e241] [cursor=pointer]
+        - button "获取应用" [ref=e259] [cursor=pointer]
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - generic [ref=e44]:
+                - heading "Hevy" [level=1] [ref=e46]
+                - heading "hevyapp" [level=2] [ref=e48]
+              - heading "94 已关注 27.1K 粉丝 723.8K 赞" [level=3] [ref=e49]:
+                - generic [ref=e50] [cursor=pointer]:
+                  - strong [ref=e51]: "94"
+                  - generic [ref=e52]: 已关注
+                - generic [ref=e53] [cursor=pointer]:
+                  - strong [ref=e54]: 27.1K
+                  - generic [ref=e55]: 粉丝
+                - generic [ref=e56]:
+                  - strong [ref=e57]: 723.8K
+                  - generic [ref=e58]: 赞
+            - generic [ref=e268]:
+              - button "关注 Hevy" [ref=e270] [cursor=pointer]:
+                - generic [ref=e271]: 关注
+              - link [ref=e275] [cursor=pointer]:
+                - /url: /@hevyapp
+                - button "消息" [ref=e277]
+              - button "Suggested accounts" [ref=e283] [cursor=pointer]
+              - button "分享" [ref=e290] [cursor=pointer]
+              - button "操作" [ref=e297] [cursor=pointer]
+            - generic [ref=e64]:
+              - heading "The social app to get stronger Join +18 Million people training Hevy ⬇️" [level=2] [ref=e65]
+              - link "hevy.go.link/jointhecommunity" [ref=e67] [cursor=pointer]:
+                - /url: https://www.tiktok.com/link/v2?aid=1988&lang=zh-Hans&scene=bio_url&target=https%3A%2F%2Fhevy.go.link%2Fjointhecommunity
+          - generic:
+            - button "操作"
+        - generic [ref=e303]:
+          - generic [ref=e304]:
+            - paragraph [ref=e306] [cursor=pointer]: 推荐账号
+            - button "View All" [ref=e309] [cursor=pointer]:
+              - paragraph [ref=e310]: 查看全部
+          - generic [ref=e311]:
+            - generic [ref=e312]:
+              - link [ref=e313] [cursor=pointer]:
+                - /url: /@rauwalejandro
+                - img "Avatar for rauwalejandro" [ref=e315]
+              - generic [ref=e317]:
+                - link [ref=e319] [cursor=pointer]:
+                  - /url: /@rauwalejandro
+                  - paragraph [ref=e321]: rauwalejandro
+                - paragraph [ref=e328] [cursor=pointer]: 18.9M 位粉丝
+              - button "关注 rauwalejandro" [ref=e331] [cursor=pointer]:
+                - generic [ref=e332]: 关注
+            - generic [ref=e336]:
+              - link [ref=e337] [cursor=pointer]:
+                - /url: /@lalalalisa_m
+                - img "Avatar for lalalalisa_m" [ref=e339]
+              - generic [ref=e341]:
+                - link [ref=e343] [cursor=pointer]:
+                  - /url: /@lalalalisa_m
+                  - paragraph [ref=e345]: LISA
+                - paragraph [ref=e352] [cursor=pointer]: 30.1M 位粉丝
+              - button "关注 LISA" [ref=e355] [cursor=pointer]:
+                - generic [ref=e356]: 关注
+            - generic [ref=e360]:
+              - link [ref=e361] [cursor=pointer]:
+                - /url: /@dojacat
+                - img "Avatar for dojacat" [ref=e363]
+              - generic [ref=e365]:
+                - link [ref=e367] [cursor=pointer]:
+                  - /url: /@dojacat
+                  - paragraph [ref=e369]: Doja Cat
+                - paragraph [ref=e376] [cursor=pointer]: 29.8M 位粉丝
+              - button "关注 Doja Cat" [ref=e379] [cursor=pointer]:
+                - generic [ref=e380]: 关注
+            - generic [ref=e384]:
+              - link [ref=e385] [cursor=pointer]:
+                - /url: /@theweeknd
+                - img "Avatar for theweeknd" [ref=e387]
+              - generic [ref=e389]:
+                - link [ref=e391] [cursor=pointer]:
+                  - /url: /@theweeknd
+                  - paragraph [ref=e393]: The Weeknd
+                - paragraph [ref=e400] [cursor=pointer]: 11.6M 位粉丝
+              - button "关注 The Weeknd" [ref=e403] [cursor=pointer]:
+                - generic [ref=e404]: 关注
+            - generic [ref=e408]:
+              - link [ref=e409] [cursor=pointer]:
+                - /url: /@therock
+                - img "Avatar for therock" [ref=e411]
+              - generic [ref=e413]:
+                - link [ref=e415] [cursor=pointer]:
+                  - /url: /@therock
+                  - paragraph [ref=e417]: The Rock
+                - paragraph [ref=e424] [cursor=pointer]: 80.3M 位粉丝
+              - button "关注 The Rock" [ref=e427] [cursor=pointer]:
+                - generic [ref=e428]: 关注
+            - generic [ref=e432]:
+              - link [ref=e433] [cursor=pointer]:
+                - /url: /@jennierubyjane
+                - img "Avatar for jennierubyjane" [ref=e435]
+              - generic [ref=e437]:
+                - link [ref=e439] [cursor=pointer]:
+                  - /url: /@jennierubyjane
+                  - paragraph [ref=e441]: JENNIE
+                - paragraph [ref=e448] [cursor=pointer]: 26.6M 位粉丝
+              - button "关注 JENNIE" [ref=e451] [cursor=pointer]:
+                - generic [ref=e452]: 关注
+            - generic [ref=e456]:
+              - link [ref=e457] [cursor=pointer]:
+                - /url: /@rihanna
+                - img "Avatar for rihanna" [ref=e459]
+              - generic [ref=e461]:
+                - link [ref=e463] [cursor=pointer]:
+                  - /url: /@rihanna
+                  - paragraph [ref=e465]: Rihanna
+                - paragraph [ref=e472] [cursor=pointer]: 17.2M 位粉丝
+              - button "关注 Rihanna" [ref=e475] [cursor=pointer]:
+                - generic [ref=e476]: 关注
+            - generic [ref=e480]:
+              - link [ref=e481] [cursor=pointer]:
+                - /url: /@daddyyankee
+                - img "Avatar for daddyyankee" [ref=e483]
+              - generic [ref=e485]:
+                - link [ref=e487] [cursor=pointer]:
+                  - /url: /@daddyyankee
+                  - paragraph [ref=e489]: daddyyankee
+                - paragraph [ref=e496] [cursor=pointer]: 20.1M 位粉丝
+              - button "关注 daddyyankee" [ref=e499] [cursor=pointer]:
+                - generic [ref=e500]: 关注
+            - generic [ref=e504]:
+              - link [ref=e505] [cursor=pointer]:
+                - /url: /@tatemcrae
+                - img "Avatar for tatemcrae" [ref=e507]
+              - generic [ref=e509]:
+                - link [ref=e511] [cursor=pointer]:
+                  - /url: /@tatemcrae
+                  - paragraph [ref=e513]: tate mcrae
+                - paragraph [ref=e520] [cursor=pointer]: 14.4M 位粉丝
+              - button "关注 tate mcrae" [ref=e523] [cursor=pointer]:
+                - generic [ref=e524]: 关注
+            - generic [ref=e528]:
+              - link [ref=e529] [cursor=pointer]:
+                - /url: /@billieeilish
+                - img "Avatar for billieeilish" [ref=e531]
+              - generic [ref=e533]:
+                - link [ref=e535] [cursor=pointer]:
+                  - /url: /@billieeilish
+                  - paragraph [ref=e537]: BILLIE EILISH
+                - paragraph [ref=e544] [cursor=pointer]: 74.4M 位粉丝
+              - button "关注 BILLIE EILISH" [ref=e547] [cursor=pointer]:
+                - generic [ref=e548]: 关注
+            - generic [ref=e552]:
+              - link [ref=e553] [cursor=pointer]:
+                - /url: /@livbedumb
+                - img "Avatar for livbedumb" [ref=e555]
+              - generic [ref=e557]:
+                - link [ref=e559] [cursor=pointer]:
+                  - /url: /@livbedumb
+                  - paragraph [ref=e561]: Olivia Rodrigo
+                - paragraph [ref=e568] [cursor=pointer]: 28.8M 位粉丝
+              - button "关注 Olivia Rodrigo" [ref=e571] [cursor=pointer]:
+                - generic [ref=e572]: 关注
+            - generic [ref=e576]:
+              - link [ref=e577] [cursor=pointer]:
+                - /url: /@halsey
+                - img "Avatar for halsey" [ref=e579]
+              - generic [ref=e581]:
+                - link [ref=e583] [cursor=pointer]:
+                  - /url: /@halsey
+                  - paragraph [ref=e585]: Halsey
+                - paragraph [ref=e592] [cursor=pointer]: 6.1M 位粉丝
+              - button "关注 Halsey" [ref=e595] [cursor=pointer]:
+                - generic [ref=e596]: 关注
+            - generic [ref=e600]:
+              - link [ref=e601] [cursor=pointer]:
+                - /url: /@lewishamilton
+                - img "Avatar for lewishamilton" [ref=e603]
+              - generic [ref=e605]:
+                - link [ref=e607] [cursor=pointer]:
+                  - /url: /@lewishamilton
+                  - paragraph [ref=e609]: Lewis Hamilton
+                - paragraph [ref=e616] [cursor=pointer]: 3.6M 位粉丝
+              - button "关注 Lewis Hamilton" [ref=e619] [cursor=pointer]:
+                - generic [ref=e620]: 关注
+            - generic [ref=e624]:
+              - link [ref=e625] [cursor=pointer]:
+                - /url: /@livieshq
+                - img "Avatar for livieshq" [ref=e627]
+              - generic [ref=e629]:
+                - link [ref=e631] [cursor=pointer]:
+                  - /url: /@livieshq
+                  - paragraph [ref=e633]: livies hq 🩷
+                - paragraph [ref=e640] [cursor=pointer]: 3.1M 位粉丝
+              - button "关注 livies hq 🩷" [ref=e643] [cursor=pointer]:
+                - generic [ref=e644]: 关注
+            - generic [ref=e648]:
+              - link [ref=e649] [cursor=pointer]:
+                - /url: /@selenagomez
+                - img "Avatar for selenagomez" [ref=e651]
+              - generic [ref=e653]:
+                - link [ref=e655] [cursor=pointer]:
+                  - /url: /@selenagomez
+                  - paragraph [ref=e657]: Selena Gomez
+                - paragraph [ref=e664] [cursor=pointer]: 58.6M 位粉丝
+              - button "关注 Selena Gomez" [ref=e667] [cursor=pointer]:
+                - generic [ref=e668]: 关注
+            - generic [ref=e672]:
+              - link [ref=e673] [cursor=pointer]:
+                - /url: /@gordonramsayofficial
+                - img "Avatar for gordonramsayofficial" [ref=e675]
+              - generic [ref=e677]:
+                - link [ref=e679] [cursor=pointer]:
+                  - /url: /@gordonramsayofficial
+                  - paragraph [ref=e681]: Gordon Ramsay
+                - paragraph [ref=e688] [cursor=pointer]: 40.8M 位粉丝
+              - button "关注 Gordon Ramsay" [ref=e691] [cursor=pointer]:
+                - generic [ref=e692]: 关注
+            - generic [ref=e696]:
+              - link [ref=e697] [cursor=pointer]:
+                - /url: /@ladygaga
+                - img "Avatar for ladygaga" [ref=e699]
+              - generic [ref=e701]:
+                - link [ref=e703] [cursor=pointer]:
+                  - /url: /@ladygaga
+                  - paragraph [ref=e705]: ladygaga
+                - paragraph [ref=e712] [cursor=pointer]: 18M 位粉丝
+              - button "关注 ladygaga" [ref=e715] [cursor=pointer]:
+                - generic [ref=e716]: 关注
+            - generic [ref=e720]:
+              - link [ref=e721] [cursor=pointer]:
+                - /url: /@eminem
+                - img "Avatar for eminem" [ref=e723]
+              - generic [ref=e725]:
+                - link [ref=e727] [cursor=pointer]:
+                  - /url: /@eminem
+                  - paragraph [ref=e729]: eminem
+                - paragraph [ref=e736] [cursor=pointer]: 10.6M 位粉丝
+              - button "关注 eminem" [ref=e739] [cursor=pointer]:
+                - generic [ref=e740]: 关注
+            - generic [ref=e744]:
+              - link [ref=e745] [cursor=pointer]:
+                - /url: /@vancityreynolds
+                - img "Avatar for vancityreynolds" [ref=e747]
+              - generic [ref=e749]:
+                - link [ref=e751] [cursor=pointer]:
+                  - /url: /@vancityreynolds
+                  - paragraph [ref=e753]: Ryan Reynolds
+                - paragraph [ref=e760] [cursor=pointer]: 25.6M 位粉丝
+              - button "关注 Ryan Reynolds" [ref=e763] [cursor=pointer]:
+                - generic [ref=e764]: 关注
+            - generic [ref=e768]:
+              - link [ref=e769] [cursor=pointer]:
+                - /url: /@farrukoofficialpr
+                - img "Avatar for farrukoofficialpr" [ref=e771]
+              - generic [ref=e773]:
+                - link [ref=e775] [cursor=pointer]:
+                  - /url: /@farrukoofficialpr
+                  - paragraph [ref=e777]: FARRU
+                - paragraph [ref=e784] [cursor=pointer]: 5.5M 位粉丝
+              - button "关注 FARRU" [ref=e787] [cursor=pointer]:
+                - generic [ref=e788]: 关注
+          - generic [ref=e793] [cursor=pointer]
+      - generic [ref=e72]:
+        - generic [ref=e797]:
+          - generic [ref=e798]:
+            - tab "视频" [selected] [ref=e799] [cursor=pointer]
+            - tab "转发" [ref=e803] [cursor=pointer]
+            - tab "已赞" [ref=e807] [cursor=pointer]
+          - generic [ref=e813]:
+            - button "最新" [ref=e814] [cursor=pointer]
+            - button "热门" [ref=e817] [cursor=pointer]
+            - button "最旧" [ref=e820] [cursor=pointer]
+        - generic [ref=e823]:
+          - paragraph [ref=e824]: 播放列表
+          - link [ref=e828] [cursor=pointer]:
+            - /url: /@hevyapp/playlist/%F0%9F%92%99%20FEATURES%20%F0%9F%92%99-7703574797900483350
+            - generic [ref=e832]:
+              - paragraph [ref=e833]: 💙 FEATURES 💙
+              - paragraph [ref=e834]: 7 个作品
+          - paragraph [ref=e835]: 视频
+        - main [ref=e836]:
+          - generic [ref=e837]:
+            - paragraph [ref=e841]: 出错了
+            - paragraph [ref=e842]: 很抱歉！请稍后重试。
+            - button "刷新" [ref=e843] [cursor=pointer]
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T10-24-52-168Z.log#L32-L59

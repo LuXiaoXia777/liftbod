@@ -1,0 +1,254 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: (current) [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+### Page
+- Page URL: https://www.facebook.com/fitbodapp/
+- Page Title: Fitbod | Facebook
+- Console: 1 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - generic [aria-hidden]:
+          - button [disabled]
+        - button "Facebook" [ref=e12] [cursor=pointer]:
+          - img "Facebook" [ref=e13]
+      - generic [ref=e18]:
+        - textbox "邮箱或手机号" [ref=e21]
+        - textbox "密码" [ref=e24]
+        - button "登录" [ref=e27] [cursor=pointer]
+        - link "忘记账户了？" [ref=e34] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+  - main [ref=e41]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - link [ref=e54] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=718809346919616&set=a.718809353586282
+        - generic [ref=e62]:
+          - link [ref=e65] [cursor=pointer]:
+            - /url: https://www.facebook.com/photo/?fbid=718809363586281&set=a.718809356919615&__tn__=%3C
+          - generic [ref=e73]:
+            - heading [level=1] [ref=e78]: Fitbod
+            - generic [ref=e88]:
+              - link [ref=e89] [cursor=pointer]:
+                - /url: https://www.facebook.com/fitbodapp/followers/
+                - strong [ref=e90]: 4.7 万
+                - text: 位粉丝
+              - text: •
+              - link [ref=e91] [cursor=pointer]:
+                - /url: https://www.facebook.com/fitbodapp/following/
+                - text: 关注
+                - strong [ref=e92]: "5"
+                - text: 人
+      - generic [ref=e100]:
+        - tablist [ref=e108]:
+          - generic [ref=e110]:
+            - generic [ref=e111]: 展开
+            - tab [selected] [ref=e117] [cursor=pointer]:
+              - generic [ref=e118]: 帖子
+            - tab [ref=e121] [cursor=pointer]:
+              - generic [ref=e122]: 简介
+            - tab [ref=e125] [cursor=pointer]:
+              - generic [ref=e126]: Reels
+            - tab [ref=e129] [cursor=pointer]:
+              - generic [ref=e130]: 照片
+        - button [ref=e135] [cursor=pointer]
+    - generic [ref=e144]:
+      - generic [ref=e147]:
+        - generic [ref=e151]:
+          - heading [level=2] [ref=e160]:
+            - generic [ref=e161]: 个人资料
+          - generic [ref=e163]:
+            - generic [ref=e167]:
+              - text: The first app to take the guesswork out of strength training. 🏋️‍♀️ >11M sets logged every week🔥 Start Your Free Trial ⬇️
+              - link [ref=e168] [cursor=pointer]:
+                - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fgo.fitbod.link%2FXprO%2FIG&h=AUAfqmBMXIy8WzHHTFTiAe8RahfHj6ck-hjEImsqToDJES7sRrZn6GJVkuHNnOMJK_pjMjUxY2_mVBcez0vV2tsMcKIs8_tQgkJzRBqCeK7e5wPNiTjk8CEpSg8ovr9LaBfii9dtDHFz5fwqVu1Eji1mYQ
+                - text: https://go.fitbod.link/XprO/IG
+              - link [ref=e169] [cursor=pointer]:
+                - /url: https://l.facebook.com/l.php?u=http%3A%2F%2Fapp.fitbod.me%2Ffamily&h=AUDXLrq0nyanvEc4OUk6YAHvFiQVbzmmzMx1vSE1pbY7VJDPNJn0q6QzQmR1IBSll2YLHgfzzdqQ34xhzbiTVEDv-SgBmA_WcA3tgKSDaJW3nbW-c0rcYdsnSBy1FB6IuEKlyDXECU9ExxLTskz_-oKebw
+                - text: http://app.fitbod.me/family
+              - text: 💪
+            - list [ref=e172]:
+              - button [ref=e180] [cursor=pointer]:
+                - generic [ref=e181]:
+                  - strong [ref=e182]: 公共主页
+                  - text: · 应用公共主页
+              - generic [ref=e186]:
+                - generic [ref=e187]: Fitbod, Inc
+                - generic [ref=e189]: 是这个公共主页的负责人
+              - generic [ref=e191]: feedback@fitbod.me
+              - link [ref=e201] [cursor=pointer]:
+                - /url: https://l.facebook.com/l.php?u=http%3A%2F%2Ffitbod.me%2Fstrength-tester&h=AUBiDMXjxedQI9ySzKW4REbPf7l9heV6ehfTI_naQINQ-as3GPQpuyl0pe2EV0SZkeCMwC7cOrr5crZYaSxiiG21ZHFGKT0p2JHq5Y4s39Nkc14NZG7d8qfostmCHCkoeddw9oFibDbETRjP-G1XCuBAF-A
+                - generic [ref=e202]: fitbod.me/strength-tester
+        - generic [ref=e208]:
+          - generic [ref=e215]:
+            - heading [level=2] [ref=e217]:
+              - link [ref=e220] [cursor=pointer]:
+                - /url: https://www.facebook.com/fitbodapp/photos
+                - text: 照片
+            - link [ref=e225] [cursor=pointer]:
+              - /url: https://www.facebook.com/fitbodapp/photos
+              - generic [ref=e226]: 查看所有照片
+          - generic [ref=e230]:
+            - link [aria-hidden] [ref=e233] [cursor=pointer]:
+              - /url: /photo/?fbid=1816417443825462&set=pb.100063716702805.-2207520000
+            - link [aria-hidden] [ref=e239] [cursor=pointer]:
+              - /url: /photo/?fbid=1809449687855571&set=pb.100063716702805.-2207520000
+            - link [aria-hidden] [ref=e245] [cursor=pointer]:
+              - /url: /photo/?fbid=1807723878028152&set=pb.100063716702805.-2207520000
+            - link [aria-hidden] [ref=e251] [cursor=pointer]:
+              - /url: /photo/?fbid=1806522178148322&set=pb.100063716702805.-2207520000
+            - link [aria-hidden] [ref=e257] [cursor=pointer]:
+              - /url: /photo/?fbid=1805491384918068&set=pb.100063716702805.-2207520000
+            - link [aria-hidden] [ref=e263] [cursor=pointer]:
+              - /url: /photo/?fbid=1805291051604768&set=pb.100063716702805.-2207520000
+            - link [aria-hidden] [ref=e269] [cursor=pointer]:
+              - /url: /photo/?fbid=1804109255056281&set=pb.100063716702805.-2207520000
+            - link [aria-hidden] [ref=e275] [cursor=pointer]:
+              - /url: /photo/?fbid=1802897858510754&set=pb.100063716702805.-2207520000
+            - link [aria-hidden] [ref=e281] [cursor=pointer]:
+              - /url: /photo/?fbid=1801908938609646&set=pb.100063716702805.-2207520000
+        - contentinfo [ref=e285]:
+          - list [ref=e287]:
+            - listitem [ref=e288]:
+              - link [ref=e289] [cursor=pointer]:
+                - /url: /privacy/policy/?entry_point=comet_dropdown
+                - text: 隐私政策
+              - generic [ref=e290]: ·
+            - listitem [ref=e292]:
+              - link [ref=e293] [cursor=pointer]:
+                - /url: /policies?ref=pf
+                - text: 服务条款
+              - generic [ref=e294]: ·
+            - listitem [ref=e296]:
+              - link [ref=e297] [cursor=pointer]:
+                - /url: /business/
+                - text: 广告
+              - generic [ref=e298]: ·
+            - listitem [ref=e300]:
+              - link [ref=e301] [cursor=pointer]:
+                - /url: /help/568137493302217
+                - generic [ref=e302]: Ad Choices
+              - generic [ref=e307]: ·
+            - listitem [ref=e309]:
+              - link [ref=e310] [cursor=pointer]:
+                - /url: /policies/cookies/
+                - text: Cookie
+              - generic [ref=e311]: ·
+            - listitem [ref=e313]:
+              - button [ref=e314] [cursor=pointer]: 更多
+      - generic [ref=e316]:
+        - article [ref=e323]:
+          - generic [ref=e331]:
+            - generic [ref=e333]:
+              - link [ref=e337] [cursor=pointer]:
+                - /url: https://www.facebook.com/fitbodapp?__cft__[0]=AZj_LvsazrfzzvdOqpExdB69kqirIiHzzV5Wnip9j-oWjXPvLhrK4JllOs4S6hMjpxledbJK6u02BmSa-n_U5mA5MIfT5cUbRK9au4DhDh-nTRVnMj3maLkT86Nk017FqNihF_RUD7thrIQvwRoyMeETP7LdyFp94tU_52AEkoS8a6TTRTGhvEXw-RU&__tn__=%3C%3C%2CP-R
+              - generic [ref=e344]:
+                - heading [level=2] [ref=e348]:
+                  - generic [ref=e349]:
+                    - link [ref=e354] [cursor=pointer]:
+                      - /url: https://www.facebook.com/fitbodapp?__cft__[0]=AZj_LvsazrfzzvdOqpExdB69kqirIiHzzV5Wnip9j-oWjXPvLhrK4JllOs4S6hMjpxledbJK6u02BmSa-n_U5mA5MIfT5cUbRK9au4DhDh-nTRVnMj3maLkT86Nk017FqNihF_RUD7thrIQvwRoyMeETP7LdyFp94tU_52AEkoS8a6TTRTGhvEXw-RU&__tn__=-UC%2CP-R
+                      - generic [ref=e355]: Fitbod
+                    - generic [ref=e357]:
+                      - button [ref=e358] [cursor=pointer]
+                      - generic [aria-hidden] [ref=e362]: 拥有认证徽章的账户已通过身份验证，它们属于 Meta Verified 订户，或是知名人士或品牌。
+                - generic [ref=e365]:
+                  - generic [ref=e368]:
+                    - generic [aria-hidden] [ref=e369]: 20小时，20小时前
+                    - generic [aria-hidden] [ref=e370]: 2026年12月6日周日22:12
+                    - link [ref=e371] [cursor=pointer]:
+                      - /url: https://www.facebook.com/fitbodapp/posts/pfbid0qoWzhiAqajkCQsSb77GeR3hLtbg5z9dnbezkNvTSUQLTeYwZ6XQNghuAwAFbXXFwl?__cft__[0]=AZj_LvsazrfzzvdOqpExdB69kqirIiHzzV5Wnip9j-oWjXPvLhrK4JllOs4S6hMjpxledbJK6u02BmSa-n_U5mA5MIfT5cUbRK9au4DhDh-nTRVnMj3maLkT86Nk017FqNihF_RUD7thrIQvwRoyMeETP7LdyFp94tU_52AEkoS8a6TTRTGhvEXw-RU&__tn__=%2CO%2CP-R
+                      - text: 20小时
+                  - generic [ref=e372]: ·
+            - generic [ref=e384]:
+              - generic [ref=e393]:
+                - text: Injuries don't always mean starting over. …
+                - button [ref=e396] [cursor=pointer]: 展开
+              - link [ref=e399] [cursor=pointer]:
+                - /url: https://www.facebook.com/photo/?fbid=1816417443825462&set=a.718809350252949&__cft__[0]=AZj_LvsazrfzzvdOqpExdB69kqirIiHzzV5Wnip9j-oWjXPvLhrK4JllOs4S6hMjpxledbJK6u02BmSa-n_U5mA5MIfT5cUbRK9au4DhDh-nTRVnMj3maLkT86Nk017FqNihF_RUD7thrIQvwRoyMeETP7LdyFp94tU_52AEkoS8a6TTRTGhvEXw-RU&__tn__=EH-R
+            - generic [ref=e407]:
+              - generic [ref=e409]:
+                - generic [ref=e411]:
+                  - generic [ref=e412]:
+                    - toolbar [ref=e413]:
+                      - generic [ref=e414]:
+                        - button [ref=e418] [cursor=pointer]
+                        - button [ref=e422] [cursor=pointer]
+                    - generic [ref=e423]: 所有心情：
+                    - generic [ref=e425]: "20"
+                  - button [ref=e429] [cursor=pointer]:
+                    - generic [ref=e430]: "4"
+                - generic [ref=e436]:
+                  - button [ref=e438] [cursor=pointer]:
+                    - generic [ref=e439]: 表示心动
+                  - button [ref=e445] [cursor=pointer]:
+                    - generic [ref=e446]: 评论
+              - generic [ref=e451]:
+                - button [ref=e455] [cursor=pointer]:
+                  - generic [ref=e456]: 查看更多评论
+                - article [ref=e461]:
+                  - generic [ref=e468]:
+                    - generic [ref=e472]:
+                      - generic [ref=e473]: Shawn Bebout
+                      - generic [ref=e475]: I just had eye surgery and would volunteer for the beta test
+                    - list [ref=e480]:
+                      - listitem [ref=e481]:
+                        - link [ref=e484] [cursor=pointer]:
+                          - /url: https://www.facebook.com/fitbodapp/posts/pfbid0qoWzhiAqajkCQsSb77GeR3hLtbg5z9dnbezkNvTSUQLTeYwZ6XQNghuAwAFbXXFwl?comment_id=2232264657711594&__cft__[0]=AZj_LvsazrfzzvdOqpExdB69kqirIiHzzV5Wnip9j-oWjXPvLhrK4JllOs4S6hMjpxledbJK6u02BmSa-n_U5mA5MIfT5cUbRK9au4DhDh-nTRVnMj3maLkT86Nk017FqNihF_RUD7thrIQvwRoyMeETP7LdyFp94tU_52AEkoS8a6TTRTGhvEXw-RU&__tn__=R-R
+                          - text: 18小时
+        - generic [ref=e486]:
+          - article [ref=e487]:
+            - status [ref=e488]
+          - article [ref=e501]:
+            - status [ref=e502]
+  - dialog [ref=e523]:
+    - button "关闭" [ref=e525] [cursor=pointer]
+    - generic [ref=e531]:
+      - generic [ref=e532]:
+        - generic [ref=e540]: 查看Fitbod的更多内容
+        - generic [ref=e547]:
+          - generic: 邮箱或电话号码
+          - textbox "邮箱或电话号码" [active] [ref=e548]
+        - generic [ref=e553]:
+          - generic: 密码
+          - textbox "密码" [ref=e554]
+        - button "登录 Facebook" [ref=e556] [cursor=pointer]:
+          - generic [ref=e557]: 登录
+        - link "忘记密码了？" [ref=e561] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+        - generic [ref=e563]: 或
+        - button "创建新账户" [ref=e572] [cursor=pointer]
+      - generic [ref=e578]:
+        - img "用于通过手机登录的二维码" [ref=e580]
+        - generic [ref=e582]: 用手机相机扫描二维码，然后输入此验证码来登录。
+        - generic [ref=e584]: FBX-WKJ-XVFX
+```

@@ -1,0 +1,121 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "failed": 0,
+    "results": [
+      {
+        "data": {
+          "updated_cells_count": 36,
+          "updated_range": "A36:I39"
+        },
+        "index": 0,
+        "success": true,
+        "tool_name": "set_range_from_csv"
+      },
+      {
+        "data": {
+          "updated_cells_count": 36
+        },
+        "index": 1,
+        "success": true,
+        "tool_name": "set_cell_range"
+      },
+      {
+        "data": {
+          "affected_range": "A36:A37"
+        },
+        "index": 2,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "B36:B37"
+        },
+        "index": 3,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "C36:C37"
+        },
+        "index": 4,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "updated_columns_count": 0,
+          "updated_rows_count": 1
+        },
+        "index": 5,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 0,
+          "updated_rows_count": 1
+        },
+        "index": 6,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "affected_range": "A38:A39"
+        },
+        "index": 7,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "B38:B39"
+        },
+        "index": 8,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "C38:C39"
+        },
+        "index": 9,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "updated_columns_count": 0,
+          "updated_rows_count": 1
+        },
+        "index": 10,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 0,
+          "updated_rows_count": 1
+        },
+        "index": 11,
+        "success": true,
+        "tool_name": "resize_range"
+      }
+    ],
+    "revision": 1563,
+    "succeeded": 12,
+    "total": 12
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

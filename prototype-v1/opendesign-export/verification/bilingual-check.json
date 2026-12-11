@@ -1,0 +1,14 @@
+{
+  "states": 92,
+  "passed": [
+    "Chinese default",
+    "English/Chinese live switch",
+    "state unchanged",
+    "birthday unchanged",
+    "language persists",
+    "no untranslated product text except brands names units and user content"
+  ],
+  "errors": [],
+  "overflow": [],
+  "untranslated": []
+}

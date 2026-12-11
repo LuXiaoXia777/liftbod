@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "file": "查看 FORM 全部页面.html",
+      "status": "PASS",
+      "checked": [
+        "initial context",
+        "answer updates",
+        "next step",
+        "home navigation",
+        "login dialog",
+        "email dialog",
+        "mode switch",
+        "narrow viewport"
+      ]
+    },
+    {
+      "file": "index.html",
+      "status": "PASS",
+      "checked": [
+        "initial context",
+        "answer updates",
+        "next step",
+        "home navigation",
+        "login dialog",
+        "email dialog",
+        "mode switch",
+        "narrow viewport"
+      ]
+    },
+    {
+      "file": "opendesign-export/index.html",
+      "status": "PASS",
+      "checked": [
+        "initial context",
+        "answer updates",
+        "next step",
+        "home navigation",
+        "login dialog",
+        "email dialog",
+        "mode switch",
+        "narrow viewport"
+      ]
+    }
+  ],
+  "errors": []
+}

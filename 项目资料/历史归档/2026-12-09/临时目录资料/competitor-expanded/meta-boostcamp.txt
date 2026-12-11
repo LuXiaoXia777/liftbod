@@ -1,0 +1,288 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+- 34: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=3)
+- 35: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 36: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 37: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=joinladder&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 38: (current) [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Boostcamp&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+### Page
+- Page URL: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Boostcamp&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc
+- Page Title: 广告资料库
+### Snapshot
+```yaml
+- generic [ref=e12]:
+  - generic [ref=e15]:
+    - link "Meta 广告资料库" [ref=e18] [cursor=pointer]:
+      - /url: /ads/library/?source=fb-logo
+    - generic [ref=e21]: 广告资料库
+    - menuitem "广告资料库报告" [ref=e24] [cursor=pointer]
+    - menuitem "广告资料库 API" [ref=e27] [cursor=pointer]
+    - menuitem "品牌内容" [ref=e30] [cursor=pointer]
+    - menuitem "Open navigation panel" [ref=e33] [cursor=pointer]
+  - generic [ref=e41]:
+    - combobox "美国" [ref=e45] [cursor=pointer]
+    - combobox "所有广告" [ref=e59] [cursor=pointer]
+    - generic [ref=e73]:
+      - generic [ref=e80]:
+        - generic [ref=e81]: 按关键词或广告主搜索
+        - generic [ref=e92]:
+          - searchbox "按关键词或广告主搜索" [ref=e100]: Boostcamp
+          - button "清除" [ref=e102] [cursor=pointer]
+      - button "已保存的搜索条件" [ref=e108] [cursor=pointer]
+  - dialog [ref=e116]:
+    - generic [ref=e117]:
+      - link [ref=e122] [cursor=pointer]:
+        - /url: /61595608642153
+        - text: Lu Summer
+      - menuitem [ref=e123] [cursor=pointer]
+    - generic [ref=e127]:
+      - generic [ref=e128]:
+        - heading [level=4] [ref=e130]: 广告资料库
+        - menuitem [ref=e132] [cursor=pointer]:
+          - heading [level=4] [ref=e134]: 广告资料库报告
+        - menuitem [ref=e136] [cursor=pointer]:
+          - heading [level=4] [ref=e138]: 广告资料库 API
+        - menuitem [ref=e140] [cursor=pointer]:
+          - heading [level=4] [ref=e142]: 品牌内容
+      - separator [ref=e143]
+      - generic [ref=e144]:
+        - menuitem [ref=e146] [cursor=pointer]:
+          - heading [level=4] [ref=e148]: 系统状态
+        - menuitem [ref=e150] [cursor=pointer]:
+          - heading [level=4] [ref=e152]: 订阅邮件更新
+        - menuitem [ref=e154] [cursor=pointer]:
+          - heading [level=4] [ref=e156]: CSV 导出内容
+        - menuitem [ref=e158] [cursor=pointer]:
+          - heading [level=4] [ref=e160]: 常见问题
+        - menuitem [ref=e162] [cursor=pointer]:
+          - heading [level=4] [ref=e164]: 关于广告和数据使用
+        - menuitem [ref=e166] [cursor=pointer]:
+          - heading [level=4] [ref=e168]: 隐私
+        - menuitem [ref=e170] [cursor=pointer]:
+          - heading [level=4] [ref=e172]: 条款
+        - menuitem [ref=e174] [cursor=pointer]:
+          - heading [level=4] [ref=e176]: Cookie
+  - generic [ref=e177]:
+    - generic [ref=e178]:
+      - generic [ref=e184]:
+        - heading "约2条结果" [level=3] [ref=e186]
+        - generic [ref=e188]:
+          - text: 这些结果包含匹配你
+          - strong [ref=e189]: 搜索关键词
+          - text: 的广告。
+      - generic [ref=e190]:
+        - generic [ref=e199]:
+          - generic [ref=e200]:
+            - button "筛选条件" [ref=e201] [cursor=pointer]
+            - generic [ref=e210]:
+              - generic [ref=e211]: 排序
+              - combobox "排序" [ref=e221] [cursor=pointer]:
+                - generic [ref=e222]: 排序方式
+            - button "保存搜索条件" [ref=e231] [cursor=pointer]
+          - generic [ref=e242]:
+            - generic [ref=e243]:
+              - strong [ref=e244]: 投放状态
+              - text: ：正在投放的广告
+            - button "移除" [ref=e245] [cursor=pointer]
+        - generic [ref=e254]:
+          - generic [ref=e256]:
+            - generic [ref=e258]:
+              - generic [ref=e259]:
+                - generic [ref=e260]: 投放中
+                - generic [ref=e270]: 资料库编号：1662684048935662
+                - generic [ref=e273]: 2026年11月27日开始投放
+                - generic [ref=e275]: 平台
+              - button "打开下拉菜单" [ref=e314] [cursor=pointer]
+            - button "查看广告详情" [ref=e321] [cursor=pointer]
+            - separator [ref=e326]
+            - generic [ref=e331]:
+              - generic [ref=e333]:
+                - img "My Fit Foods - Meals That Work" [ref=e334]
+                - generic [ref=e336]:
+                  - generic [ref=e337]:
+                    - link "TNF" [ref=e338] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100080206756547/
+                    - text: 和
+                    - link "My Fit Foods - Meals That Work" [ref=e339] [cursor=pointer]:
+                      - /url: https://www.facebook.com/myfitfoodsofficial/
+                  - generic [ref=e343]:
+                    - strong [ref=e345]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e346]:
+                - button [ref=e349]:
+                  - generic [ref=e350]: General fat loss vs bodybuilding prep/peaking for shows. Huge thanks to @myfitfoodsofficial for handling my prep 💪💪💪If you are interested in coaching, dm me COACHTraining App, Muscle Building and Fat Loss Manuals in linktree in bio@myfitfoodsofficial for meal prep services @taste_flavorco (low cal sauces) Code TNF@menufit.app (healthy eating out) Code TNF@TrainWithBoostcamp (workout app) Code TNF@ekkovision (gym equip/clothing) Code TNF@macrofactorapp (tracking app) Code TNF@marekhealth (telehealth) Code TNF@gym_pin (gym equipment) Code TNF@hummusfit (buff muffin) TNFAll of these can be found at my linktree in bio 🤝
+                - group "Video player" [ref=e362]:
+                  - button "播放视频" [ref=e364] [cursor=pointer]
+                  - generic [ref=e366]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 1:23
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e368] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.myfitfoods.com%2Fshop-meals%3Fdiscount_code%3DMFFNEW40%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfbpY_D5CI1ppT90bJEny0VwR279Ut3bdi9C5ZxC8M439aC4RBhFh5BMBoeU4_aem_5W7xG4DD1sFdJD_KxC8PKA&h=AUCGLIUxy45Htx01f2OPoOflsafBe-8FHnfFhd25DnyIFfwwDkNTGK-lrr9k9v2s1bf0UlN-8bQGxwnmjhbyNbdizPvVCXEoPBB_Mn6XH1_hDiW6vfXPWd4FsI8hch1rDGkyviqmZ8A
+                  - generic [ref=e369]:
+                    - generic [ref=e370]:
+                      - button "WWW.MYFITFOODS.COM" [ref=e372]
+                      - button "TNF" [ref=e375]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即订购" [ref=e378]
+          - generic [ref=e384]:
+            - generic [ref=e386]:
+              - generic [ref=e387]:
+                - generic [ref=e388]: 投放中
+                - generic [ref=e398]: 资料库编号：2555057864997187
+                - generic [ref=e401]: 2026年10月27日开始投放
+                - generic [ref=e403]: 平台
+              - button "打开下拉菜单" [ref=e425] [cursor=pointer]
+            - button "查看广告详情" [ref=e432] [cursor=pointer]
+            - separator [ref=e437]
+            - generic [ref=e442]:
+              - generic [ref=e444]:
+                - img "My Fit Foods - Meals That Work" [ref=e445]
+                - generic [ref=e447]:
+                  - generic [ref=e448]:
+                    - link "TNF" [ref=e449] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100080206756547/
+                    - text: 和
+                    - link "My Fit Foods - Meals That Work" [ref=e450] [cursor=pointer]:
+                      - /url: https://www.facebook.com/myfitfoodsofficial/
+                  - generic [ref=e454]:
+                    - strong [ref=e456]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e457]:
+                - button [ref=e460]:
+                  - generic [ref=e461]: General fat loss vs bodybuilding prep/peaking for shows. Huge thanks to @myfitfoodsofficial for handling my prep 💪💪💪If you are interested in coaching, dm me COACHTraining App, Muscle Building and Fat Loss Manuals in linktree in bio@myfitfoodsofficial for meal prep services @taste_flavorco (low cal sauces) Code TNF@menufit.app (healthy eating out) Code TNF@TrainWithBoostcamp (workout app) Code TNF@ekkovision (gym equip/clothing) Code TNF@macrofactorapp (tracking app) Code TNF@marekhealth (telehealth) Code TNF@gym_pin (gym equipment) Code TNF@hummusfit (buff muffin) TNFAll of these can be found at my linktree in bio 🤝
+                - group "Video player" [ref=e473]:
+                  - button "播放视频" [ref=e475] [cursor=pointer]
+                  - generic [ref=e477]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 1:23
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e479] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.myfitfoods.com%2Fpages%2Fhigh-protein%3Fdiscount_code%3DMFFNEW40%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf1jKdFwA7zuFYlkLXUjK00LRM3ifJpk4IXTWj9pLm0FTqjsAK4iPT1g5kdT8_aem_MvddTVsJc_44Lhgp4_BSkg&h=AUCGLIUxy45Htx01f2OPoOflsafBe-8FHnfFhd25DnyIFfwwDkNTGK-lrr9k9v2s1bf0UlN-8bQGxwnmjhbyNbdizPvVCXEoPBB_Mn6XH1_hDiW6vfXPWd4FsI8hch1rDGkyviqmZ8A
+                  - generic [ref=e480]:
+                    - generic [ref=e481]:
+                      - button "WWW.MYFITFOODS.COM" [ref=e483]
+                      - button "TNF" [ref=e486]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即订购" [ref=e489]
+    - generic [ref=e495]:
+      - generic [ref=e496]: 系统状态
+      - generic [ref=e510]:
+        - list [ref=e511]:
+          - listitem [ref=e512]:
+            - heading [level=3] [ref=e513]:
+              - link "广告资料库 API" [ref=e514] [cursor=pointer]:
+                - /url: /ads/library/api/?source=archive-landing-page
+          - listitem [ref=e515]:
+            - heading [level=3] [ref=e516]:
+              - link "关于广告和数据使用" [ref=e517] [cursor=pointer]:
+                - /url: /ads/about/?entry_product=ad_library
+          - listitem [ref=e518]:
+            - heading [level=3] [ref=e519]:
+              - link "隐私政策" [ref=e520] [cursor=pointer]:
+                - /url: /privacy/center/?entry_point=privacy_basics_redirect
+          - listitem [ref=e521]:
+            - heading [level=3] [ref=e522]:
+              - link "条款" [ref=e523] [cursor=pointer]:
+                - /url: /policies/
+          - listitem [ref=e524]:
+            - heading [level=3] [ref=e525]:
+              - link "Cookie" [ref=e526] [cursor=pointer]:
+                - /url: /policies/cookies/
+        - heading [level=3] [ref=e528]:
+          - link "中文(简体)" [ref=e529] [cursor=pointer]:
+            - /url: /language/
+```

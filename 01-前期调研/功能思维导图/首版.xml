@@ -1,0 +1,103 @@
+<p>按页面入口整理功能。标注“待补”的分支尚未完成操作核对，补齐截图后同步更新。</p><h1>01 Hevy</h1><p><a href="https://my.feishu.cn/wiki/HR5hwPilGiN7Mek05LMcDEaen8b?sheet=YHc9v6">查看实操截图与逐页说明</a></p><whiteboard type="mermaid">
+mindmap
+  root((Hevy))
+    主页
+      创始人欢迎卡片
+      推荐健身达人
+      搜索与动态详情 待补
+    锻炼
+      训练计划
+        创建模板与添加动作
+        空白锻炼
+        重量次数与组数
+        休息计时
+        完成与保存
+      Trainer 待补
+      发现 待补
+    个人资料 待补
+      历史与统计入口核对
+    付费
+      Pro月年永久方案
+      免费模板上限 待补
+</whiteboard><h1>02 Fitbod</h1><p><a href="https://my.feishu.cn/wiki/HR5hwPilGiN7Mek05LMcDEaen8b?sheet=tX7Diu">查看实操截图与逐页说明</a></p><whiteboard type="mermaid">
+mindmap
+  root((Fitbod))
+    首次使用
+      目标经验场地频次问卷
+      器械确认
+      注册
+      计划预览与订阅试用
+    Workout训练
+      每周推拉腿计划
+      调整单次时长
+      替换动作
+      推荐组数次数重量
+      逐组记录与保存
+      器械变化对照 待补
+    Log记录
+      训练结果
+      本周完成进度
+      历史详情与统计 待补
+      设置
+        订阅管理
+        其他训练设置 待补
+    其他底部Tab 待逐一核对
+    付费
+      年月订阅
+      当前7天试用
+      试用外免费范围 未验证
+</whiteboard><h1>03 Strong</h1><p><a href="https://my.feishu.cn/wiki/HR5hwPilGiN7Mek05LMcDEaen8b?sheet=XWbbjS">查看实操截图与逐页说明</a></p><whiteboard type="mermaid">
+mindmap
+  root((Strong))
+    资料 待补
+    历史
+      已保存训练
+      训练详情与统计 待补
+    开始锻炼
+      空白锻炼
+      我的模板
+        创建与保存
+        从模板开始
+        完成后更新模板选择
+      示例模板
+      训练记录
+        重量次数
+        完成勾选与休息计时
+        结果与个人纪录
+    运动
+      动作库
+      搜索与肌群筛选
+      动作示范
+      动作历史图表纪录 待补
+    商店
+      Pro权益
+      月年永久方案
+      免费模板上限 待补
+</whiteboard><h1>04 Boostcamp</h1><p><a href="https://my.feishu.cn/wiki/HR5hwPilGiN7Mek05LMcDEaen8b?sheet=ocxKRg">查看实操截图与逐页说明</a></p><whiteboard type="mermaid">
+mindmap
+  root((Boostcamp))
+    首次使用
+      目标经验频次器械问卷
+      注册与生成8周计划
+      Pro试用与月订阅挽留
+    Programs计划库 待补
+    Train训练
+      当日计划
+      单次替换动作
+      重量次数与勾选
+      未完成组确认
+      完成结果与可见范围
+      下一次训练
+      History历史 待补
+      空白训练入口 待补
+      我的计划库入口 待补
+      创建计划入口 待补
+      体重与进展照片入口 待补
+    Analytics分析 待补
+    Community社区 待补
+    付费
+      年月方案
+      自动进阶标Pro
+      关闭后首练可用
+      完整计划免费范围 待补
+</whiteboard>

@@ -1,0 +1,18 @@
+{
+  "passed": [
+    "no skip",
+    "required goal and frequency",
+    "required valid birthday",
+    "required height and weight",
+    "explicit body-fat answer",
+    "fifth answer goes directly to auth",
+    "reload cannot bypass auth",
+    "email validation",
+    "registration enters home",
+    "authenticated reload",
+    "legacy skipped profile migration",
+    "Apple sign in",
+    "failed sign in stays gated"
+  ],
+  "errors": []
+}

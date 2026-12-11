@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AppName — 原型交付</title>
+<!--
+  Studio shell reference template.
+
+  Adapt this file into the handoff `index.html`:
+  1. Replace PROJECT below with real product metadata.
+  2. Replace SCREENS with the full screen inventory. Every entry must match
+     SCREEN-MANIFEST.csv one-to-one: same ID, same image path, same journey.
+  3. Keep everything inline and local. Screen images live in artifacts/,
+     the interactive prototype is interactive.html next to this file.
+
+  Two modes:
+  - 交互模式: embeds interactive.html in a phone-sized frame.
+  - 全部页面: renders every screen image grouped by journey, with the
+    annotation panel (purpose / entry / exit / notes) per screen.
+-->
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --panel: #ffffff;
+    --border: #e2e4e9;
+    --text: #1c1e26;
+    --muted: #6b7080;
+    --accent: #2f5af0;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "PingFang SC", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 20px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  header h1 { font-size: 16px; margin: 0; }
+  header .meta { font-size: 12px; color: var(--muted); }
+  .switcher { margin-left: auto; display: flex; gap: 8px; }
+  .switcher button {
+    font-size: 13px;
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--panel);
+    cursor: pointer;
+  }
+  .switcher button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .layout { display: flex; min-height: calc(100vh - 53px); }
+  nav {
+    width: 240px;
+    flex: none;
+    padding: 16px 12px;
+    border-right: 1px solid var(--border);
+    background: var(--panel);
+    overflow-y: auto;
+  }
+  nav h2 {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 16px 8px 6px;
+  }
+  nav h2:first-child { margin-top: 0; }
+  nav a {
+    display: block;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  nav a:hover { background: var(--bg); }
+  nav a .num { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 6px; }
+  main { flex: 1; padding: 24px; min-width: 0; }
+
+  /* Interactive mode */
+  #interactive-view { display: flex; justify-content: center; }
+  #interactive-view iframe {
+    width: 393px;
+    height: 852px;
+    max-height: calc(100vh - 110px);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    background: #fff;
+    box-shadow: 0 12px 40px rgba(20, 24, 40, 0.12);
+  }
+
+  /* All-pages mode */
+  .journey { margin-bottom: 36px; }
+  .journey > h2 { font-size: 15px; margin: 0 0 12px; }
+  .board {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .screen-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .screen-card img {
+    display: block;
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+  }
+  .screen-card .info { padding: 10px 12px 12px; }
+  .screen-card .title { font-size: 13px; font-weight: 600; }
+  .screen-card .title .num { color: var(--accent); margin-right: 6px; }
+  .screen-card dl {
+    margin: 8px 0 0;
+    font-size: 12px;
+    color: var(--muted);
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2px 8px;
+  }
+  .screen-card dt { font-weight: 600; }
+  .screen-card dd { margin: 0; }
+  [hidden] { display: none !important; }
+  @media (max-width: 720px) {
+    nav { display: none; }
+    main { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="project-name"></h1>
+  <span class="meta" id="project-meta"></span>
+  <div class="switcher">
+    <button id="btn-interactive" class="active">交互模式</button>
+    <button id="btn-all-pages">全部页面</button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="page-map"></nav>
+  <main>
+    <div id="interactive-view">
+      <iframe src="interactive.html" title="交互原型"></iframe>
+    </div>
+    <div id="all-pages-view" hidden></div>
+  </main>
+</div>
+
+<script>
+// ─── Replace with real project data ─────────────────────────────────────────
+const PROJECT = {
+  name: "AppName",
+  meta: "v1.0 · 中文 · iPhone · 本地离线交付",
+};
+
+// One entry per screen/state. Must stay in lockstep with SCREEN-MANIFEST.csv.
+const SCREENS = [
+  {
+    id: "01",
+    journey: "引导与设置",
+    name: "欢迎页",
+    image: "artifacts/screen-01.png",
+    purpose: "介绍产品价值主张",
+    entry: "首次启动",
+    exit: "点击「开始使用」进入 02",
+    notes: "首次启动只出现一次",
+  },
+  {
+    id: "02",
+    journey: "引导与设置",
+    name: "权限说明",
+    image: "artifacts/screen-02.png",
+    purpose: "解释所需权限与数据用途",
+    entry: "来自 01",
+    exit: "允许 → 03;拒绝 → 03(降级模式)",
+    notes: "拒绝路径必须可用",
+  },
+  {
+    id: "03",
+    journey: "主流程",
+    name: "首页 · 空状态",
+    image: "artifacts/screen-03.png",
+    purpose: "引导创建第一条记录",
+    entry: "完成引导后",
+    exit: "点击主 CTA 进入创建流程",
+    notes: "空状态文案要说明下一步动作",
+  },
+];
+// ────────────────────────────────────────────────────────────────────────────
+
+document.getElementById("project-name").textContent = PROJECT.name;
+document.getElementById("project-meta").textContent = PROJECT.meta;
+document.title = PROJECT.name + " — 原型交付";
+
+const journeys = [...new Set(SCREENS.map((screen) => screen.journey))];
+
+const pageMap = document.getElementById("page-map");
+for (const journey of journeys) {
+  const heading = document.createElement("h2");
+  heading.textContent = journey;
+  pageMap.append(heading);
+  for (const screen of SCREENS.filter((item) => item.journey === journey)) {
+    const link = document.createElement("a");
+    link.href = "#screen-" + screen.id;
+    link.innerHTML =
+      '<span class="num">' + screen.id + "</span>" + screen.name;
+    link.addEventListener("click", () => showAllPages());
+    pageMap.append(link);
+  }
+}
+
+const allPagesView = document.getElementById("all-pages-view");
+for (const journey of journeys) {
+  const section = document.createElement("section");
+  section.className = "journey";
+  const heading = document.createElement("h2");
+  heading.textContent = journey;
+  section.append(heading);
+  const board = document.createElement("div");
+  board.className = "board";
+  for (const screen of SCREENS.filter((item) => item.journey === journey)) {
+    const card = document.createElement("article");
+    card.className = "screen-card";
+    card.id = "screen-" + screen.id;
+    card.innerHTML =
+      '<img src="' + screen.image + '" alt="' + screen.name + '" loading="lazy" />' +
+      '<div class="info">' +
+      '<div class="title"><span class="num">' + screen.id + "</span>" +
+      screen.name + "</div>" +
+      "<dl>" +
+      "<dt>目的</dt><dd>" + screen.purpose + "</dd>" +
+      "<dt>进入</dt><dd>" + screen.entry + "</dd>" +
+      "<dt>离开</dt><dd>" + screen.exit + "</dd>" +
+      (screen.notes ? "<dt>说明</dt><dd>" + screen.notes + "</dd>" : "") +
+      "</dl></div>";
+    board.append(card);
+  }
+  section.append(board);
+  allPagesView.append(section);
+}
+
+const interactiveView = document.getElementById("interactive-view");
+const interactiveButton = document.getElementById("btn-interactive");
+const allPagesButton = document.getElementById("btn-all-pages");
+
+function showInteractive() {
+  interactiveView.hidden = false;
+  allPagesView.hidden = true;
+  interactiveButton.classList.add("active");
+  allPagesButton.classList.remove("active");
+}
+function showAllPages() {
+  interactiveView.hidden = true;
+  allPagesView.hidden = false;
+  allPagesButton.classList.add("active");
+  interactiveButton.classList.remove("active");
+}
+interactiveButton.addEventListener("click", showInteractive);
+allPagesButton.addEventListener("click", showAllPages);
+if (location.hash) showAllPages();
+</script>
+</body>
+</html>

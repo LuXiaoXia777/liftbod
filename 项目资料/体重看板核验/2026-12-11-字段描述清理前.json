@@ -1,0 +1,264 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "description": "手机图表固定显示日期及当天体重，自动随记录更新。",
+        "expression": "IF(OR(ISBLANK([日期]),ISBLANK([体重（斤）])),\"\",TEXT([日期],\"YY/MM/DD\")\u0026CHAR(10)\u0026TEXT([体重（斤）],\"0.0\")\u0026\"斤\")",
+        "id": "fldYfEgKdi",
+        "name": "手机日期体重标签",
+        "type": "formula"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "IF(ISBLANK([日期]),\"\",TEXT([日期]-WEEKDAY([日期],2)+1,\"YYYY-MM-DD\"))",
+        "id": "fld59KaTqD",
+        "name": "周起始日",
+        "type": "formula"
+      },
+      {
+        "description": "本周均重减上一自然周均重；周一至周日；上一周无记录留空。",
+        "expression": "IF(AND([本周均重（斤）]\u003e0,[上周均重（斤）]\u003e0),ROUND([本周均重（斤）]-[上周均重（斤）],2),\"\")",
+        "id": "fldAAqtSkc",
+        "name": "较上周变化（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "仪表盘指标：本人最新有效日期的体重减目标体重，达标为0，未设目标留空；随每日记录自动更新。",
+        "expression": "IF(ISBLANK([目标体重（斤）]),\"\",IFERROR(MAX(0,ROUND(FIRST([体重记录].FILTER(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期])))).SORTBY([体重记录].[日期],FALSE).[体重（斤）])-[目标体重（斤）],1)),\"\"))",
+        "id": "fldwThzYmq",
+        "name": "最新距目标还差（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "IF(OR(ISBLANK([成员]),ISBLANK([日期])),\"\",IFERROR(AVERAGE([体重记录].FILTER(AND(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期]))),CurrentValue.[月份]=[月份])).[体重（斤）]),\"\"))",
+        "id": "fldk1Fj1iL",
+        "name": "本月均重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "IF(OR(ISBLANK([成员]),ISBLANK([日期])),\"\",IFERROR(AVERAGE([体重记录].FILTER(AND(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期]))),CurrentValue.[月份]=TEXT(EDATE([日期],-1),\"YYYY-MM\"))).[体重（斤）]),\"\"))",
+        "id": "fldAEHvLXz",
+        "name": "上月均重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "IF(OR(ISBLANK([成员]),ISBLANK([日期])),\"\",IFERROR(AVERAGE([体重记录].FILTER(AND(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期]))),CurrentValue.[周起始日]=TEXT([日期]-WEEKDAY([日期],2)-6,\"YYYY-MM-DD\"))).[体重（斤）]),\"\"))",
+        "id": "fldBs7P419",
+        "name": "上周均重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "IF(ISBLANK([日期]),\"\",TEXT([日期],\"YYYY-MM\"))",
+        "id": "fld1MiE9yo",
+        "name": "月份",
+        "type": "formula"
+      },
+      {
+        "description": "今日体重减昨日体重；负数为下降，正数为上升；昨日无记录留空。",
+        "expression": "IF(AND([体重（斤）]\u003e0,[昨日体重（斤）]\u003e0),ROUND([体重（斤）]-[昨日体重（斤）],2),\"\")",
+        "id": "fldongz6Cu",
+        "name": "较昨日变化（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "用于个人手机常显数值图表的自动数据列，非本人记录留空。",
+        "expression": "IF([成员]=\"露十七\",[体重（斤）],\"\")",
+        "id": "fldT2IoB0i",
+        "name": "露十七图表体重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "当日体重减目标体重，保留1位小数；已达到或低于目标显示0，未设置目标留空。",
+        "expression": "IF(OR(ISBLANK([目标体重（斤）]),NOT([体重（斤）]\u003e0)),\"\",MAX(0,ROUND([体重（斤）]-[目标体重（斤）],1)))",
+        "id": "fldQGSpKda",
+        "name": "距目标还差",
+        "type": "formula"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "IF(OR(ISBLANK([成员]),ISBLANK([日期])),\"\",IFERROR(AVERAGE([体重记录].FILTER(AND(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期]))),CurrentValue.[周起始日]=[周起始日])).[体重（斤）]),\"\"))",
+        "id": "fld9FyE1G8",
+        "name": "本周均重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "本月均重减上一自然月均重；上月无记录留空。",
+        "expression": "IF(AND([本月均重（斤）]\u003e0,[上月均重（斤）]\u003e0),ROUND([本月均重（斤）]-[上月均重（斤）],2),\"\")",
+        "id": "fldqTcnOBJ",
+        "name": "较上月变化（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "[体重记录].FILTER(AND(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期]))),CurrentValue.[周起始日]=[周起始日])).[记录日].UNIQUE().COUNTA()",
+        "id": "fldlLVZw5W",
+        "name": "本周记录天数",
+        "type": "formula"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "IF(ISBLANK([日期]),\"\",TEXT([日期],\"YYYY-MM-DD\"))",
+        "id": "fldgDky3oJ",
+        "name": "记录日",
+        "type": "formula"
+      },
+      {
+        "description": "用于个人手机常显数值图表的自动数据列，非本人记录留空。",
+        "expression": "IF([成员]=\"可乐\",[体重（斤）],\"\")",
+        "id": "fldlKyoGtH",
+        "name": "可乐图表体重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "看板自动取数，不用手填；按本人日期升序汇总。",
+        "expression": "[体重记录].FILTER(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期])))).SORTBY([体重记录].[日期],TRUE).[体重（斤）].ARRAYJOIN(\"|\")",
+        "id": "fld18vP1WZ",
+        "name": "个人体重序列",
+        "type": "formula"
+      },
+      {
+        "description": "看板自动取数，不用手填；按本人日期升序汇总。",
+        "expression": "[体重记录].FILTER(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期])))).SORTBY([体重记录].[日期],TRUE).[记录日].ARRAYJOIN(\"|\")",
+        "id": "fldT5O7xdl",
+        "name": "个人日期序列",
+        "type": "formula"
+      },
+      {
+        "description": "用于个人手机常显数值图表的自动数据列，非本人记录留空。",
+        "expression": "IF([成员]=\"太阳雨\",[体重（斤）],\"\")",
+        "id": "fldOSb5Jye",
+        "name": "太阳雨图表体重（斤）",
+        "type": "formula"
+      },
+      {
+        "default_value": null,
+        "description": "直接填写体重，单位：斤。每人每天保留一条记录。",
+        "id": "fldFOEEC0C",
+        "name": "体重（斤）",
+        "style": {
+          "percentage": false,
+          "precision": 1,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "IF(OR(ISBLANK([成员]),ISBLANK([日期])),\"\",IFERROR(AVERAGE([体重记录].FILTER(AND(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期]))),CurrentValue.[记录日]=TEXT([日期]-1,\"YYYY-MM-DD\"))).[体重（斤）]),\"\"))",
+        "id": "fldxIe4DeL",
+        "name": "昨日体重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "距离2027年2月5日除夕的自然日数，按TODAY自动更新；除夕当天及之后为0。",
+        "expression": "MAX(0,DAYS(DATE(2027,2,5),TODAY()))",
+        "id": "fldrQKtzO9",
+        "name": "距除夕天数",
+        "type": "formula"
+      },
+      {
+        "description": "个人目标：露十七96斤、雪99斤、太阳雨95斤、与乐95斤、可乐95斤。每日记录自动带出对应目标。",
+        "expression": "SWITCH([成员],\"露十七\",96,\"雪\",99,\"太阳雨\",95,\"与乐\",95,\"可乐\",95,\"\")",
+        "id": "fldn1xh4kb",
+        "name": "目标体重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "用于仪表盘：按本人最早有效日期的体重减去最新有效日期的体重。所有本人记录均返回同一最新累计值；正数减重，负数增重。",
+        "expression": "IF(ISBLANK([成员]),\"\",IFERROR(ROUND(FIRST([体重记录].FILTER(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期])))).SORTBY([体重记录].[日期],TRUE).[体重（斤）])-FIRST([体重记录].FILTER(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期])))).SORTBY([体重记录].[日期],FALSE).[体重（斤）]),1),\"\"))",
+        "id": "fld3hzzpLh",
+        "name": "最新共减重（斤）",
+        "type": "formula"
+      },
+      {
+        "description": "用于个人手机常显数值图表的自动数据列，非本人记录留空。",
+        "expression": "IF([成员]=\"雪\",[体重（斤）],\"\")",
+        "id": "fldx8Qk6yl",
+        "name": "雪图表体重（斤）",
+        "type": "formula"
+      },
+      {
+        "default_value": null,
+        "id": "fldoNcP8iL",
+        "multiple": false,
+        "name": "成员",
+        "options": [
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "露十七"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "太阳雨"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "雪"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "与乐"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "可乐"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": {
+          "$slot": "record_created_time"
+        },
+        "id": "fld9Qq7KQR",
+        "name": "日期",
+        "style": {
+          "format": "yyyy-MM-dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "description": "自动计算，无需填写",
+        "expression": "[体重记录].FILTER(AND(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期]))),CurrentValue.[月份]=[月份])).[记录日].UNIQUE().COUNTA()",
+        "id": "fldsdCZPMt",
+        "name": "本月记录天数",
+        "type": "formula"
+      },
+      {
+        "description": "本人最早有效记录的体重减去本行体重；首日为0，正数为累计减重，负数为累计增重。补录更早日期后会自动更新起点。",
+        "expression": "IF(OR(ISBLANK([成员]),ISBLANK([日期]),NOT([体重（斤）]\u003e0)),\"\",IFERROR(ROUND(FIRST([体重记录].FILTER(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期])))).SORTBY([体重记录].[日期],TRUE).[体重（斤）])-[体重（斤）],1),\"\"))",
+        "id": "fldNlWhojl",
+        "name": "共减重",
+        "type": "formula"
+      },
+      {
+        "description": "用于个人手机常显数值图表的自动数据列，非本人记录留空。",
+        "expression": "IF([成员]=\"与乐\",[体重（斤）],\"\")",
+        "id": "fldEOCw5nG",
+        "name": "与乐图表体重（斤）",
+        "type": "formula"
+      }
+    ],
+    "total": 30
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

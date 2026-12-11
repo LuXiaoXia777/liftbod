@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "frequency gate",
+    "today is first day",
+    "training and rest colors",
+    "mouse horizontal drag",
+    "auto shift toggle",
+    "regenerate cancel and confirm",
+    "withdraw cancel and confirm",
+    "rejoin frequency gate",
+    "completed date state"
+  ],
+  "errors": []
+}

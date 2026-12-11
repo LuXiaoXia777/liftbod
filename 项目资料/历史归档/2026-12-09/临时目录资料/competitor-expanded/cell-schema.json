@@ -1,0 +1,446 @@
+{
+  "description": "【维度】行列数必须与 range 完全一致：'A1:C2'→[[_,_,_],[_,_,_]]（2行×3列），'B5:B7'→[[_],[_],[_]]（3行×1列），'A1'→[[_]]（1×1）。不修改的单元格填 {}。【内容字段，只能选一个】value（普通值）/ formula（公式，以 = 开头）/ rich_text（富文本）/ multiple_values（多值）。【可叠加字段，可与内容字段自由组合】cell_styles、border_styles、note、data_validation。【增量】所有字段均为增量更新，未传字段保留原值不变。",
+  "items": {
+    "items": {
+      "properties": {
+        "border_styles": {
+          "description": "单元格边框配置，含 top/bottom/left/right 四个方向，每个方向的结构相同（见 top）。",
+          "properties": {
+            "bottom": {
+              "properties": {
+                "color": {
+                  "description": "边框颜色（十六进制，例如 \"#000000\"）",
+                  "type": "string"
+                },
+                "style": {
+                  "description": "边框线型；传 \"none\" 表示清除该方向边框（无边框线）",
+                  "enum": [
+                    "solid",
+                    "dashed",
+                    "dotted",
+                    "double",
+                    "none"
+                  ],
+                  "type": "string"
+                },
+                "weight": {
+                  "description": "边框粗细/线宽",
+                  "enum": [
+                    "thin",
+                    "medium",
+                    "thick"
+                  ],
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "left": {
+              "properties": {
+                "color": {
+                  "description": "边框颜色（十六进制，例如 \"#000000\"）",
+                  "type": "string"
+                },
+                "style": {
+                  "description": "边框线型；传 \"none\" 表示清除该方向边框（无边框线）",
+                  "enum": [
+                    "solid",
+                    "dashed",
+                    "dotted",
+                    "double",
+                    "none"
+                  ],
+                  "type": "string"
+                },
+                "weight": {
+                  "description": "边框粗细/线宽",
+                  "enum": [
+                    "thin",
+                    "medium",
+                    "thick"
+                  ],
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "right": {
+              "properties": {
+                "color": {
+                  "description": "边框颜色（十六进制，例如 \"#000000\"）",
+                  "type": "string"
+                },
+                "style": {
+                  "description": "边框线型；传 \"none\" 表示清除该方向边框（无边框线）",
+                  "enum": [
+                    "solid",
+                    "dashed",
+                    "dotted",
+                    "double",
+                    "none"
+                  ],
+                  "type": "string"
+                },
+                "weight": {
+                  "description": "边框粗细/线宽",
+                  "enum": [
+                    "thin",
+                    "medium",
+                    "thick"
+                  ],
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "top": {
+              "properties": {
+                "color": {
+                  "description": "边框颜色（十六进制，例如 \"#000000\"）",
+                  "type": "string"
+                },
+                "style": {
+                  "description": "边框线型；传 \"none\" 表示清除该方向边框（无边框线）",
+                  "enum": [
+                    "solid",
+                    "dashed",
+                    "dotted",
+                    "double",
+                    "none"
+                  ],
+                  "type": "string"
+                },
+                "weight": {
+                  "description": "边框粗细/线宽",
+                  "enum": [
+                    "thin",
+                    "medium",
+                    "thick"
+                  ],
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object"
+        },
+        "cell_styles": {
+          "description": "单元格样式属性，包括字体、颜色、对齐方式和数字格式",
+          "properties": {
+            "background_color": {
+              "description": "背景颜色（十六进制，例如 \"#ffffff\"）",
+              "type": "string"
+            },
+            "font_color": {
+              "description": "字体颜色（十六进制，例如 \"#000000\"）",
+              "type": "string"
+            },
+            "font_family": {
+              "description": "字体名称/字族（例如 \"Arial\"、\"微软雅黑\"、\"宋体\"）",
+              "type": "string"
+            },
+            "font_line": {
+              "description": "字体线条样式",
+              "enum": [
+                "none",
+                "underline",
+                "line-through"
+              ],
+              "type": "string"
+            },
+            "font_size": {
+              "description": "字体大小（单位：px/像素，例如 10、12、14）",
+              "type": "number"
+            },
+            "font_style": {
+              "description": "字体样式",
+              "enum": [
+                "normal",
+                "italic"
+              ],
+              "type": "string"
+            },
+            "font_weight": {
+              "description": "字重",
+              "enum": [
+                "normal",
+                "bold"
+              ],
+              "type": "string"
+            },
+            "horizontal_alignment": {
+              "description": "水平对齐方式",
+              "enum": [
+                "left",
+                "center",
+                "right"
+              ],
+              "type": "string"
+            },
+            "number_format": {
+              "description": "数字格式（例如：文本用 \"@\"、数字用 \"0.00\"、货币用 \"$#,##0.00\"、日期用 \"mm/dd/yyyy\"）",
+              "type": "string"
+            },
+            "vertical_alignment": {
+              "description": "垂直对齐方式",
+              "enum": [
+                "top",
+                "middle",
+                "bottom"
+              ],
+              "type": "string"
+            },
+            "word_wrap": {
+              "description": "是否自动换行，默认溢出，可选自动换行或裁剪。",
+              "enum": [
+                "overflow",
+                "auto-wrap",
+                "word-clip"
+              ],
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "data_validation": {
+          "description": "数据验证配置。设为 null 可清除已有的数据验证。",
+          "nullable": true,
+          "properties": {
+            "enable_highlight": {
+              "description": "是否开启下拉选项的胶囊背景色高亮，仅 type='list'/'listFromRange' 生效。默认 true，自动按内置 10 色色板循环上色。仅当用户明确要求纯色下拉时才传 false。当用户要求按下拉项分别染色时，用本字段 + highlight_colors 一步搞定即可，不要走条件格式（条件格式是染整格背景，语义不符）。",
+              "type": "boolean"
+            },
+            "help_text": {
+              "description": "验证失败时显示的提示文本",
+              "type": "string"
+            },
+            "highlight_colors": {
+              "description": "下拉选项的胶囊背景色数组（十六进制，例如 [\"#FFE699\",\"#bff7d9\",\"#ffb3b3\"]）。按顺序对应（type='list' 对应 items；type='listFromRange' 按 range 内单元格行优先顺序，如 A1:A10 对应第 1-10 项；A1:B2 顺序为 A1,B1,A2,B2）。长度可以短于但不能长于；未指定项及不提供该字段时按内置 10 色色板循环补色。当 enable_highlight=false 时本字段被忽略。",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "items": {
+              "description": "列表选项",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "operator": {
+              "description": "比较运算符（type='number'/'date'/'textLength' 时必填）",
+              "enum": [
+                "equal",
+                "notEqual",
+                "greaterThan",
+                "greaterThanOrEqual",
+                "lessThan",
+                "lessThanOrEqual",
+                "between",
+                "notBetween"
+              ],
+              "type": "string"
+            },
+            "range": {
+              "description": "源数据区域（type='listFromRange' 时必填，格式：'SheetName!A1:A10'）",
+              "type": "string"
+            },
+            "support_multiple_values": {
+              "description": "列表验证是否支持多选（type='list'/'listFromRange' 时可选，默认 false）",
+              "type": "boolean"
+            },
+            "type": {
+              "description": "数据验证类型：list（下拉列表）、listFromRange（引用范围下拉列表）、number（数字）、date（日期）、textLength（文本长度）、checkbox（复选框）",
+              "enum": [
+                "list",
+                "listFromRange",
+                "number",
+                "date",
+                "textLength",
+                "checkbox"
+              ],
+              "type": "string"
+            },
+            "values": {
+              "description": "比较值（operator 为 'between'/'notBetween' 时需要两个值，其它运算符需要一个值）",
+              "items": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "type": "object"
+        },
+        "formula": {
+          "description": "以 '=' 开头的单元格公式（例如：'=SUM(A1:A10)'）。公式必须写在此字段，而不是 'value'。",
+          "type": "string"
+        },
+        "multiple_values": {
+          "description": "多值内容，用于支持多选的列表验证单元格。设置后会忽略 value 和 rich_text 字段。",
+          "items": {
+            "properties": {
+              "format": {
+                "description": "可选的数字格式（例如 '$#,##0.00'）",
+                "type": "string"
+              },
+              "value": {
+                "description": "值（文本、数字、布尔）",
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "boolean"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "value"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "note": {
+          "description": "单元格批注/备注。设为 null 可清除已有的批注。",
+          "nullable": true,
+          "type": "string"
+        },
+        "rich_text": {
+          "description": "富文本内容。设置后会忽略 value 字段。可包含带样式的文本段 text、超链接 link、@提及 mention、单元格图片 embed-image、附件 attachment。",
+          "items": {
+            "properties": {
+              "attachment_name": {
+                "description": "附件文件名称（仅 type='attachment' 时使用，配合 attachment_reference_id 使用，创建新附件时必填）",
+                "type": "string"
+              },
+              "attachment_token": {
+                "description": "附件文件 token，通过飞书 Drive 上传获取（仅 type='attachment' 时可选，修改已有附件时可从 get_cell_range 获取）",
+                "type": "string"
+              },
+              "attachment_uri": {
+                "description": "附件文件 reference_id（仅 type='attachment' 时使用，与 attachment_token 二选一，如`\u003c|attachment|\u003e:abcdef` 或者 `\u003c|superscript|\u003e:abcdef-\u003c|attachment|\u003e:abcdef`，其中 `abcdef` 为实际的对象 ID，占位符仅用于示意）",
+                "type": "string"
+              },
+              "file_size": {
+                "description": "附件文件大小（字节，仅 type='attachment' 时使用）",
+                "type": "number"
+              },
+              "image_height": {
+                "description": "图片高度（像素，仅 type='embed-image' 时使用）",
+                "type": "number"
+              },
+              "image_name": {
+                "description": "图片名称（仅 type='embed-image' 时使用，创建新图片时必填）",
+                "type": "string"
+              },
+              "image_token": {
+                "description": "图片文件 token（仅 type='embed-image' 时可选，修改已有图片时可从 get_cell_range 获取）",
+                "type": "string"
+              },
+              "image_uri": {
+                "description": "图片文件 reference_id（仅 type='embed-image' 时使用，与 image_token 二选一，如`\u003c|image|\u003e:abcdef` 或者 `\u003c|superscript|\u003e:abcdef-\u003c|image|\u003e:abcdef`，其中 `abcdef` 为实际的对象 ID，占位符仅用于示意）",
+                "type": "string"
+              },
+              "image_width": {
+                "description": "图片宽度（像素，仅 type='embed-image' 时使用）",
+                "type": "number"
+              },
+              "link": {
+                "description": "超链接地址（type='link' 时必填）；@文档 mention（mention_type 非 0）时也必填，传文档 URL（如搜索结果里的文档链接），否则卡片不可点。@人（mention_type=0）不需要传",
+                "type": "string"
+              },
+              "mention_token": {
+                "description": "@提及目标的 token，如 userId 或 fileId（仅 type='mention' 时必填）",
+                "type": "string"
+              },
+              "mention_type": {
+                "description": "@提及类型编号（仅 type='mention' 时可选）。0 或不填=@用户；@文件时按类型取：1=文档 3=电子表格 8=多维表格 11=思维笔记 12=文件 15=旧版幻灯片 16=知识库 22=新版文档 30=幻灯片 38=画板",
+                "enum": [
+                  0,
+                  1,
+                  3,
+                  8,
+                  11,
+                  12,
+                  15,
+                  16,
+                  22,
+                  30,
+                  38
+                ],
+                "type": "number"
+              },
+              "mime_type": {
+                "description": "附件 MIME 类型（仅 type='attachment' 时使用，例如 'application/pdf'）",
+                "type": "string"
+              },
+              "notify": {
+                "description": "是否发送通知（仅 type='mention' 时可选，默认 true）",
+                "type": "boolean"
+              },
+              "style": {
+                "description": "文本段样式（仅 type='text' 时生效），结构同 cell_styles",
+                "type": "object"
+              },
+              "text": {
+                "description": "显示文本",
+                "type": "string"
+              },
+              "type": {
+                "description": "段类型",
+                "enum": [
+                  "text",
+                  "link",
+                  "mention",
+                  "embed-image",
+                  "attachment"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "text"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "value": {
+          "description": "静态单元格值（文本、数字、布尔）。公式请优先使用 'formula' 字段；如果误把以 '=' 开头的公式字符串写到这里，工具会按 Excel 语义自动识别为公式入库，但仍应按 'formula' 字段的契约传参。",
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            }
+          ]
+        }
+      },
+      "type": "object"
+    },
+    "type": "array"
+  },
+  "type": "array"
+}

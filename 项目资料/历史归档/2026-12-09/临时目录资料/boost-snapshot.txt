@@ -1,0 +1,456 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: (current) [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+### Page
+- Page URL: https://www.youtube.com/@TrainWithBoostcamp
+- Page Title: Boostcamp App - YouTube
+- Console: 7 errors, 2 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e23] [cursor=pointer]
+      - generic [ref=e27]:
+        - search [ref=e28]:
+          - generic [ref=e30]:
+            - combobox "搜索" [ref=e33]
+            - button "Search" [ref=e34] [cursor=pointer]
+        - generic [ref=e39]:
+          - button "通过语音搜索内容" [ref=e41] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e46]:
+        - button "设置" [ref=e51] [cursor=pointer]
+        - link "登录" [ref=e57] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540TrainWithBoostcamp&hl=zh-CN&ec=65620
+  - navigation [ref=e61]:
+    - generic [ref=e62]:
+      - link "首页" [ref=e64] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e70] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e76] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e82] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e87]:
+    - main [ref=e88]:
+      - generic [ref=e95]:
+        - generic [ref=e109]:
+          - heading "Boostcamp App" [level=1] [ref=e111]
+          - generic [ref=e112]:
+            - group [ref=e113]:
+              - generic [ref=e114]: "@TrainWithBoostcamp"
+            - generic [aria-hidden] [ref=e115]: •
+            - group [ref=e116]:
+              - generic "1,430位订阅者" [ref=e117]: 1430位订阅者
+              - generic [aria-hidden] [ref=e118]: •
+              - generic [ref=e119]: 342 个视频
+          - generic [ref=e121] [cursor=pointer]:
+            - generic [ref=e122]: Boostcamp is the last weight training app you'll ever need. Follow progression-based workout programs made by evidence-based coaches, create your own custom workouts, and track your training analytics.
+            - button "说明。Boostcamp is the last weight training app you'll ever need. …点按即可了解详情。" [ref=e123]:
+              - generic [ref=e124]: …更多
+          - generic [ref=e125]:
+            - link "boostcamp.app" [ref=e130] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWlNCT3JnYUtKSGVKaHdkcUR6WHM2RHxBQnJ0NjltakkycUwxbHVaQjM1bExJVzJ0MGZka1BXY0JPTTNBYWxfaDJiR0k3cmFISkx1dkxnWGFGMDM1aGpvV0hweTZlVUNfaWFiWFFPY2I3WEZMdzhVM1BNakJVdXoxUmxy&q=https%3A%2F%2Fwww.boostcamp.app%2F
+            - button "和另外 1 个链接" [ref=e137] [cursor=pointer]
+          - button "订阅" [ref=e141] [cursor=pointer]
+        - tablist [ref=e148]:
+          - tablist [ref=e152]:
+            - tab "首页" [selected] [ref=e153] [cursor=pointer]
+            - tab "视频" [ref=e155] [cursor=pointer]
+            - tab "Shorts" [ref=e157] [cursor=pointer]
+            - tab "播客" [ref=e159] [cursor=pointer]
+            - tab "播放列表" [ref=e161] [cursor=pointer]
+            - tab "帖子" [ref=e163] [cursor=pointer]
+            - button "搜索" [ref=e168] [cursor=pointer]
+      - generic [ref=e177]:
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - heading "Shorts" [level=2] [ref=e187]
+            - button "其他操作" [ref=e193] [cursor=pointer]
+          - generic [ref=e198]:
+            - generic [ref=e201]:
+              - generic [ref=e203]:
+                - link [aria-hidden] [ref=e204] [cursor=pointer]:
+                  - /url: /shorts/duKCeZRF9Bs
+                - generic [ref=e208] [cursor=pointer]:
+                  - generic [ref=e209]:
+                    - heading [level=3] [ref=e210]:
+                      - link "Training Legs 3 Times a Week Be Like..." [ref=e211]:
+                        - /url: /shorts/duKCeZRF9Bs
+                    - generic [aria-hidden] [ref=e212]: 1.2万次观看
+                  - button "其他操作" [ref=e214]
+              - generic [ref=e219]:
+                - link [aria-hidden] [ref=e220] [cursor=pointer]:
+                  - /url: /shorts/LKaGdZaoWhM
+                - generic [ref=e224] [cursor=pointer]:
+                  - generic [ref=e225]:
+                    - heading [level=3] [ref=e226]:
+                      - link "BUILD Your Own Workout Program FREE" [ref=e227]:
+                        - /url: /shorts/LKaGdZaoWhM
+                    - generic [aria-hidden] [ref=e228]: 1496次观看
+                  - button "其他操作" [ref=e230]
+              - generic [ref=e235]:
+                - link [aria-hidden] [ref=e236] [cursor=pointer]:
+                  - /url: /shorts/A5c55BakjL0
+                - generic [ref=e240] [cursor=pointer]:
+                  - generic [ref=e241]:
+                    - heading [level=3] [ref=e242]:
+                      - link "Waking Up For a Morning Workout Be Like..." [ref=e243]:
+                        - /url: /shorts/A5c55BakjL0
+                    - generic [aria-hidden] [ref=e244]: 722次观看
+                  - button "其他操作" [ref=e246]
+              - generic [ref=e251]:
+                - link [aria-hidden] [ref=e252] [cursor=pointer]:
+                  - /url: /shorts/Eo31niFCqHM
+                - generic [ref=e256] [cursor=pointer]:
+                  - generic [ref=e257]:
+                    - heading [level=3] [ref=e258]:
+                      - link "Balancing Working Out, Work, and Fifa, Be Like..." [ref=e259]:
+                        - /url: /shorts/Eo31niFCqHM
+                    - generic [aria-hidden] [ref=e260]: 1548次观看
+                  - button "其他操作" [ref=e262]
+              - generic [ref=e267]:
+                - link [aria-hidden] [ref=e268] [cursor=pointer]:
+                  - /url: /shorts/QsbgkH-96Ww
+                - generic [ref=e272] [cursor=pointer]:
+                  - generic [ref=e273]:
+                    - heading [level=3] [ref=e274]:
+                      - link "Why You Look WORSE When You Get Leaner The TRUTH!" [ref=e275]:
+                        - /url: /shorts/QsbgkH-96Ww
+                    - generic [aria-hidden] [ref=e276]: 404次观看
+                  - button "其他操作" [ref=e278]
+              - generic [ref=e283]:
+                - link [aria-hidden] [ref=e284] [cursor=pointer]:
+                  - /url: /shorts/nbNIqUsYSgQ
+                - generic [ref=e288] [cursor=pointer]:
+                  - generic [ref=e289]:
+                    - heading [level=3] [ref=e290]:
+                      - link "You HAVE To Check Out This FREE Workout App" [ref=e291]:
+                        - /url: /shorts/nbNIqUsYSgQ
+                    - generic [aria-hidden] [ref=e292]: 192次观看
+                  - button "其他操作" [ref=e294]
+            - button "下一批" [ref=e300] [cursor=pointer]
+        - generic [ref=e307]:
+          - heading [level=2] [ref=e310]:
+            - link "视频" [ref=e313] [cursor=pointer]:
+              - /url: /@TrainWithBoostcamp/videos?view=0&sort=dd&shelf_id=2
+          - generic [ref=e316]:
+            - generic [ref=e319]:
+              - generic [ref=e321] [cursor=pointer]:
+                - link [aria-hidden] [ref=e322]:
+                  - /url: /watch?v=rLdoc3mkPa8
+                  - img [ref=e328]:
+                    - generic [aria-hidden] [ref=e329]: 11:35
+                - generic [ref=e331]:
+                  - generic [ref=e332]:
+                    - heading [level=3] [ref=e333]:
+                      - link "Arnold Classic 2026 Was INSANE… Craziest Booths, Fitness Fads, and Influencers 11分钟35秒钟" [ref=e334]:
+                        - /url: /watch?v=rLdoc3mkPa8
+                        - text: Arnold Classic 2026 Was INSANE… Craziest Booths, Fitness Fads, and Influencers
+                    - generic [ref=e336]:
+                      - group [ref=e337]:
+                        - generic [ref=e338]: Boostcamp App
+                        - generic [ref=e339]: 和Bruce
+                      - group [ref=e340]:
+                        - generic "161次观看" [ref=e344]: "161"
+                        - generic "8个月前" [ref=e345]
+                  - button "其他操作" [ref=e348]
+              - generic [ref=e353] [cursor=pointer]:
+                - link [aria-hidden] [ref=e354]:
+                  - /url: /watch?v=KSq8AeAd2Wo
+                  - img [ref=e360]:
+                    - generic [aria-hidden] [ref=e361]: 1:13:26
+                - generic [ref=e363]:
+                  - generic [ref=e364]:
+                    - heading [level=3] [ref=e365]:
+                      - 'link "Muscle Building Wisdom - Fazlifts | Boostcamp Podcast #11 1小时13分钟" [ref=e366]':
+                        - /url: /watch?v=KSq8AeAd2Wo
+                        - text: "Muscle Building Wisdom - Fazlifts | Boostcamp Podcast #11"
+                    - group [ref=e369]:
+                      - generic "1,456次观看" [ref=e373]: "1456"
+                      - generic "1年前" [ref=e374]
+                  - button "其他操作" [ref=e377]
+              - generic [ref=e382] [cursor=pointer]:
+                - link [aria-hidden] [ref=e383]:
+                  - /url: /watch?v=iUvcA0NHRpY
+                  - img [ref=e389]:
+                    - generic [aria-hidden] [ref=e390]: 56:36
+                - generic [ref=e392]:
+                  - generic [ref=e393]:
+                    - heading [level=3] [ref=e394]:
+                      - link "How to Become a Hybrid Athlete with Bryan Boorstein 56分钟" [ref=e395]:
+                        - /url: /watch?v=iUvcA0NHRpY
+                        - text: How to Become a Hybrid Athlete with Bryan Boorstein
+                    - group [ref=e398]:
+                      - generic "707次观看" [ref=e402]: "707"
+                      - generic "2年前" [ref=e403]
+                  - button "其他操作" [ref=e406]
+              - generic [ref=e411] [cursor=pointer]:
+                - link [aria-hidden] [ref=e412]:
+                  - /url: /watch?v=J0VyRkkRIac
+                  - img [ref=e418]:
+                    - generic [aria-hidden] [ref=e419]: 2:09
+                - generic [ref=e421]:
+                  - generic [ref=e422]:
+                    - heading [level=3] [ref=e423]:
+                      - link "Effective Exercises and Strategies for Building Muscle 2分钟9秒钟" [ref=e424]:
+                        - /url: /watch?v=J0VyRkkRIac
+                        - text: Effective Exercises and Strategies for Building Muscle
+                    - group [ref=e427]:
+                      - generic "87次观看" [ref=e431]: "87"
+                      - generic "2年前" [ref=e432]
+                  - button "其他操作" [ref=e435]
+              - generic [ref=e440] [cursor=pointer]:
+                - link [aria-hidden] [ref=e441]:
+                  - /url: /watch?v=LkIQYu0RRsQ&pp=0gcJCagIAYcqIYzv
+                  - img [ref=e447]:
+                    - generic [aria-hidden] [ref=e448]: 2:32
+                - generic [ref=e450]:
+                  - generic [ref=e451]:
+                    - heading [level=3] [ref=e452]:
+                      - link "How to Choose the Right Squat Variation for Your Fitness Goals 2分钟32秒钟" [ref=e453]:
+                        - /url: /watch?v=LkIQYu0RRsQ&pp=0gcJCagIAYcqIYzv
+                        - text: How to Choose the Right Squat Variation for Your Fitness Goals
+                    - group [ref=e456]:
+                      - generic "161次观看" [ref=e460]: "161"
+                      - generic "2年前" [ref=e461]
+                  - button "其他操作" [ref=e464]
+              - generic [ref=e469] [cursor=pointer]:
+                - link [aria-hidden] [ref=e470]:
+                  - /url: /watch?v=ng15CRoZfzE
+                  - img [ref=e476]:
+                    - generic [aria-hidden] [ref=e477]: 1:05
+                - generic [ref=e479]:
+                  - generic [ref=e480]:
+                    - heading [level=3] [ref=e481]:
+                      - link "Transitioning From Bodybuilding to Strength Training 1分钟5秒钟" [ref=e482]:
+                        - /url: /watch?v=ng15CRoZfzE
+                        - text: Transitioning From Bodybuilding to Strength Training
+                    - group [ref=e485]:
+                      - generic "89次观看" [ref=e489]: "89"
+                      - generic "2年前" [ref=e490]
+                  - button "其他操作" [ref=e493]
+            - button "下一页" [ref=e499] [cursor=pointer]
+        - generic [ref=e506]:
+          - heading [level=2] [ref=e509]:
+            - link "帖子" [ref=e512] [cursor=pointer]:
+              - /url: /channel/UCLswqrS40x_rspbqwuTu5cw/posts
+          - generic [ref=e515]:
+            - generic [ref=e518]:
+              - 'link "Boostcamp App • 8个月前 239 lbs in January 2024 @tony_jabroni to 155 lbs by March 30, 2025 🤯 Huge congrats to Tony on an unreal transformation serious weight loss serious muscle gain serious discipline 💪 Are you on your grind toward your goal this year? 👀 . . . Follow a training plan FREE on Boostcamp 💪 #WeightLossTransformation #MuscleGain #FitnessMotivation 为这个帖子点赞，已有 4 人点赞 tooltip 4 次赞 不喜欢这个帖子 tooltip 分享 tooltip 评论 tooltip" [ref=e520] [cursor=pointer]':
+                - generic [ref=e521]:
+                  - link [aria-hidden] [ref=e523]:
+                    - /url: /@TrainWithBoostcamp
+                  - link "Boostcamp App" [ref=e527]:
+                    - /url: /@TrainWithBoostcamp
+                  - generic [ref=e528]: •
+                  - link "8个月前" [ref=e530]:
+                    - /url: /post/UgkxHX8b-TMGkIs8HDvaZfPyk4YSzPeS8CTp
+                - generic [ref=e531]:
+                  - generic [ref=e533]:
+                    - text: 239 lbs in January 2024 @tony_jabroni to 155 lbs by March 30, 2025 🤯 Huge congrats to Tony on an unreal transformation serious weight loss serious muscle gain serious discipline 💪 Are you on your grind toward your goal this year? 👀 . . . Follow a training plan FREE on Boostcamp 💪
+                    - link "#WeightLossTransformation" [ref=e534]:
+                      - /url: /hashtag/weightlosstransformation
+                    - link "#MuscleGain" [ref=e535]:
+                      - /url: /hashtag/musclegain
+                    - link "#FitnessMotivation" [ref=e536]:
+                      - /url: /hashtag/fitnessmotivation
+                  - generic [ref=e537]:
+                    - group
+                - generic [ref=e548]:
+                  - generic [ref=e549]:
+                    - link "为这个帖子点赞，已有 4 人点赞" [ref=e551]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic "4 次赞" [ref=e555]: "4"
+                  - generic [ref=e556]:
+                    - link "不喜欢这个帖子" [ref=e558]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic [ref=e563]:
+                    - button "分享" [ref=e565]
+                    - tooltip "tooltip"
+                  - generic [ref=e570]:
+                    - link "评论" [ref=e572]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252Fpost%252FUgkxHX8b-TMGkIs8HDvaZfPyk4YSzPeS8CTp&hl=zh-CN
+                    - tooltip "tooltip"
+              - link "Boostcamp App • 10个月前 为这个帖子点赞，已有 3 人点赞 tooltip 3 次赞 不喜欢这个帖子 tooltip 分享 tooltip 评论 tooltip" [ref=e577] [cursor=pointer]:
+                - generic [ref=e578]:
+                  - link [aria-hidden] [ref=e580]:
+                    - /url: /@TrainWithBoostcamp
+                  - link "Boostcamp App" [ref=e584]:
+                    - /url: /@TrainWithBoostcamp
+                  - generic [ref=e585]: •
+                  - link "10个月前" [ref=e587]:
+                    - /url: /post/Ugkx85QKNvx-sa5jrgg22apfx-zkKBbWrbSW
+                - generic [ref=e589]:
+                  - group
+                - generic [ref=e596]:
+                  - generic [ref=e597]:
+                    - link "为这个帖子点赞，已有 3 人点赞" [ref=e599]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic "3 次赞" [ref=e603]: "3"
+                  - generic [ref=e604]:
+                    - link "不喜欢这个帖子" [ref=e606]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic [ref=e611]:
+                    - button "分享" [ref=e613]
+                    - tooltip "tooltip"
+                  - generic [ref=e618]:
+                    - link "评论" [ref=e620]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252Fpost%252FUgkx85QKNvx-sa5jrgg22apfx-zkKBbWrbSW&hl=zh-CN
+                    - tooltip "tooltip"
+              - link "Boostcamp App • 10个月前 为这个帖子点赞，已有 2 人点赞 tooltip 2 次赞 不喜欢这个帖子 tooltip 分享 tooltip 1 条评论 tooltip" [ref=e625] [cursor=pointer]:
+                - generic [ref=e626]:
+                  - link [aria-hidden] [ref=e628]:
+                    - /url: /@TrainWithBoostcamp
+                  - link "Boostcamp App" [ref=e632]:
+                    - /url: /@TrainWithBoostcamp
+                  - generic [ref=e633]: •
+                  - link "10个月前" [ref=e635]:
+                    - /url: /post/UgkxSRXjXUzqCbgoBuFxyAAjyLmOGcmshf1F
+                - generic [ref=e637]:
+                  - group
+                - generic [ref=e643]:
+                  - generic [ref=e644]:
+                    - link "为这个帖子点赞，已有 2 人点赞" [ref=e646]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic "2 次赞" [ref=e650]: "2"
+                  - generic [ref=e651]:
+                    - link "不喜欢这个帖子" [ref=e653]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic [ref=e658]:
+                    - button "分享" [ref=e660]
+                    - tooltip "tooltip"
+                  - generic [ref=e665]:
+                    - link "1 条评论" [ref=e667]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252Fpost%252FUgkxSRXjXUzqCbgoBuFxyAAjyLmOGcmshf1F&hl=zh-CN
+                      - generic: "1"
+                    - tooltip "tooltip"
+              - link "Boostcamp App • 11个月前 为这个帖子点赞，已有 1 人点赞 tooltip 1 次赞 不喜欢这个帖子 tooltip 分享 tooltip 评论 tooltip" [ref=e672] [cursor=pointer]:
+                - generic [ref=e673]:
+                  - link [aria-hidden] [ref=e675]:
+                    - /url: /@TrainWithBoostcamp
+                  - link "Boostcamp App" [ref=e678]:
+                    - /url: /@TrainWithBoostcamp
+                  - generic [ref=e679]: •
+                  - link "11个月前" [ref=e681]:
+                    - /url: /post/Ugkxx9EiK1G7SqQ88J6GMQs7BnKqWlJRAT-3
+                - generic [ref=e683]:
+                  - group
+                - generic [ref=e689]:
+                  - generic [ref=e690]:
+                    - link "为这个帖子点赞，已有 1 人点赞" [ref=e692]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic "1 次赞" [ref=e696]: "1"
+                  - generic [ref=e697]:
+                    - link "不喜欢这个帖子" [ref=e699]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic [ref=e704]:
+                    - button "分享" [ref=e706]
+                    - tooltip "tooltip"
+                  - generic [ref=e711]:
+                    - link "评论" [ref=e713]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252Fpost%252FUgkxx9EiK1G7SqQ88J6GMQs7BnKqWlJRAT-3&hl=zh-CN
+                    - tooltip "tooltip"
+              - link "Boostcamp App • 11个月前 为这个帖子点赞，已有 1 人点赞 tooltip 1 次赞 不喜欢这个帖子 tooltip 分享 tooltip 评论 tooltip" [ref=e718] [cursor=pointer]:
+                - generic [ref=e719]:
+                  - link [aria-hidden] [ref=e721]:
+                    - /url: /@TrainWithBoostcamp
+                  - link "Boostcamp App" [ref=e724]:
+                    - /url: /@TrainWithBoostcamp
+                  - generic [ref=e725]: •
+                  - link "11个月前" [ref=e727]:
+                    - /url: /post/UgkxxE3xzyGqSVB6e4cczPGxbtA96NZPvyza
+                - generic [ref=e729]:
+                  - group
+                - generic [ref=e735]:
+                  - generic [ref=e736]:
+                    - link "为这个帖子点赞，已有 1 人点赞" [ref=e738]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic "1 次赞" [ref=e742]: "1"
+                  - generic [ref=e743]:
+                    - link "不喜欢这个帖子" [ref=e745]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic [ref=e750]:
+                    - button "分享" [ref=e752]
+                    - tooltip "tooltip"
+                  - generic [ref=e757]:
+                    - link "评论" [ref=e759]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252Fpost%252FUgkxxE3xzyGqSVB6e4cczPGxbtA96NZPvyza&hl=zh-CN
+                    - tooltip "tooltip"
+              - link "Boostcamp App • 11个月前 为这个帖子点赞，已有 2 人点赞 tooltip 2 次赞 不喜欢这个帖子 tooltip 分享 tooltip 评论 tooltip" [ref=e764] [cursor=pointer]:
+                - generic [ref=e765]:
+                  - link [aria-hidden] [ref=e767]:
+                    - /url: /@TrainWithBoostcamp
+                  - link "Boostcamp App" [ref=e770]:
+                    - /url: /@TrainWithBoostcamp
+                  - generic [ref=e771]: •
+                  - link "11个月前" [ref=e773]:
+                    - /url: /post/UgkxF7Xic_180lHygSjZudoB7YHBp-ej_cly
+                - generic [ref=e775]:
+                  - group
+                - generic [ref=e785]:
+                  - generic [ref=e786]:
+                    - link "为这个帖子点赞，已有 2 人点赞" [ref=e788]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic "2 次赞" [ref=e792]: "2"
+                  - generic [ref=e793]:
+                    - link "不喜欢这个帖子" [ref=e795]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252F&hl=zh-CN
+                    - tooltip "tooltip"
+                  - generic [ref=e800]:
+                    - button "分享" [ref=e802]
+                    - tooltip "tooltip"
+                  - generic [ref=e807]:
+                    - link "评论" [ref=e809]:
+                      - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3D%252Fpost%252FUgkxF7Xic_180lHygSjZudoB7YHBp-ej_cly&hl=zh-CN
+                    - tooltip "tooltip"
+            - button "下一页" [ref=e815] [cursor=pointer]
+        - generic [ref=e822]:
+          - heading "联合创作的视频 全部播放" [level=2] [ref=e825]:
+            - generic [ref=e826]: 联合创作的视频
+            - link "全部播放" [ref=e831] [cursor=pointer]:
+              - /url: /watch_videos?video_ids=rLdoc3mkPa8&title=%E8%81%94%E5%90%88%E5%88%9B%E4%BD%9C%E7%9A%84%E8%A7%86%E9%A2%91
+          - generic [ref=e841] [cursor=pointer]:
+            - link [aria-hidden] [ref=e842]:
+              - /url: /watch?v=rLdoc3mkPa8
+              - img [ref=e848]:
+                - generic [aria-hidden] [ref=e849]: 11:35
+            - generic [ref=e851]:
+              - generic [ref=e852]:
+                - heading [level=3] [ref=e853]:
+                  - link "Arnold Classic 2026 Was INSANE… Craziest Booths, Fitness Fads, and Influencers 11分钟35秒钟" [ref=e854]:
+                    - /url: /watch?v=rLdoc3mkPa8
+                    - text: Arnold Classic 2026 Was INSANE… Craziest Booths, Fitness Fads, and Influencers
+                - generic [ref=e856]:
+                  - group [ref=e857]:
+                    - generic [ref=e858]: Boostcamp App
+                    - generic [ref=e859]: 和Bruce
+                  - group [ref=e860]:
+                    - generic "161次观看" [ref=e864]: "161"
+                    - generic "8个月前" [ref=e865]
+              - button "其他操作" [ref=e868]
+    - text: •
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T09-49-19-234Z.log#L11

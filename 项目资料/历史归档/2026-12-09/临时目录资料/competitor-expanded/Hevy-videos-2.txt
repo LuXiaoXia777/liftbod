@@ -1,0 +1,134 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: (current) [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+### Page
+- Page URL: https://www.youtube.com/@hevyapp/videos
+- Page Title: Hevy - YouTube
+- Console: 6 errors, 2 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e19] [cursor=pointer]
+      - generic [ref=e22]:
+        - search [ref=e23]:
+          - generic [ref=e25]:
+            - combobox "搜索" [ref=e28]
+            - button "Search" [ref=e29] [cursor=pointer]
+        - generic [ref=e34]:
+          - button "通过语音搜索内容" [ref=e36] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e41]:
+        - button "设置" [ref=e46] [cursor=pointer]
+        - link "登录" [ref=e50] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540hevyapp%252Fvideos&hl=zh-CN&ec=65620
+  - navigation [ref=e54]:
+    - generic [ref=e243]:
+      - link "首页" [ref=e245] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e251] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e257] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e263] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e55]:
+    - main [ref=e56]:
+      - generic [ref=e63]:
+        - generic [ref=e80]:
+          - heading "Hevy，已验证" [level=1] [ref=e82]:
+            - generic [ref=e83]: Hevy
+          - generic [ref=e87]:
+            - group [ref=e88]:
+              - generic [ref=e89]: "@hevyapp"
+            - generic [aria-hidden] [ref=e90]: •
+            - group [ref=e91]:
+              - generic "4,890位订阅者" [ref=e92]: 4890位订阅者
+              - generic [aria-hidden] [ref=e93]: •
+              - generic [ref=e94]: 48 个视频
+          - generic [ref=e96] [cursor=pointer]:
+            - generic [ref=e97]: Welcome! Hevy is a free social workout tracker that lets athletes log their workouts, analyze progress and be part of a community of +17M athletes. Get it on iOS and Android for free!
+            - button "说明。Welcome! Hevy is a free social workout tracker that lets ath…点按即可了解详情。" [ref=e98]:
+              - generic [ref=e99]: …更多
+          - generic [ref=e100]:
+            - link "hevyapp.com" [ref=e105] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWWJjRVZETEM3MFZVNUlSZUhpS05kSHxBQnJ0Njltd1VSbURSb09obmwwbkZPa0JGOFJlR3ZVM3IzZ2xoQ281aXMyUjBaZk1DNVdwZHkxbTBCalJNV3puYXZJRm9Ec0ZQM1RXSG5iSTJuQ28wdG90di1VbU96LUZ6UG5w&q=https%3A%2F%2Fwww.hevyapp.com%2F
+            - button "和另外 4 个链接" [ref=e110] [cursor=pointer]
+          - button "订阅" [ref=e114] [cursor=pointer]
+        - tablist [ref=e120]:
+          - tablist [ref=e126]:
+            - tab "首页" [ref=e127] [cursor=pointer]
+            - tab "视频" [selected] [ref=e129] [cursor=pointer]
+            - tab "Shorts" [ref=e131] [cursor=pointer]
+            - tab "播放列表" [ref=e133] [cursor=pointer]
+            - button "搜索" [ref=e138] [cursor=pointer]
+      - generic [ref=e149]:
+        - generic [ref=e153] [cursor=pointer]:
+          - link [aria-hidden] [ref=e154]:
+            - /url: /watch?v=zjCawAdEvhY
+            - img [ref=e160]:
+              - generic [aria-hidden] [ref=e161]: 5:44
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - heading [level=3] [ref=e165]:
+                - link "The Most Requested Hevy Feature Is Finally Here (+ 5 More Updates) | Product Updates 5分钟44秒钟" [ref=e166]:
+                  - /url: /watch?v=zjCawAdEvhY
+                  - text: The Most Requested Hevy Feature Is Finally Here (+ 5 More Updates) | Product Updates
+              - group [ref=e169]:
+                - generic "10万次观看" [ref=e171]: 10万
+                - generic "1个月前" [ref=e172]
+            - button "其他操作" [ref=e175]
+        - generic [ref=e182] [cursor=pointer]:
+          - link [aria-hidden] [ref=e183]:
+            - /url: /watch?v=fGu5KnGDBZg
+            - generic [ref=e184]:
+              - img [ref=e189]:
+                - generic [aria-hidden] [ref=e190]: 0:20
+              - generic:
+                - button [ref=e281]
+                - button [ref=e288]
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - heading [level=3] [ref=e194]:
+                - link "Don’t let the Gym Overwhelm You - Hevy Trainer 20秒钟" [ref=e195]:
+                  - /url: /watch?v=fGu5KnGDBZg
+                  - text: Don’t let the Gym Overwhelm You - Hevy Trainer
+              - group [ref=e198]:
+                - generic "1,651次观看" [ref=e200]: "1651"
+                - generic "7个月前" [ref=e201]
+            - button "其他操作" [ref=e204]
+        - generic [ref=e211] [cursor=pointer]:
+          - link [aria-hidden] [ref=e212]:
+            - /url: /watch?v=DcGawOfDqk4
+            - img [ref=e218]:
+              - generic [aria-hidden] [ref=e219]: 1:54
+          - generic [ref=e221]:
+            - generic [ref=e222]:
+              - heading [level=3] [ref=e223]:
+                - 'link "Hevy Trainer: Your Personalized Workout Coach for Strength & Muscle 1分钟54秒钟" [ref=e224]':
+                  - /url: /watch?v=DcGawOfDqk4
+                  - text: "Hevy Trainer: Your Personalized Workout Coach for Strength & Muscle"
+              - group [ref=e227]:
+                - generic "1.2万次观看" [ref=e229]: 1.2万
+                - generic "8个月前" [ref=e230]
+            - button "其他操作" [ref=e233]
+    - text: •
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T10-21-49-815Z.log#L10

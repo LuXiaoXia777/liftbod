@@ -1,0 +1,609 @@
+{
+  "approx_char_count": 5617,
+  "has_more": false,
+  "ranges": [
+    {
+      "actual_range": "A1:G19",
+      "cells": [
+        [
+          {
+            "value": "平台"
+          },
+          {
+            "value": "原标题／内容名称"
+          },
+          {
+            "value": "发布账号"
+          },
+          {
+            "value": "内容类型"
+          },
+          {
+            "value": "原始内容链接（点击打开）"
+          },
+          {
+            "value": "访问说明"
+          },
+          {
+            "value": "采集日期"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Hilary Duff Trains on Ladder | Hilary Duff Workout Plan"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=qnT01T7B1oo",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Ilana Muhlstein: Why More Protein, Less Food & More Cardio Aren’t Always Better"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=O90XjMmFi9Y",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "“Not Every Lift Is Worth the Damage” Sheamus former WWE Wrestler"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=gi9wIxp6--Q",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "How Women Should Train Through Fertility, Pregnancy & Perimenopause with Dr. Natalie Crawford"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=7rNGH6rMIK4",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Mat Fraser: What It Really Takes to Become the Fittest Man on Earth"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=3cACMumHruc",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Why Strength Training Matters More as You Age, with Dr. Gabrielle Lyon"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=9Wra_HK6wJc",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Watch This When Motivation Runs Out | Winter Arc Film"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=JwhDNJmq8E4",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "MAX | 6- Week Strength Programming Series on Ladder"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=vQ6F2GN_0b4",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Reload | 6-Week Strength Programming Series on Ladder"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=dtv6jhM1DcU",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Ladder Corporate Compliance Training with Hilary Duff | LiftBusters Enterprises"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=4NQljEeahjA",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Ladder Shred | 6-Week Strength Training Program on Ladder"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=26dk2TezuPc",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "The Making of Sustain | Ladder's 6-Week Strength Series"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=bsanMwowFX0",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "The Making of Max | Ladder's 6-Week Strength Series"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=xDu6SgDlXcQ",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "The Making of Reload | Ladder Video Shoot BTS"
+          },
+          {
+            "value": "Ladder | Strength Training Plans"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=fqGVLpwFn-Y",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "Instagram"
+          },
+          {
+            "value": "Sustain starts November 2nd."
+          },
+          {
+            "value": "@joinladder"
+          },
+          {
+            "value": "活动发布帖"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.instagram.com/p/De9tDlRJoIr/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "原站访问受限；由公开索引定位，未独立核验原帖。定位来源：https://imginn.com/p/De9tDlRJoIr/"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "Instagram"
+          },
+          {
+            "value": "It’s glute day– which exercise is Coach Kelly picking?"
+          },
+          {
+            "value": "@joinladder"
+          },
+          {
+            "value": "训练内容帖"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.instagram.com/p/DUlde1EDoBI/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "原站访问受限；由公开索引定位，未独立核验原帖。定位来源：https://imginn.com/p/DUlde1EDoBI/"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "官网内容"
+          },
+          {
+            "value": "Ladder | Your Daily Workout Plan"
+          },
+          {
+            "value": "Ladder"
+          },
+          {
+            "value": "产品宣传页面"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.joinladder.com/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "原站公开页面可读取。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "官网内容"
+          },
+          {
+            "value": "Ladder｜Vitality"
+          },
+          {
+            "value": "Ladder"
+          },
+          {
+            "value": "推广落地页面"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.joinladder.com/youtube/vitality",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "原站页面可检索；仅记录原始页面，不推断流量来源。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ]
+      ],
+      "col_indices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "range": "A1:G19",
+      "row_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "truncated": false
+    }
+  ],
+  "returned_cell_count": 133,
+  "revision": 11,
+  "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+}

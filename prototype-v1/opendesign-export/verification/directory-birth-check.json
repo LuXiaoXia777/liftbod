@@ -1,0 +1,16 @@
+{
+  "directoryStates": 86,
+  "passed": [
+    "bidirectional navigation",
+    "single active row",
+    "automatic onboarding highlight",
+    "dialog highlight",
+    "review does not overwrite saved data",
+    "resume original session",
+    "birth year/month/day",
+    "leap day validity",
+    "future date rejection",
+    "birthday persistence after reload"
+  ],
+  "errors": []
+}

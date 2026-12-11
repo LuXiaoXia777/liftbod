@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Liftbod · 产品设计规范</title>
+<style id="liftbod-foundations">
+:root {
+  --lb-ink: #1A1A1A;
+  --lb-accent: #FF781E;
+  --lb-page: #EDEEF0;
+  --lb-card: #FFFFFF;
+  --lb-subtle: #F1F1F1;
+  --lb-secondary: #666666;
+  --lb-muted: #999999;
+  --lb-line: #DADADA;
+  --lb-inactive: #D7D7D7;
+  --lb-danger: #ED1212;
+  --lb-font: Figtree, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --lb-caption: 12px; --lb-body: 14px; --lb-card-title: 16px; --lb-page-title: 18px;
+  --lb-icon-indicator: 12px; --lb-icon-inline: 16px; --lb-icon-control: 20px; --lb-icon-nav: 24px;
+  --lb-icon-stroke: 1.8; --lb-icon-stroke-emphasis: 2.25;
+  --lb-icon-hit: 44px;
+  --lb-tab-item-width: 68px; --lb-tab-height: 54px;
+  --lb-tab-selection-fill: color-mix(in srgb,var(--lb-ink) 9%,transparent);
+  --lb-month: 24px; --lb-brand: 32px; --lb-rest-timer: 48px;
+  --lb-space-4: 4px; --lb-space-6: 6px; --lb-space-8: 8px; --lb-space-10: 10px;
+  --lb-space-12: 12px; --lb-space-16: 16px; --lb-space-24: 24px; --lb-space-32: 32px; --lb-space-40: 40px;
+  --lb-radius-8: 8px; --lb-radius-12: 12px; --lb-radius-16: 16px;
+  --lb-radius-24: 24px; --lb-radius-32: 32px; --lb-radius-40: 40px;
+}
+.lb-icon { display:block; flex:none; fill:none; stroke:currentColor; stroke-width:var(--lb-icon-stroke); stroke-linecap:round; stroke-linejoin:round; }
+.lb-icon-indicator { width:var(--lb-icon-indicator); height:var(--lb-icon-indicator); }
+.lb-icon-inline { width:var(--lb-icon-inline); height:var(--lb-icon-inline); }
+.lb-icon-inline.lb-icon-emphasis { stroke-width:var(--lb-icon-stroke-emphasis); }
+.lb-icon-control { width:var(--lb-icon-control); height:var(--lb-icon-control); }
+.lb-icon-nav { width:var(--lb-icon-nav); height:var(--lb-icon-nav); }
+.lb-plan-marker {
+  box-sizing:border-box; display:inline-grid; place-items:center; flex:none;
+  width:var(--lb-icon-control); height:var(--lb-icon-control);
+  border:2px solid var(--lb-inactive); border-radius:50%; background:transparent;
+}
+.lb-plan-marker[data-state="current"] { border-color:var(--lb-ink); background:var(--lb-card); }
+.lb-plan-marker[data-state="complete"] { border-color:var(--lb-ink); background:var(--lb-ink); color:var(--lb-card); }
+.lb-tab-bar {
+  display:grid;
+  grid-template-columns:repeat(3,var(--lb-tab-item-width));
+  gap:var(--lb-space-4);
+  width:max-content;
+  height:var(--lb-tab-height);
+  padding:calc((var(--lb-tab-height) - var(--lb-icon-hit)) / 2);
+  border-radius:var(--lb-radius-40);
+}
+.lb-tab-bar::before,.lb-tab-bar::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  pointer-events:none;
+}
+.lb-tab-bar::before {
+  background:
+    linear-gradient(172deg,
+      color-mix(in srgb,var(--lb-card) 88%,transparent),
+      color-mix(in srgb,var(--lb-card) 72%,transparent) 49%,
+      color-mix(in srgb,var(--lb-card) 80%,transparent));
+  -webkit-backdrop-filter:blur(12px) saturate(140%) brightness(1.12);
+  backdrop-filter:blur(12px) saturate(140%) brightness(1.12);
+  box-shadow:
+    inset 0 2px 5px color-mix(in srgb,var(--lb-card) 58%,transparent),
+    inset 0 -1px 3px color-mix(in srgb,var(--lb-ink) 5%,transparent),
+    0 0 0 1px color-mix(in srgb,var(--lb-ink) 5%,transparent),
+    0 4px 12px color-mix(in srgb,var(--lb-ink) 9%,transparent);
+}
+.lb-tab-bar::after {
+  padding:1px;
+  background:
+    linear-gradient(154deg,
+      var(--lb-card),
+      color-mix(in srgb,var(--lb-card) 38%,transparent) 41%,
+      color-mix(in srgb,var(--lb-card) 20%,transparent) 64%,
+      color-mix(in srgb,var(--lb-card) 85%,transparent));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  mask-composite:exclude;
+}
+.lb-tab-button {
+  display:flex;
+  position:relative;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:2px;
+  min-height:var(--lb-icon-hit);
+  padding:0;
+  border:0;
+  border-radius:var(--lb-radius-32);
+  background:transparent;
+  color:var(--lb-ink);
+  font:600 calc(var(--lb-caption) - 2px)/1.1 var(--lb-font);
+  white-space:nowrap;
+}
+.lb-tab-glyph {
+  position:relative;
+  display:block;
+  flex:none;
+  width:var(--lb-icon-nav);
+  height:var(--lb-icon-nav);
+}
+.lb-tab-glyph[data-icon="trainingSelected"] {
+  background:url("app/assets/navigation/training-selected.svg") center no-repeat;
+}
+.lb-tab-glyph[data-icon="calendarSelected"] {
+  background:
+    url("app/assets/navigation/calendar-pin.svg") 7px 1px no-repeat,
+    url("app/assets/navigation/calendar-pin.svg") 15px 1px no-repeat,
+    url("app/assets/navigation/calendar-selected.svg") 1.87px 3px no-repeat;
+}
+.lb-tab-glyph[data-icon="calendarSelected"]::before {
+  content:"";
+  position:absolute;
+  width:3px;
+  height:3px;
+  top:12px;
+  left:5.3px;
+  border-radius:1px;
+  background:var(--lb-line);
+  box-shadow:4.167px 0 var(--lb-line), 0 4px var(--lb-line);
+}
+.lb-tab-button[aria-current="page"]::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  border-radius:inherit;
+  background:var(--lb-tab-selection-fill);
+  box-shadow:inset 0 1px 1px color-mix(in srgb,var(--lb-card) 50%,transparent);
+}
+.lb-tab-button[aria-current="page"] { isolation:isolate; }
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  .lb-tab-bar::before { background:var(--lb-subtle); }
+}
+@media (prefers-reduced-transparency:reduce) {
+  .lb-tab-bar::before {
+    background:var(--lb-card);
+    -webkit-backdrop-filter:none;
+    backdrop-filter:none;
+  }
+}
+.cycle-progress {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--lb-space-8);
+}
+.cycle-progress > span {
+  height: var(--lb-space-4);
+  background: var(--lb-inactive);
+  border-radius: var(--lb-radius-8);
+  overflow: hidden;
+}
+.cycle-progress > span > i {
+  display: block;
+  height: 100%;
+  background: var(--lb-accent);
+  border-radius: inherit;
+}
+</style><style>
+*{box-sizing:border-box}body{margin:0;background:var(--lb-page);color:var(--lb-ink);font:var(--lb-body)/1.6 var(--lb-font)}a{color:inherit;text-underline-offset:4px}main,header>div{width:min(1040px,92vw);margin:auto}header{background:var(--lb-ink);color:var(--lb-card)}header>div{padding:36px 0 30px}.brand{color:var(--lb-accent);font-size:var(--lb-brand);font-weight:800;letter-spacing:-1px}.top{display:flex;justify-content:space-between;align-items:center}.top a{font-size:var(--lb-caption)}h1{font-size:clamp(32px,5vw,54px);letter-spacing:-.05em;margin:25px 0 4px;line-height:1.15}header p{margin:10px 0 0}nav{display:flex;gap:20px;flex-wrap:wrap;margin:24px 0}section{padding:clamp(16px,4vw,32px);margin-bottom:16px;background:var(--lb-card);border-radius:var(--lb-radius-24)}h2{font-size:24px;margin:0 0 8px}p{margin:5px 0 16px}.colors,.examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}.swatch{border:1px solid var(--lb-line);border-radius:12px;overflow:hidden}.swatch i{display:block;height:42px;background:var(--swatch)}.swatch div{padding:9px 12px}.swatch small,.swatch code{display:block;color:var(--lb-secondary)}code{font:12px/1.5 ui-monospace,monospace}.type-row{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:10px 0;border-top:1px solid var(--lb-line)}.type-row small{color:var(--lb-secondary)}.examples article{background:var(--lb-subtle);border-radius:16px;padding:16px}.examples h3{margin:0 0 12px}.examples p{font-size:12px;color:var(--lb-secondary);margin:10px 0 0}.primary,.chip,.tag{display:inline-block;border-radius:32px;padding:7px 14px;font-weight:600}.primary,.chip{background:var(--lb-ink);color:var(--lb-card)}.tag,.progress i{background:var(--lb-accent);color:var(--lb-card)}.progress{display:block;height:8px;border-radius:8px;background:var(--lb-inactive);overflow:hidden}.progress i{display:block;height:100%;width:40%}.steps{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px}.steps span{display:grid;gap:8px;text-align:center;font-size:12px}.steps i{height:8px;width:var(--w);background:var(--lb-ink)}footer{margin:24px 0 40px;color:var(--lb-secondary)}
+.icon-note {
+  font-size:var(--lb-caption); color:var(--lb-secondary); margin:0;
+}
+.icon-guide {
+  list-style:none; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:var(--lb-space-8); margin:var(--lb-space-12) 0 var(--lb-space-16);
+}
+.icon-guide > li {
+  display:flex; flex-direction:column; gap:var(--lb-space-4); text-align:center;
+  align-items:center; padding:var(--lb-space-8) var(--lb-space-4) var(--lb-space-12);
+  background:var(--lb-subtle); border-radius:var(--lb-radius-12);
+}
+.icon-sample { min-height:var(--lb-icon-hit); display:grid; place-items:center; }
+.icon-guide b { font-size:var(--lb-caption); font-weight:500; line-height:1.4; }
+.icon-guide small { font-size:calc(var(--lb-caption) - 1px); color:var(--lb-secondary); }
+.icon-tabs-heading { font-size:var(--lb-body); font-weight:600; margin:var(--lb-space-16) 0 0; }
+.tab-material {
+  display:grid;
+  justify-items:center;
+  align-items:center;
+  min-height:104px;
+  margin:var(--lb-space-12) 0 var(--lb-space-8);
+  border-radius:var(--lb-radius-16);
+  background:linear-gradient(125deg,var(--lb-line) 26%,var(--lb-card) 27% 60%,var(--lb-page) 61%);
+}
+.tab-material .lb-tab-bar { position:relative; }
+
+@media (max-width:420px) {
+  .icon-guide { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+</style></head><body><header><div><div class="top"><b class="brand">Liftbod</b><a href="https://www.figma.com/design/s4bYdkw5WAl1fq6wtN2HFg/Liftbod?node-id=122-1580">打开 Figma 规范 ↗</a></div><h1>产品设计规范</h1><p>黑色承载操作，橙色标记重点与进度。适用于训练、发现、日历以及首次引导。</p></div></header>
+<main><nav aria-label="规范目录"><a href="#color">配色</a><a href="#type">文字</a><a href="#layout">尺寸与间距</a><a href="#components">组件与状态</a><a href="#icons">图标</a><a href="#source">使用与来源</a></nav>
+<section id="color"><h2>配色</h2><p>页面以浅灰打底、白色承载内容。橙色底上的文字统一使用白色（#FFFFFF），包括状态标签和按钮。</p><div class="colors" id="swatches"></div></section>
+<section id="type"><h2>文字</h2><p>英文与数字优先使用原稿的 Figtree。中文使用系统中文字体，计时和重量值使用等宽数字。</p>
+<div id="samples"></div></section>
+<section id="layout"><h2>尺寸与间距</h2><p>沿用原稿的间距刻度，单位为 px。</p><div class="steps" id="spacing"></div><p style="margin:20px 0 0">圆角刻度为 8、12、16、24、32、40。官方计划卡样例为 343 × 120、圆角 24、左右内边距 12。已有计划的紧凑卡为 343 × 72、圆角 16。移动端宽度跟随容器。</p></section>
+<section id="components"><h2>组件与状态</h2><div class="examples">
+<article><h3>主操作</h3><span class="primary">开始训练</span><p>采用计划、开始训练、完成训练和保存用黑底白字。首屏只突出当前可执行的主操作。</p></article>
+<article><h3>训练记录</h3><p>浅灰顶栏显示深色计时和训练数据。暂停与继续用白色圆底和深色图标。已完成组用通栏浅橙底和黑底白勾。当前组用黑底白字组号、黑色数值和深色边框，后续组用灰色组号和数值。负数输入直接归零。次数或时长为 0 时，完成勾选不可用。</p></article>
+<article><h3>发现页切换</h3><p>「官方计划」和「我的计划」在页首左侧用文字切换。选中项为 24 px 黑字，另一项为 16 px 灰字。「新建个人计划」以橙底白字显示，悬浮在底部导航上方。</p></article>
+<article><h3>引导进度</h3><b>训练安排 · 8/11</b><div class="cycle-progress" style="margin-top:var(--lb-space-6)"><span><i></i></span><span><i></i></span><span><i style="width:25%"></i></span></div><p>引导分为身体信息（1–4 题）、训练目标与近况（5–7 题）、训练安排（8–11 题）。三段等宽，当前段按题号逐步填橙，后续段保留灰色。</p></article>
+<article><h3>训练时间轴</h3><p style="display:flex;align-items:center;gap:var(--lb-space-8);background:var(--lb-page);padding:var(--lb-space-8);border-radius:var(--lb-radius-8)"><span class="lb-plan-marker" data-state="complete" aria-hidden="true"><svg viewBox="0 -1 24 24" class="lb-icon lb-icon-inline lb-icon-emphasis"><path d="m5 12 4 4 10-10"/></svg></span>已完成 <span class="lb-plan-marker" data-state="current" aria-hidden="true"></span>当前 <span class="lb-plan-marker" data-state="upcoming" aria-hidden="true"></span>后续</p><p>三个节点均为 20 × 20 px。已完成用黑底白勾，当前可开练用黑边白底，后续用灰边和透明底。同一周的节点统一用浅灰虚线连接。上一节点被吸顶标题遮住时，收起通向该节点的线段。训练首页标题以空格分隔重点部位和目标。副标题以细竖线分隔计划周期和实际完成场次／本轮计划场次。训练首页滚动时固定计划标题和编辑入口，各周标题依次吸附在计划标题下方。默认定位到下一场可开练的训练，往回滑动可查看之前的训练日。</p></article>
+<article><h3>选中与标签</h3><span class="chip">上半身 ✓</span> <span class="tag">Pro</span><p>选项用黑底白字及勾选区分，Pro 标签取橙色强调；禁用项用弱化灰。</p></article>
+</div><p style="margin:18px 0 0">底部导航仅在「训练／发现／日历」三个一级页面显示，用选中底板和图标区分当前页面。内页使用左上角返回键回到来源页面，保留原先选中的日期。错误或危险操作使用语义红并配文字。</p></section>
+<section id="icons">
+<h2>图标</h2>
+<p class="icon-note">操作、导航和状态符号统一使用线框。24 × 24 视框的默认描边为 1.8，线端和转角用圆角。描边随图标尺寸等比缩放，12／16／20／24 px 图标的默认实际线宽分别为 0.9／1.2／1.5／1.8 px。训练计划的星标、编辑、卡片箭头和完成勾号使用 16 px 图标，实际线宽为 1.5 px。</p>
+<ul class="icon-guide" aria-label="常用图标">
+  <li><span class="icon-sample"><svg class="lb-icon lb-icon-indicator" data-icon="down" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 10 6 6 6-6"/></svg></span><b>状态指示</b><small>12 px · 展开</small></li>
+  <li><span class="icon-sample"><svg class="lb-icon lb-icon-inline" data-icon="edit" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5.5 4 4M4 20l4-1L20 7a2.8 2.8 0 0 0-4-4L4 15z"/></svg></span><b>行内操作</b><small>16 px · 编辑</small></li>
+  <li><span class="icon-sample"><svg class="lb-icon lb-icon-inline" data-icon="swap" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h17l-4.5-4.5M21 16H4l4.5 4.5"/></svg></span><b>行内操作</b><small>16 px · 替换</small></li>
+  <li><span class="icon-sample"><svg class="lb-icon lb-icon-control" data-icon="back" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></span><b>独立按钮</b><small>20 px · 返回</small></li>
+</ul>
+<h3 class="icon-tabs-heading">底部 Tab <small class="icon-note">24 px</small></h3>
+<div class="tab-material">
+  <div class="lb-tab-bar" aria-label="底部 Tab 材质示例">
+    <span class="lb-tab-button" aria-current="page"><span class="lb-tab-glyph" data-icon="trainingSelected" aria-hidden="true"></span>训练</span>
+    <span class="lb-tab-button"><svg class="lb-icon lb-icon-nav" data-icon="discover" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.9 8.1-2.5 5.3-5.3 2.5 2.5-5.3z"/></svg>发现</span>
+    <span class="lb-tab-button"><svg class="lb-icon lb-icon-nav" data-icon="calendar" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 2v3m8-3v3M3 9h18m-12 5 2 2 4-4"/></svg>日历</span>
+  </div>
+</div>
+<p class="icon-note">底部 Tab 每项宽 68 px，选中底板与该项等宽。训练、日历选中时沿用原组件的实心图标，发现沿用指南针。浮动底栏使用半透明浅色材质和细高光，在深色背景上也能读清图标及标签。时间轴、单选和复选可用实心底板表达选中，底板上的勾号仍用线框。系统状态栏、动作示意图和感受表情保留原有呈现方式。</p>
+<p class="icon-note">独立图标按钮的触控区域为 44 × 44 px 或更大。大幅结果提示可使用 32 px 图标。</p>
+</section>
+<section id="intake"><h2>首次定制</h2><p>引导用白底，顶部同一行放返回键、三段进度和题号。问题左对齐，选项每行一张，选中时用橙色边框和右侧标记。生日与身高用滚轮，体重用横向刻度尺，数值和单位始终可见。底部固定黑色主按钮，未选择时置灰。</p></section>
+<section id="content-layout"><h2>内容卡片与多语言排版</h2><p>训练首页、计划详情和训练总结使用页面灰与白底卡片。主黑用于标题、关键数值和主按钮，橙色用于完成标记与选中高亮。</p><p>标题、指标标签和按钮文案按容器宽度自然换行，卡片随内容增高。较长的指标与选项可纵向排布，表单留出独立区域，长页面通过滚动阅读。</p></section>
+<section id="source"><h2>使用与来源</h2><p>每次生成或修改原型，先对照本页，再引用本页定义的 <code>--lb-*</code>。交互模式与全部页面从本文件读取同一组样式值。新增页面沿用最接近的组件，新增颜色或独立视觉规则须先确认并在此更新。</p>
+<p>颜色及结构可对照 <a href="https://www.figma.com/design/s4bYdkw5WAl1fq6wtN2HFg/Liftbod?node-id=28-2810">首页 · 官方计划</a>、<a href="https://www.figma.com/design/s4bYdkw5WAl1fq6wtN2HFg/Liftbod?node-id=28-2260">计划卡 · 进度变体</a>、<a href="https://www.figma.com/design/s4bYdkw5WAl1fq6wtN2HFg/Liftbod?node-id=122-1580">设计规范 v1</a>和<a href="https://www.figma.com/design/s4bYdkw5WAl1fq6wtN2HFg/Liftbod?node-id=28-2356">底部 Tab 原组件</a>。原稿旧训练组另有蓝色状态；本版按已确认的黑橙方向，以橙色承接训练高亮。</p></section></main>
+<script>
+const css=getComputedStyle(document.documentElement);
+for(const [key,label,role] of [['ink','主黑','标题、主按钮、选中项'],['accent','强调橙','进度、当前节点、重点'],['page','页面灰','页面背景'],['card','白','卡片、反白文字'],['subtle','浅灰','辅助控件底色'],['secondary','次文字','时长、动作数及说明'],['muted','弱文字','非关键信息'],['line','分隔灰','边界和分隔'],['inactive','未激活灰','后续组及未完成轨道'],['danger','状态红','错误或危险操作']]){
+const token='--lb-'+key, v=css.getPropertyValue(token).trim(),card=document.createElement('div');card.className='swatch';card.style.setProperty('--swatch','var('+token+')');card.innerHTML='<i></i><div><b>'+label+' · '+v+'</b><small>'+role+'</small><code>'+token+'</code></div>';document.querySelector('#swatches').append(card);}
+for(const [role,size,weight,sample] of [['休息倒计时',48,700,'00:56'],['品牌字',32,800,'Liftbod'],['月份标题',24,800,'12 / 2026'],['页面标题',18,600,'训练日历'],['卡片标题',16,700,'肩背训练'],['正文',14,400,'查看今天的动作'],['辅助信息',12,400,'4 个动作 · 45 分钟']]){
+const row=document.createElement('div');row.className='type-row';row.innerHTML='<b style="font-size:'+size+'px;font-weight:'+weight+'">'+sample+'</b><small>'+role+' · '+size+' px / '+weight+'</small>';document.querySelector('#samples').append(row);}
+for(const size of [4,6,8,10,12,16,24,32,40]){const item=document.createElement('span');item.style.setProperty('--w','var(--lb-space-'+size+')');item.innerHTML='<i></i>'+size;document.querySelector('#spacing').append(item);}
+</script></body></html>

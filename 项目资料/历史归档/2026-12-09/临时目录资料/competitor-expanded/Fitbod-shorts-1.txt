@@ -1,0 +1,184 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: (current) [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+### Page
+- Page URL: https://www.youtube.com/@fitbodapp/shorts
+- Page Title: Fitbod - YouTube
+- Console: 6 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e23] [cursor=pointer]
+      - generic [ref=e26]:
+        - search [ref=e27]:
+          - generic [ref=e29]:
+            - combobox "搜索" [ref=e32]
+            - button "Search" [ref=e33] [cursor=pointer]
+        - generic [ref=e38]:
+          - button "通过语音搜索内容" [ref=e40] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e45]:
+        - button "设置" [ref=e50] [cursor=pointer]
+        - link "登录" [ref=e56] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540fitbodapp%252Fshorts&hl=zh-CN&ec=65620
+  - navigation [ref=e60]:
+    - generic [ref=e61]:
+      - link "首页" [ref=e63] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e69] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e75] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e81] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e86]:
+    - main [ref=e87]:
+      - generic [ref=e94]:
+        - generic [ref=e111]:
+          - heading "Fitbod" [level=1] [ref=e113]
+          - generic [ref=e114]:
+            - group [ref=e115]:
+              - generic [ref=e116]: "@fitbodapp"
+            - generic [aria-hidden] [ref=e117]: •
+            - group [ref=e118]:
+              - generic "1,530位订阅者" [ref=e119]: 1530位订阅者
+              - generic [aria-hidden] [ref=e120]: •
+              - generic [ref=e121]: 13 个视频
+          - generic [ref=e123] [cursor=pointer]:
+            - generic [ref=e124]: 🏋️ Welcome to Fitbod 🏋️
+            - button "说明。🏋️ Welcome to Fitbod 🏋️…点按即可了解详情。" [ref=e125]:
+              - generic [ref=e126]: …更多
+          - generic [ref=e127]:
+            - link "app.fitbod.me/onboarding" [ref=e132] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IYjYzZjRfNFdXVDYwMkZ4MHRGaElKaHxBQnJ0NjlrcTdpLURhQWlSc0Jzb1JnZXpxNzgwNU5wVDNsdndmZ3lVcVc3VTdqemJOTFZsMWY1Q3dyWDRtc2VGV3BwbEZ6MHM3d0hlRDJNcnBRTktGcC1kemtRQXdtZzhhMGdv&q=https%3A%2F%2Fapp.fitbod.me%2Fonboarding%3Fpayment%3D1%26code%3D7_DAYS_FREE%26utm_source%3Dhomepage%26utm_source_platform%3Ddesktop%26utm_content%3Dnav_bar%26utm_creative_format%3Dtry_fitbod_now
+            - button "和另外 1 个链接" [ref=e139] [cursor=pointer]
+          - button "订阅" [ref=e143] [cursor=pointer]
+        - tablist [ref=e149]:
+          - tablist [ref=e153]:
+            - tab "首页" [ref=e154] [cursor=pointer]
+            - tab "视频" [ref=e156] [cursor=pointer]
+            - tab "Shorts" [selected] [ref=e158] [cursor=pointer]
+            - button "搜索" [ref=e163] [cursor=pointer]
+      - generic [ref=e171]:
+        - tablist [ref=e174]:
+          - tab "最新" [selected] [ref=e175] [cursor=pointer]
+          - tab "最热门" [ref=e178] [cursor=pointer]
+          - tab "最早" [ref=e181] [cursor=pointer]
+        - generic [ref=e184]:
+          - generic [ref=e188]:
+            - link [aria-hidden] [ref=e189] [cursor=pointer]:
+              - /url: /shorts/bOiBNA2e15c
+            - generic [ref=e193] [cursor=pointer]:
+              - generic [ref=e194]:
+                - heading [level=3] [ref=e195]:
+                  - 'link "Don''t Skip Glute Day #fitbodapp #aifitness #legday #aifitnessapp #bestfitnessapp #bestaifitnessapp" [ref=e196]':
+                    - /url: /shorts/bOiBNA2e15c
+                - generic [aria-hidden] [ref=e197]: 1164次观看
+              - button "其他操作" [ref=e199]
+          - generic [ref=e206]:
+            - link [aria-hidden] [ref=e207] [cursor=pointer]:
+              - /url: /shorts/PBgiUXEXgJ0
+            - generic [ref=e211] [cursor=pointer]:
+              - generic [ref=e212]:
+                - heading [level=3] [ref=e213]:
+                  - link "How to stay FIT 101 with Fitbod" [ref=e214]:
+                    - /url: /shorts/PBgiUXEXgJ0
+                - generic [aria-hidden] [ref=e215]: 2.1万次观看
+              - button "其他操作" [ref=e217]
+          - generic [ref=e224]:
+            - link [aria-hidden] [ref=e225] [cursor=pointer]:
+              - /url: /shorts/VlKgINYcJkI
+            - generic [ref=e229] [cursor=pointer]:
+              - generic [ref=e230]:
+                - heading [level=3] [ref=e231]:
+                  - link "Doing everything I can to stay active while healing from this broken thumb with the help of Fitbod" [ref=e232]:
+                    - /url: /shorts/VlKgINYcJkI
+                - generic [aria-hidden] [ref=e233]: 2012次观看
+              - button "其他操作" [ref=e235]
+          - generic [ref=e242]:
+            - link [aria-hidden] [ref=e243] [cursor=pointer]:
+              - /url: /shorts/qpMwGMKt_hQ
+            - generic [ref=e247] [cursor=pointer]:
+              - generic [ref=e248]:
+                - heading [level=3] [ref=e249]:
+                  - link "Upgrade to smarter training with Fitbod and Brock Convington" [ref=e250]:
+                    - /url: /shorts/qpMwGMKt_hQ
+                - generic [aria-hidden] [ref=e251]: 2663次观看
+              - button "其他操作" [ref=e253]
+          - generic [ref=e260]:
+            - link [aria-hidden] [ref=e261] [cursor=pointer]:
+              - /url: /shorts/vf2tVLyowX8
+            - generic [ref=e265] [cursor=pointer]:
+              - generic [ref=e266]:
+                - heading [level=3] [ref=e267]:
+                  - link "Back to strength, one session at a time with Fitbod" [ref=e268]:
+                    - /url: /shorts/vf2tVLyowX8
+                - generic [aria-hidden] [ref=e269]: 1973次观看
+              - button "其他操作" [ref=e271]
+          - generic [ref=e278]:
+            - link [aria-hidden] [ref=e279] [cursor=pointer]:
+              - /url: /shorts/WhNKroYzyEo
+            - generic [ref=e283] [cursor=pointer]:
+              - generic [ref=e284]:
+                - heading [level=3] [ref=e285]:
+                  - link "Fitbod customizes workouts that adjust to your location, gear, and goals." [ref=e286]:
+                    - /url: /shorts/WhNKroYzyEo
+                - generic [aria-hidden] [ref=e287]: 1010次观看
+              - button "其他操作" [ref=e289]
+          - generic [ref=e296]:
+            - link [aria-hidden] [ref=e297] [cursor=pointer]:
+              - /url: /shorts/ArOpwcICp98
+            - generic [ref=e301] [cursor=pointer]:
+              - generic [ref=e302]:
+                - heading [level=3] [ref=e303]:
+                  - link "Personalized workouts that work with Kyle Vandever and Fitbod" [ref=e304]:
+                    - /url: /shorts/ArOpwcICp98
+                - generic [aria-hidden] [ref=e305]: 1473次观看
+              - button "其他操作" [ref=e307]
+          - generic [ref=e314]:
+            - link [aria-hidden] [ref=e315] [cursor=pointer]:
+              - /url: /shorts/hZBIFjbaaIw
+            - generic [ref=e319] [cursor=pointer]:
+              - generic [ref=e320]:
+                - heading [level=3] [ref=e321]:
+                  - link "Stop copying someone else’s routine - start following your own with Fitbod" [ref=e322]:
+                    - /url: /shorts/hZBIFjbaaIw
+                - generic [aria-hidden] [ref=e323]: 3470次观看
+              - button "其他操作" [ref=e325]
+          - generic [ref=e332]:
+            - link [aria-hidden] [ref=e333] [cursor=pointer]:
+              - /url: /shorts/PttmAHEUdqs
+            - generic [ref=e337] [cursor=pointer]:
+              - generic [ref=e338]:
+                - heading [level=3] [ref=e339]:
+                  - link "Fitbod takes the guesswork out of strength training with Taylor Crowther" [ref=e340]:
+                    - /url: /shorts/PttmAHEUdqs
+                - generic [aria-hidden] [ref=e341]: 4065次观看
+              - button "其他操作" [ref=e343]
+          - generic [ref=e350]:
+            - link [aria-hidden] [ref=e351] [cursor=pointer]:
+              - /url: /shorts/6sA0CH-AQ-M
+            - generic [ref=e355] [cursor=pointer]:
+              - generic [ref=e356]:
+                - heading [level=3] [ref=e357]:
+                  - link "Fitbod Brand Reveal" [ref=e358]:
+                    - /url: /shorts/6sA0CH-AQ-M
+                - generic [aria-hidden] [ref=e359]: 1万次观看
+              - button "其他操作" [ref=e361]
+    - text: •
+```

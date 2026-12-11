@@ -1,0 +1,18 @@
+[TikTok] Extracting URL: https://www.tiktok.com/@hevyapp/video/7439025855621385504
+[TikTok] 7439025855621385504: Downloading webpage
+[info] 7439025855621385504: Downloading 1 format(s): bytevc1_1080p_613211-1
+[download] Destination: /tmp/competitor-video-review/H01/source.mp4
+
+[download]   0.1% of    1.65MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    1.65MiB at  730.29KiB/s ETA 00:02  
+[download]   0.4% of    1.65MiB at  303.78KiB/s ETA 00:05
+[download]   0.9% of    1.65MiB at  252.26KiB/s ETA 00:06
+[download]   1.8% of    1.65MiB at  165.23KiB/s ETA 00:10
+[download]   3.7% of    1.65MiB at  181.60KiB/s ETA 00:08
+[download]   7.5% of    1.65MiB at  237.10KiB/s ETA 00:06
+[download]  15.1% of    1.65MiB at  362.80KiB/s ETA 00:03
+[download]  30.3% of    1.65MiB at  599.95KiB/s ETA 00:01
+[download]  60.6% of    1.65MiB at  988.53KiB/s ETA 00:00
+[download] 100.0% of    1.65MiB at    1.41MiB/s ETA 00:00
+[download] 100% of    1.65MiB in 00:00:02 at 817.00KiB/s 
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies

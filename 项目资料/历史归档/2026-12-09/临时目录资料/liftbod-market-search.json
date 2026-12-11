@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "page_token": "{\"Mode\":0,\"GeoStrategyInfos\":{\"eu_nc\":{\"Mode\":0,\"Size\":15,\"Offset\":1,\"PreviousOffset\":0,\"Total\":1,\"strategies_infos\":[{\"strategies\":{},\"before_current_strategy_have_recalled_count\":0},{\"strategies\":{},\"before_current_strategy_have_recalled_count\":1}],\"last_strategy_infos\":{\"strategies\":{},\"before_current_strategy_have_recalled_count\":0},\"search_cold\":true}},\"size\":15,\"offset\":1,\"total\":1,\"shown_recordids_cache_Key\":\"6963458519144333313_ebf8685f-074f-458f-b78a-64ca8688540b_1796800905931165749\",\"search_cold\":true}",
+    "results": [
+      {
+        "entity_type": "WIKI",
+        "result_meta": {
+          "create_time": 1796701901,
+          "create_time_iso": "2026-12-08T11:51:41+08:00",
+          "doc_types": "DOCX",
+          "edit_user_id": "ou_c2221995a1d64e1f1b99c6dd9a34eb08",
+          "edit_user_name": "卢晓夏",
+          "icon_info": "{\"type\":0,\"key\":\"\",\"obj_type\":22,\"obj_sub_type\":0,\"file_type\":null,\"token\":\"SMzZdnfPCoW74fxDOoach5qYnTd\",\"version\":331}",
+          "last_open_time": 1796781523,
+          "last_open_time_iso": "2026-12-09T09:58:43+08:00",
+          "owner_id": "ou_c2221995a1d64e1f1b99c6dd9a34eb08",
+          "owner_name": "卢晓夏",
+          "token": "SK5IwebEdiCNigkGZ7wcYpVgnfe",
+          "update_time": 1796725648,
+          "update_time_iso": "2026-12-08T18:27:28+08:00",
+          "url": "https://my.feishu.cn/wiki/SK5IwebEdiCNigkGZ7wcYpVgnfe"
+        },
+        "summary_highlighted": "\u003ch\u003e报告\u003c/h\u003e基于公开行业资料、官方功能与价格，以及英语用户讨论；   \u003cb\u003e十、\u003c/b\u003e\u003chb\u003e市场调研\u003c/hb\u003e\u003cb\u003e汇报 Q\u0026amp;A\u003c/b\u003e",
+        "title_highlighted": "\u003ch\u003e市场调研报告\u003c/h\u003e"
+      }
+    ],
+    "total": 1
+  },
+  "meta": {
+    "count": 1
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

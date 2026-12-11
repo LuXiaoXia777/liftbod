@@ -1,0 +1,144 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+- 34: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=3)
+- 35: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 36: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 37: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=joinladder&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 38: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Boostcamp&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 39: [site:fitbod.me/blog/ - Google 搜索](https://www.google.com/search?q=site%3Afitbod.me%2Fblog%2F&sei=7ooWa_mCA_6ckPIP_IiLkQ8)
+- 40: (current) [site:hevyapp.com workout - Google 搜索](https://www.google.com/search?q=site%3Ahevyapp.com+workout)
+### Page
+- Page URL: https://www.google.com/search?q=site%3Ahevyapp.com+workout
+- Page Title: site:hevyapp.com workout - Google 搜索
+- Console: 1 errors, 0 warnings
+### Snapshot
+```yaml
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "跳到主要内容" [ref=e2] [cursor=pointer]
+      - link "无障碍功能帮助" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=zh-CN
+  - generic [ref=e8]:
+    - search [ref=e9]:
+      - generic [ref=e11]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=zh-CN&ictx=2&sa=X&ved=2ahUKEwjC76LOi8GYAxW1I0QIHWrzH3UQPXoECAcQBA
+          - img "2026 年节假日" [ref=e14]
+        - generic [ref=e15]:
+          - generic [ref=e17]:
+            - status [ref=e18]
+            - alert [ref=e19]
+          - generic [ref=e20]:
+            - combobox "搜索" [ref=e22]: site:hevyapp.com workout site:hevyapp.com workout
+            - generic [ref=e23]:
+              - button "清除" [ref=e27] [cursor=pointer]
+              - generic [ref=e32]:
+                - button "按语音搜索" [ref=e35] [cursor=pointer]
+                - button "按图搜索" [ref=e40] [cursor=pointer]
+    - generic [ref=e43]:
+      - button "设置" [ref=e45] [cursor=pointer]
+      - button "分享" [ref=e50] [cursor=pointer]
+      - generic [ref=e57]:
+        - button "Google 应用" [ref=e59] [cursor=pointer]
+        - link "登录" [ref=e64] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=zh-CN&passive=true&continue=https://www.google.com/search%3Fq%3Dsite%253Ahevyapp.com%2Bworkout&ec=futura_srp_og_si_72236_p
+  - generic [ref=e66]:
+    - navigation [ref=e72]:
+      - generic [ref=e78]:
+        - list [ref=e79]:
+          - listitem [ref=e80]:
+            - link "AI 模式" [ref=e83] [cursor=pointer]:
+              - /url: /search?q=site:hevyapp.com+workout&sca_esv=c411ddd17f533e6f&sxsrf=AKL5yDiWjSw07RhxdM2C6oYgRAp8bHkLtw:1796639476470&udm=50&fbs=ACAhTvyLl1FT72rIIRCGeP12ubyAn81ZQTuSqiK8IoFjTO58OyxrUiX7oBOti67ZudvENFZe48jD1Fs8PS_l3G2P8gWvYZvW12tLDRynh5_2gqFQNf2x_y6WdiTWOYINLe3tHa1MWBpk2KLbPfgVeE8gjtylb9Ez8H9efqNOjPQjXGVIJIip2N3inrQXlQSulH4QQ3x_02dzjQ6ieHIJ5nsMitBJTjbOfQ&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjC76LOi8GYAxW1I0QIHWrzH3UQ2J8OegQIERAD
+          - listitem [ref=e87]:
+            - link "全部" [disabled] [ref=e88]
+          - listitem [ref=e91]:
+            - link "短视频" [ref=e92] [cursor=pointer]:
+              - /url: /search?sca_esv=c411ddd17f533e6f&sxsrf=AKL5yDiWjSw07RhxdM2C6oYgRAp8bHkLtw:1796639476470&udm=short_vids&fbs=ACAhTvyLl1FT72rIIRCGeP12ubyAn81ZQTuSqiK8IoFjTO58OyxrUiX7oBOti67ZudvENFZe48jD1Fs8PS_l3G2P8gWvYZvW12tLDRynh5_2gqFQNf2x_y6WdiTWOYINLe3tHa1MWBpk2KLbPfgVeE8gjtylb9Ez8H9efqNOjPQjXGVIJIip2N3inrQXlQSulH4QQ3x_02dzjQ6ieHIJ5nsMitBJTjbOfQ&q=site:hevyapp.com+workout&sa=X&ved=2ahUKEwjC76LOi8GYAxW1I0QIHWrzH3UQs6gLegQIFxAB
+          - listitem [ref=e95]:
+            - link "图片" [ref=e96] [cursor=pointer]:
+              - /url: /search?sca_esv=c411ddd17f533e6f&sxsrf=AKL5yDiWjSw07RhxdM2C6oYgRAp8bHkLtw:1796639476470&udm=2&fbs=ACAhTvyLl1FT72rIIRCGeP12ubyAn81ZQTuSqiK8IoFjTO58OyxrUiX7oBOti67ZudvENFZe48jD1Fs8PS_l3G2P8gWvYZvW12tLDRynh5_2gqFQNf2x_y6WdiTWOYINLe3tHa1MWBpk2KLbPfgVeE8gjtylb9Ez8H9efqNOjPQjXGVIJIip2N3inrQXlQSulH4QQ3x_02dzjQ6ieHIJ5nsMitBJTjbOfQ&q=site:hevyapp.com+workout&sa=X&ved=2ahUKEwjC76LOi8GYAxW1I0QIHWrzH3UQtKgLegQIFRAB
+          - listitem [ref=e99]:
+            - link "视频" [ref=e100] [cursor=pointer]:
+              - /url: /search?sca_esv=c411ddd17f533e6f&sxsrf=AKL5yDiWjSw07RhxdM2C6oYgRAp8bHkLtw:1796639476470&udm=vids&fbs=ACAhTvyLl1FT72rIIRCGeP12ubyAn81ZQTuSqiK8IoFjTO58OyxrUiX7oBOti67ZudvENFZe48jD1Fs8PS_l3G2P8gWvYZvW12tLDRynh5_2gqFQNf2x_y6WdiTWOYINLe3tHa1MWBpk2KLbPfgVeE8gjtylb9Ez8H9efqNOjPQjXGVIJIip2N3inrQXlQSulH4QQ3x_02dzjQ6ieHIJ5nsMitBJTjbOfQ&q=site:hevyapp.com+workout&sa=X&ved=2ahUKEwjC76LOi8GYAxW1I0QIHWrzH3UQtKgLegQIFBAB
+          - listitem [ref=e103]:
+            - link "购物" [ref=e104] [cursor=pointer]:
+              - /url: /search?sca_esv=c411ddd17f533e6f&sxsrf=AKL5yDiWjSw07RhxdM2C6oYgRAp8bHkLtw:1796639476470&udm=28&fbs=ACAhTvyLl1FT72rIIRCGeP12ubyAn81ZQTuSqiK8IoFjTO58OyxrUiX7oBOti67ZudvENFZe48jD1Fs8PS_l3G2P8gWvYZvW12tLDRynh5_2gqFQNf2x_y6WdiTWOYINLe3tHa1MWBpk2KLbPfgVeE8gjtylb9Ez8H9efqNOjPQjXGVIJIip2N3inrQXlQSulH4QQ3x_02dzjQ6ieHIJ5nsMitBJTjbOfQ&q=site:hevyapp.com+workout&ved=1t:220175&ictx=111
+          - listitem [ref=e107]:
+            - link "地图" [ref=e108] [cursor=pointer]:
+              - /url: https://maps.google.com/maps?sca_esv=c411ddd17f533e6f&output=search&q=site:hevyapp.com+workout&source=lnms&fbs=ACAhTvyLl1FT72rIIRCGeP12ubyAn81ZQTuSqiK8IoFjTO58OyxrUiX7oBOti67ZudvENFZe48jD1Fs8PS_l3G2P8gWvYZvW12tLDRynh5_2gqFQNf2x_y6WdiTWOYINLe3tHa1MWBpk2KLbPfgVeE8gjtylb9Ez8H9efqNOjPQjXGVIJIip2N3inrQXlQSulH4QQ3x_02dzjQ6ieHIJ5nsMitBJTjbOfQ&entry=mc&ved=1t:200715&ictx=111
+          - listitem [ref=e111]:
+            - button [ref=e112] [cursor=pointer]:
+              - generic "更多过滤条件" [ref=e113]: 更多
+        - button "工具" [ref=e120] [cursor=pointer]
+    - heading "搜索结果" [level=1] [ref=e127]
+    - main [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e136]:
+          - generic [ref=e138]:
+            - heading [level=3] [ref=e139]:
+              - text: 找不到和您查询的“
+              - emphasis [ref=e141]: site:hevyapp.com workout
+              - text: ”相符的内容或信息。
+            - paragraph [ref=e142]: 建议：
+            - list [ref=e143]:
+              - listitem [ref=e144]: 请检查输入字词有无错误。
+              - listitem [ref=e145]: 请尝试其他查询词。
+              - listitem [ref=e146]: 请改用较常见的字词。
+              - listitem [ref=e147]: 请减少查询字词的数量。
+            - img "雪人正在冰中钓鱼的图片" [ref=e151]
+          - navigation
+        - navigation
+    - contentinfo [ref=e443]:
+      - heading "页脚链接" [level=1] [ref=e444]
+      - generic [ref=e448]:
+        - generic [ref=e452]:
+          - button "旧金山-奥克兰-圣何塞, 加州 加利福尼亚 - 是根据您的 IP 地址推断出来的" [ref=e454] [cursor=pointer]:
+            - generic [ref=e455]: 旧金山-奥克兰-圣何塞, 加州 加利福尼亚
+            - generic [ref=e457]:
+              - text: "-"
+              - generic [ref=e458]: 是根据您的 IP 地址推断出来的
+          - text: "-"
+          - button "更新位置信息" [ref=e460] [cursor=pointer]
+        - generic [ref=e463]:
+          - link "帮助" [ref=e464] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=zh-CN&fg=1
+          - button "发送反馈" [ref=e466] [cursor=pointer]
+          - link "隐私权" [ref=e468] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=zh-CN&fg=1
+          - link "条款" [ref=e469] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=zh-CN&fg=1
+```

@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "created": true,
+    "field": {
+      "description": "看板自动取数，不用手填；按本人日期升序汇总。",
+      "expression": "[体重记录].FILTER(AND(CurrentValue.[成员]=[成员],CurrentValue.[体重（斤）]\u003e0,NOT(ISBLANK(CurrentValue.[日期])))).SORTBY([体重记录].[日期],TRUE).[体重（斤）].ARRAYJOIN(\"|\")",
+      "id": "fld18vP1WZ",
+      "name": "个人体重序列",
+      "type": "formula"
+    },
+    "field_get_recommended": true,
+    "next_step": "field_get",
+    "verification_hint": "computed, linked, or generated field create should be verified with +field-get before declaring completion"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

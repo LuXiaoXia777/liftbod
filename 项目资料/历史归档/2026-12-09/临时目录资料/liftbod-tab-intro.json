@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<title>产品介绍</title><h1>一句话介绍</h1><p><b>Liftbod 面向有健身基础但练不规律的人，按想练成的身材推荐官方力量计划，告诉他们今天怎么练。</b></p><h1>Liftbod 给谁用</h1><p><b>练过，也会几个基本动作，但总是练一阵、停一阵的人。</b> 忙起来一两周没练，再回到健身房，最难的是重新决定今天练哪几个动作、从多重开始。</p><p>他们想让肩背更有线条、让臀腿更饱满，或让整体体型更紧实。Liftbod 先帮他们把想要的变化落实到<b>回归训练的第一天和接下来一周</b>。</p><h1>为什么值得用 Liftbod</h1><p><b>想练成什么样，就知道下一练该做什么。</b> Liftbod 从官方力量计划中推荐贴近目标的方案，让用户看清今天练哪些部位、要用什么器械，以及怎么安排接下来一周。</p><p><b>停练过，也知道从哪里接上。</b> 回来能看见上次练过的动作和重量，开练时可沿用同一动作的有效记录，再按当天状态调整。</p><p><b>练着练着，自己也会判断下一步。</b> 计划说明为什么安排这些动作，教程讲清动作要领，训练记录帮用户回看哪些部位练到了、同一个动作的次数和重量怎么变。</p><h1>想练成的身材怎么对应官方计划</h1><p><b>官方计划由人工编排，推荐优先看训练目标。</b> 用户可以先看计划的训练重点、动作、器械和建议时长，知道这套计划为什么适合自己，以及第一练怎么开始。</p><table><colgroup><col/><col/><col/></colgroup><thead><tr><th vertical-align=\"top\"><p>用户怎么说</p></th><th vertical-align=\"top\"><p>转成什么训练重点</p></th><th vertical-align=\"top\"><p>官方计划怎么推荐</p></th></tr></thead><tbody><tr><td vertical-align=\"top\"><p>想让肩背更有线条</p></td><td vertical-align=\"top\"><p>改善肌肉线条，侧重肩背</p></td><td vertical-align=\"top\"><p>优先推荐肩背侧重的上肢力量计划，说明划船、下拉等动作为什么在这套计划里。</p></td></tr><tr><td vertical-align=\"top\"><p>想把臀腿练得更饱满</p></td><td vertical-align=\"top\"><p>增肌，侧重臀腿</p></td><td vertical-align=\"top\"><p>优先推荐臀腿专项，给出适合当前基础的动作和起步安排。</p></td></tr><tr><td vertical-align=\"top\"><p>想让整体体型更紧实</p></td><td vertical-align=\"top\"><p>先确认更在意减脂还是肌肉线条</p></td><td vertical-align=\"top\"><p>以全身力量计划作为起步候选，再按用户确认的目标调整推荐顺序。</p></td></tr></tbody></table><p>上表是评审中的映射示例。首发以用户选择的训练目标排序官方计划，身材愿望的具体选项与计划映射待确认。</p><h1>怎么知道身材在往目标靠近</h1><p><b>用与目标相关的身体记录，和自己的起点对照。</b> 想看肩背线条，可以比较相近姿势、角度和光线下的照片。想看臀腿形态，可以比较同一位置测量的臀围和腿围，再结合照片看轮廓。</p><p>训练次数、组数和负重用来回看训练表现。身体记录用来回答用户更关心的另一个问题：自己在意的部位有没有变化。</p><p>首发已确认训练记录、体重与可选体脂率记录。按目标并排比较起点和最近一次照片或围度，属于 V2 评审方案，记录入口和首发范围待确认。</p>",
+      "document_id": "NBVHdvFZhoBuFHxsK4wclkynnAh",
+      "revision_id": 28
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

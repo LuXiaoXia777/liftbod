@@ -1,0 +1,179 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "failed": 0,
+    "results": [
+      {
+        "data": {
+          "updated_cells_count": 96
+        },
+        "index": 0,
+        "success": true,
+        "tool_name": "set_cell_range"
+      },
+      {
+        "data": {
+          "affected_range": "A1:H1"
+        },
+        "index": 1,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "A2:H2"
+        },
+        "index": 2,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "A3:H3"
+        },
+        "index": 3,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "A10:H10"
+        },
+        "index": 4,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "A11:H11"
+        },
+        "index": 5,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "affected_range": "A12:H12"
+        },
+        "index": 6,
+        "success": true,
+        "tool_name": "merge_cells"
+      },
+      {
+        "data": {
+          "updated_columns_count": 1,
+          "updated_rows_count": 0
+        },
+        "index": 7,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 1,
+          "updated_rows_count": 0
+        },
+        "index": 8,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 1,
+          "updated_rows_count": 0
+        },
+        "index": 9,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 1,
+          "updated_rows_count": 0
+        },
+        "index": 10,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 1,
+          "updated_rows_count": 0
+        },
+        "index": 11,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 1,
+          "updated_rows_count": 0
+        },
+        "index": 12,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 1,
+          "updated_rows_count": 0
+        },
+        "index": 13,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 1,
+          "updated_rows_count": 0
+        },
+        "index": 14,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "updated_columns_count": 0,
+          "updated_rows_count": 12
+        },
+        "index": 15,
+        "success": true,
+        "tool_name": "resize_range"
+      },
+      {
+        "data": {
+          "column_count": 8,
+          "frozen_columns": 0,
+          "frozen_rows": 4,
+          "row_count": 40
+        },
+        "index": 16,
+        "success": true,
+        "tool_name": "modify_sheet_structure"
+      },
+      {
+        "data": {
+          "column_count": 8,
+          "frozen_columns": 1,
+          "frozen_rows": 4,
+          "row_count": 40
+        },
+        "index": 17,
+        "success": true,
+        "tool_name": "modify_sheet_structure"
+      }
+    ],
+    "revision": 45,
+    "succeeded": 18,
+    "total": 18
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

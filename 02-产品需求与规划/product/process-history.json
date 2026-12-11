@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "entries": [
+      {
+        "edit_time": "2026-11-19T03:10:44Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "30720",
+        "revision_id": 52,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-19T02:58:30Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "29696",
+        "revision_id": 51,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T11:19:59Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "28672",
+        "revision_id": 50,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T11:09:35Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "27648",
+        "revision_id": 48,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T11:02:11Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "26624",
+        "revision_id": 47,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T10:59:30Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "25600",
+        "revision_id": 46,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T10:57:13Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "24576",
+        "revision_id": 45,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T10:32:40Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "23552",
+        "revision_id": 43,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T10:11:41Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "22528",
+        "revision_id": 42,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T09:47:22Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "21504",
+        "revision_id": 41,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T09:22:49Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "20480",
+        "revision_id": 40,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T09:14:58Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "19456",
+        "revision_id": 39,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T08:52:36Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "18432",
+        "revision_id": 38,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T08:33:38Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "17408",
+        "revision_id": 37,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T08:17:32Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "16384",
+        "revision_id": 36,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T08:03:35Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "15360",
+        "revision_id": 35,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T07:44:11Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "14336",
+        "revision_id": 34,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T07:01:38Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "13312",
+        "revision_id": 33,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T06:22:47Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "12288",
+        "revision_id": 32,
+        "type": 2
+      },
+      {
+        "edit_time": "2026-11-18T03:36:03Z",
+        "editor_ids": [
+          "ou_c2221995a1d64e1f1b99c6dd9a34eb08"
+        ],
+        "history_version_id": "11264",
+        "revision_id": 31,
+        "type": 2
+      }
+    ],
+    "has_more": true,
+    "page_token": "v1:eyJvZmZzZXQiOjIwfQ"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

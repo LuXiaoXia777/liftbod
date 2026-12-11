@@ -1,0 +1,1244 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "approx_char_count": 14612,
+    "has_more": false,
+    "ranges": [
+      {
+        "actual_range": "A36:I39",
+        "cells": [
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "18"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Trainer / 问卷后查看计划与完成训练"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "来源：https://www.hevyapp.com/features/workout-plan-generator/\n官方Trainer教程截图；与上方Marvlous问卷不是同一采集批次，不作为同账号连续实测。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 683,
+                  "image_name": "",
+                  "image_token": "KyISbEb4fo7cBPxCgQccGCRtnuc",
+                  "image_width": 1024,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 660,
+                  "image_name": "",
+                  "image_token": "Cz2dbQGiooOwo8x2nJTcpsQTnJu",
+                  "image_width": 1024,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 683,
+                  "image_name": "",
+                  "image_token": "I4tgbhTVIoWKCixDr41cpu93ndb",
+                  "image_width": 1024,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 660,
+                  "image_name": "",
+                  "image_token": "EPksbeX1gocdlVxXg7WcoTVjnbd",
+                  "image_width": 1024,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "01 下一次训练：动作、组次、预计时长及进步提示。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "02 Trainer首页→Start Workout→训练记录页。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "03 填写实际重量与次数，勾选完成组，进入休息倒计时。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "04 Finish→Save→Well Done：本周完成情况与本次训练摘要。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "19"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Trainer / 训练反馈与进步报告"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "来源：https://www.hevyapp.com/features/workout-plan-generator/\n官方Trainer教程截图；与上方Marvlous问卷不是同一采集批次，不作为同账号连续实测。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 660,
+                  "image_name": "",
+                  "image_token": "L1YJbuDiUowhDrxvoIscekRPnld",
+                  "image_width": 1024,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 683,
+                  "image_name": "",
+                  "image_token": "GC0Db8CYFoUdQ9x9KVFczxTRnzh",
+                  "image_width": 1024,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 683,
+                  "image_name": "",
+                  "image_token": "HxcPbDWB8oACXpxRk9JcXP7tn3c",
+                  "image_width": 1024,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#888888",
+                "font_size": 10,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "05 周统计：训练次数、时长和训练量。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "06 动作进步：动作列表→单个动作表现曲线。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "07 肌群分布与组数区间；不等于实际肌肉增长量。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#D9DDE3",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#FFFFFF",
+                "font_color": "#242424",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ]
+        ],
+        "col_indices": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I"
+        ],
+        "range": "A36:I39",
+        "row_indices": [
+          36,
+          37,
+          38,
+          39
+        ],
+        "truncated": false
+      }
+    ],
+    "returned_cell_count": 36,
+    "revision": 1570,
+    "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

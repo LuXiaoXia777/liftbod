@@ -1,0 +1,342 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: (current) [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+### Page
+- Page URL: https://www.boostcamp.app/blogs?page=2
+- Page Title: All Blogs | Boostcamp App
+- Console: 14 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e8]:
+            - img "Boostcamp logo" [ref=e11]
+            - img "BoostcampPNG" [ref=e14]
+        - generic [ref=e15]:
+          - generic [ref=e328]:
+            - link "Home" [ref=e329] [cursor=pointer]:
+              - /url: /
+            - link "Programs" [ref=e330] [cursor=pointer]:
+              - /url: /programs
+            - generic [ref=e331] [cursor=pointer]: Product
+            - generic [ref=e335] [cursor=pointer]: Resources
+          - generic [ref=e18]:
+            - button "Log in" [ref=e19] [cursor=pointer]
+            - button "Start a Free Program" [ref=e21] [cursor=pointer]
+    - main [ref=e23]:
+      - generic [ref=e25]:
+        - generic [ref=e27]:
+          - heading "Boostcamp Blog" [level=1] [ref=e28]
+          - paragraph [ref=e29]: Expert fitness guides, program reviews, and strength training tips from our coaching team.
+        - generic [ref=e31]:
+          - main [ref=e32]:
+            - generic [ref=e33]:
+              - 'link "Chin-Ups: How to Do Them, Muscles Worked, and How to Get Your First Rep Chin-Ups: How to Do Them, Muscles Worked, and How to Get Your First Rep A complete guide to the chin-up: proper form, the muscles it works, how it differs from the pull-up, common mistakes, and a step-by-step progression to your first rep, plus how to program it for strength and size. Jul 9, 2026 · 10 min read" [ref=e34] [cursor=pointer]':
+                - /url: /blogs/how-to-do-chin-ups-1
+                - 'img "Chin-Ups: How to Do Them, Muscles Worked, and How to Get Your First Rep" [ref=e38]'
+                - generic [ref=e39]:
+                  - 'heading "Chin-Ups: How to Do Them, Muscles Worked, and How to Get Your First Rep" [level=2] [ref=e40]'
+                  - paragraph [ref=e41]: "A complete guide to the chin-up: proper form, the muscles it works, how it differs from the pull-up, common mistakes, and a step-by-step progression to your first rep, plus how to program it for strength and size."
+                  - generic [ref=e42]:
+                    - time [ref=e43]: Jul 9, 2026
+                    - generic [ref=e44]: ·
+                    - generic [ref=e45]: 10 min read
+              - link "Best Free Workout Apps for Beginners (2026) Best Free Workout Apps for Beginners (2026) Boostcamp, Nike Training Club, JEFIT, and StrongLifts 5x5 compared on what's actually free for new lifters in 2026 — including a pricing correction. Jul 7, 2026 · 7 min read" [ref=e46] [cursor=pointer]:
+                - /url: /blogs/best-free-workout-apps-for-beginners-1
+                - img "Best Free Workout Apps for Beginners (2026)" [ref=e50]
+                - generic [ref=e51]:
+                  - heading "Best Free Workout Apps for Beginners (2026)" [level=2] [ref=e52]
+                  - paragraph [ref=e53]: Boostcamp, Nike Training Club, JEFIT, and StrongLifts 5x5 compared on what's actually free for new lifters in 2026 — including a pricing correction.
+                  - generic [ref=e54]:
+                    - time [ref=e55]: Jul 7, 2026
+                    - generic [ref=e56]: ·
+                    - generic [ref=e57]: 7 min read
+              - 'link "Upper Lower vs PPL: Which Split Builds More Muscle in 2026? Upper Lower vs PPL: Which Split Builds More Muscle in 2026? Upper Lower and PPL are the two most popular training splits. We break down the pros, cons, and who each split is best for — plus free programs you can start today in the Boostcamp app. Feb 19, 2026 · 20 min read" [ref=e58] [cursor=pointer]':
+                - /url: /blogs/upper-lower-split-vs-push-pull-legs-routine
+                - 'img "Upper Lower vs PPL: Which Split Builds More Muscle in 2026?" [ref=e62]'
+                - generic [ref=e63]:
+                  - 'heading "Upper Lower vs PPL: Which Split Builds More Muscle in 2026?" [level=2] [ref=e64]'
+                  - paragraph [ref=e65]: Upper Lower and PPL are the two most popular training splits. We break down the pros, cons, and who each split is best for — plus free programs you can start today in the Boostcamp app.
+                  - generic [ref=e66]:
+                    - time [ref=e67]: Feb 19, 2026
+                    - generic [ref=e68]: ·
+                    - generic [ref=e69]: 20 min read
+              - 'link "Revamp Your Chest Day: Barbell-Free Bench Press Alternatives Revamp Your Chest Day: Barbell-Free Bench Press Alternatives Ready to shake up your chest day routine? Discover these 5 bench press alternatives that will help you build muscle and strength. Find out more on our blog. Feb 19, 2026 · 22 min read" [ref=e70] [cursor=pointer]':
+                - /url: /blogs/revamp-your-chest-day-barbell-free-bench-press-alternatives
+                - 'img "Revamp Your Chest Day: Barbell-Free Bench Press Alternatives" [ref=e74]'
+                - generic [ref=e75]:
+                  - 'heading "Revamp Your Chest Day: Barbell-Free Bench Press Alternatives" [level=2] [ref=e76]'
+                  - paragraph [ref=e77]: Ready to shake up your chest day routine? Discover these 5 bench press alternatives that will help you build muscle and strength. Find out more on our blog.
+                  - generic [ref=e78]:
+                    - time [ref=e79]: Feb 19, 2026
+                    - generic [ref=e80]: ·
+                    - generic [ref=e81]: 22 min read
+              - link "How Long Should You Bulk? A Practical Guide How Long Should You Bulk? A Practical Guide Wondering how long to bulk? Follow our practical guide for the answer to the question 'how long should you bulk?' and get the best results. Jan 16, 2025 · 17 min read" [ref=e82] [cursor=pointer]:
+                - /url: /blogs/how-long-should-you-bulk-a-practical-guide
+                - img "How Long Should You Bulk? A Practical Guide" [ref=e86]
+                - generic [ref=e87]:
+                  - heading "How Long Should You Bulk? A Practical Guide" [level=2] [ref=e88]
+                  - paragraph [ref=e89]: Wondering how long to bulk? Follow our practical guide for the answer to the question 'how long should you bulk?' and get the best results.
+                  - generic [ref=e90]:
+                    - time [ref=e91]: Jan 16, 2025
+                    - generic [ref=e92]: ·
+                    - generic [ref=e93]: 17 min read
+              - link "Top 5 Shoulder Exercises for Strength and Size Top 5 Shoulder Exercises for Strength and Size Shoulders are one of the most important muscle groups for a complete physique, as well as your overall functionality. Strengthen your shoulders with our top 5 best shoulder exercises. Our blog offers effective techniques to boost your workout routine. Jan 15, 2025 · 19 min read" [ref=e94] [cursor=pointer]:
+                - /url: /blogs/best-shoulder-exercises-strength-size
+                - img "Top 5 Shoulder Exercises for Strength and Size" [ref=e98]
+                - generic [ref=e99]:
+                  - heading "Top 5 Shoulder Exercises for Strength and Size" [level=2] [ref=e100]
+                  - paragraph [ref=e101]: Shoulders are one of the most important muscle groups for a complete physique, as well as your overall functionality. Strengthen your shoulders with our top 5 best shoulder exercises. Our blog offers effective techniques to boost your workout routine.
+                  - generic [ref=e102]:
+                    - time [ref=e103]: Jan 15, 2025
+                    - generic [ref=e104]: ·
+                    - generic [ref=e105]: 19 min read
+              - link "Leg Press Alternatives | Best Exercise Guide Leg Press Alternatives | Best Exercise Guide Discover effective leg press alternatives to maximize your lower body strength. Elevate your workout routine with these powerful exercises. Jan 13, 2025 · 17 min read" [ref=e106] [cursor=pointer]:
+                - /url: /blogs/leg-press-alternative-at-home-or-at-gym
+                - img "Leg Press Alternatives | Best Exercise Guide" [ref=e110]
+                - generic [ref=e111]:
+                  - heading "Leg Press Alternatives | Best Exercise Guide" [level=2] [ref=e112]
+                  - paragraph [ref=e113]: Discover effective leg press alternatives to maximize your lower body strength. Elevate your workout routine with these powerful exercises.
+                  - generic [ref=e114]:
+                    - time [ref=e115]: Jan 13, 2025
+                    - generic [ref=e116]: ·
+                    - generic [ref=e117]: 17 min read
+              - link "Breaking Down Smith Machine Squats Breaking Down Smith Machine Squats Leg day is a dreaded day where many people think that barbell squats are the only thing to do if you want to grow your legs and get stronger. But have you ever tried Smith machine squats? Jan 10, 2025 · 16 min read" [ref=e118] [cursor=pointer]:
+                - /url: /blogs/are-smith-machine-squats-beneficial
+                - img "Breaking Down Smith Machine Squats" [ref=e122]
+                - generic [ref=e123]:
+                  - heading "Breaking Down Smith Machine Squats" [level=2] [ref=e124]
+                  - paragraph [ref=e125]: Leg day is a dreaded day where many people think that barbell squats are the only thing to do if you want to grow your legs and get stronger. But have you ever tried Smith machine squats?
+                  - generic [ref=e126]:
+                    - time [ref=e127]: Jan 10, 2025
+                    - generic [ref=e128]: ·
+                    - generic [ref=e129]: 16 min read
+              - link "Choosing Between a Workout App and a Personal Trainer Choosing Between a Workout App and a Personal Trainer The fitness journey is something that truly will test you as a person, and having some extra help can certainly be beneficial. That being said, guidance is necessary, but is a personal trainer or a workout app better for guidance? Jan 10, 2025 · 12 min read" [ref=e130] [cursor=pointer]:
+                - /url: /blogs/workout-app-vs-personal-trainer
+                - img "Choosing Between a Workout App and a Personal Trainer" [ref=e134]
+                - generic [ref=e135]:
+                  - heading "Choosing Between a Workout App and a Personal Trainer" [level=2] [ref=e136]
+                  - paragraph [ref=e137]: The fitness journey is something that truly will test you as a person, and having some extra help can certainly be beneficial. That being said, guidance is necessary, but is a personal trainer or a workout app better for guidance?
+                  - generic [ref=e138]:
+                    - time [ref=e139]: Jan 10, 2025
+                    - generic [ref=e140]: ·
+                    - generic [ref=e141]: 12 min read
+              - link "Five NEW Workout Programs to Start 2025 Five NEW Workout Programs to Start 2025 The New Year has started, so kick it off right with a brand new workout program. Our team at Boostcamp has hand-picked our five favorite new workout programs for you to test out. Jan 8, 2025 · 15 min read" [ref=e142] [cursor=pointer]:
+                - /url: /blogs/five-new-workout-programs-for-2025
+                - img "Five NEW Workout Programs to Start 2025" [ref=e146]
+                - generic [ref=e147]:
+                  - heading "Five NEW Workout Programs to Start 2025" [level=2] [ref=e148]
+                  - paragraph [ref=e149]: The New Year has started, so kick it off right with a brand new workout program. Our team at Boostcamp has hand-picked our five favorite new workout programs for you to test out.
+                  - generic [ref=e150]:
+                    - time [ref=e151]: Jan 8, 2025
+                    - generic [ref=e152]: ·
+                    - generic [ref=e153]: 15 min read
+            - list [ref=e154]:
+              - listitem "Previous Page" [ref=e155]:
+                - link "Previous page" [disabled] [ref=e156]:
+                  - /url: /blogs?page=1
+                  - text: ‹
+              - listitem "1" [ref=e157] [cursor=pointer]:
+                - link "1" [ref=e158]:
+                  - /url: /blogs?page=1
+              - listitem "2" [ref=e159] [cursor=pointer]:
+                - link "2" [ref=e160]:
+                  - /url: /blogs?page=2
+              - listitem "3" [ref=e161] [cursor=pointer]:
+                - link "3" [ref=e162]:
+                  - /url: /blogs?page=3
+              - listitem "Next 3 Pages" [ref=e163] [cursor=pointer]:
+                - generic [ref=e165]:
+                  - img "double-right" [ref=e166]
+                  - generic [ref=e169]: •••
+              - listitem "26" [ref=e170] [cursor=pointer]:
+                - link "26" [ref=e171]:
+                  - /url: /blogs?page=26
+              - listitem "Next Page" [ref=e172] [cursor=pointer]:
+                - link "Next page" [ref=e173]:
+                  - /url: /blogs?page=2
+                  - text: ›
+              - listitem [ref=e174]:
+                - generic "Page Size" [ref=e175] [cursor=pointer]:
+                  - generic [ref=e176]:
+                    - combobox "Page Size" [ref=e178]
+                    - generic "10 / page" [ref=e179]
+          - complementary [ref=e180]:
+            - generic [ref=e181]:
+              - generic [ref=e182]:
+                - heading "Popular Reads" [level=2] [ref=e183]
+                - generic [ref=e184]:
+                  - 'link "1 Upper Lower vs PPL: Which Split Builds More Muscle in 2026? 45,242 reads" [ref=e185] [cursor=pointer]':
+                    - /url: /blogs/upper-lower-split-vs-push-pull-legs-routine
+                    - generic [ref=e186]: "1"
+                    - generic [ref=e187]:
+                      - 'heading "Upper Lower vs PPL: Which Split Builds More Muscle in 2026?" [level=3] [ref=e188]'
+                      - generic [ref=e189]: 45,242 reads
+                  - link "2 Is the Bro Split Effective for Muscle Mass? 42,287 reads" [ref=e190] [cursor=pointer]:
+                    - /url: /blogs/is-the-bro-split-effective
+                    - generic [ref=e191]: "2"
+                    - generic [ref=e192]:
+                      - heading "Is the Bro Split Effective for Muscle Mass?" [level=3] [ref=e193]
+                      - generic [ref=e194]: 42,287 reads
+                  - 'link "3 Powerlifting Diet Guide: What to Eat for Strength & Muscle Growth 35,763 reads" [ref=e195] [cursor=pointer]':
+                    - /url: /blogs/the-powerlifting-diet-to-fuel-strength-and-muscle-growth
+                    - generic [ref=e196]: "3"
+                    - generic [ref=e197]:
+                      - 'heading "Powerlifting Diet Guide: What to Eat for Strength & Muscle Growth" [level=3] [ref=e198]'
+                      - generic [ref=e199]: 35,763 reads
+                  - 'link "4 Powerlifting vs Weightlifting: Key Differences, Pros & Cons (2026) 35,627 reads" [ref=e200] [cursor=pointer]':
+                    - /url: /blogs/powerlifting-vs-weightlifting-pros-cons-differences
+                    - generic [ref=e201]: "4"
+                    - generic [ref=e202]:
+                      - 'heading "Powerlifting vs Weightlifting: Key Differences, Pros & Cons (2026)" [level=3] [ref=e203]'
+                      - generic [ref=e204]: 35,627 reads
+                  - link "5 Romanian Deadlifts vs. Conventional Deadlifts 34,976 reads" [ref=e205] [cursor=pointer]:
+                    - /url: /blogs/romanian-deadlift-vs-deadlift
+                    - generic [ref=e206]: "5"
+                    - generic [ref=e207]:
+                      - heading "Romanian Deadlifts vs. Conventional Deadlifts" [level=3] [ref=e208]
+                      - generic [ref=e209]: 34,976 reads
+                  - 'link "6 Toji Fushiguro Workout: Get the Jujutsu Kaisen Physique (Free Plan) 33,524 reads" [ref=e210] [cursor=pointer]':
+                    - /url: /blogs/toji-fushiguro-workout-routine
+                    - generic [ref=e211]: "6"
+                    - generic [ref=e212]:
+                      - 'heading "Toji Fushiguro Workout: Get the Jujutsu Kaisen Physique (Free Plan)" [level=3] [ref=e213]'
+                      - generic [ref=e214]: 33,524 reads
+                  - 'link "7 Best Upper Lower Split in 2026: Programs, Schedule & Full Guide 31,317 reads" [ref=e215] [cursor=pointer]':
+                    - /url: /blogs/best-upper-lower-workout-split
+                    - generic [ref=e216]: "7"
+                    - generic [ref=e217]:
+                      - 'heading "Best Upper Lower Split in 2026: Programs, Schedule & Full Guide" [level=3] [ref=e218]'
+                      - generic [ref=e219]: 31,317 reads
+                  - link "8 Is Creatine Banned in Sports? Rules for NCAA, NFL, Olympics & More 29,531 reads" [ref=e220] [cursor=pointer]:
+                    - /url: /blogs/is-creatine-a-banned-substance
+                    - generic [ref=e221]: "8"
+                    - generic [ref=e222]:
+                      - heading "Is Creatine Banned in Sports? Rules for NCAA, NFL, Olympics & More" [level=3] [ref=e223]
+                      - generic [ref=e224]: 29,531 reads
+                  - 'link "9 Bench Press Showdown: Flat, Incline, and Decline Bench Press 28,039 reads" [ref=e225] [cursor=pointer]':
+                    - /url: /blogs/bench-press-flat-incline-decline-compared
+                    - generic [ref=e226]: "9"
+                    - generic [ref=e227]:
+                      - 'heading "Bench Press Showdown: Flat, Incline, and Decline Bench Press" [level=3] [ref=e228]'
+                      - generic [ref=e229]: 28,039 reads
+                  - 'link "10 Achieve Your New PR: Testing the 1 Rep Max 27,881 reads" [ref=e230] [cursor=pointer]':
+                    - /url: /blogs/how-to-hit-a-new-pr-test-your-1-rep-max-guide
+                    - generic [ref=e231]: "10"
+                    - generic [ref=e232]:
+                      - 'heading "Achieve Your New PR: Testing the 1 Rep Max" [level=3] [ref=e233]'
+                      - generic [ref=e234]: 27,881 reads
+              - generic [ref=e235]:
+                - paragraph [ref=e236]: Free App
+                - heading "Train with expert programs" [level=3] [ref=e237]
+                - list [ref=e238]:
+                  - listitem [ref=e239]: — 130+ free expert-designed programs
+                  - listitem [ref=e240]: — Log and track every workout
+                  - listitem [ref=e241]: — Trusted by millions of athletes
+                - paragraph [ref=e246]: Scan to download free
+                - generic [ref=e247]:
+                  - generic [ref=e248]: ★★★★★
+                  - generic [ref=e249]: 4.8 · 20,000+ ratings
+    - contentinfo [ref=e250]:
+      - generic [ref=e251]:
+        - generic [ref=e252]:
+          - link "Boostcamp home" [ref=e253] [cursor=pointer]:
+            - /url: /
+            - img "Boostcamp logo" [ref=e256]
+            - img "Boostcamp" [ref=e259]
+          - link "support@boostcamp.app" [ref=e260] [cursor=pointer]:
+            - /url: mailto:support@boostcamp.app
+          - generic [ref=e261]:
+            - link "Boostcamp on Reddit" [ref=e262] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/Boostcamp/
+              - img "Reddit" [ref=e266]
+            - link "Boostcamp on Instagram" [ref=e267] [cursor=pointer]:
+              - /url: https://www.instagram.com/trainwithboostcamp/
+              - img "Instagram" [ref=e271]
+        - navigation "Footer" [ref=e272]:
+          - generic [ref=e273]:
+            - generic [ref=e274]: Product
+            - link "Workout programs" [ref=e276] [cursor=pointer]:
+              - /url: /programs
+            - link "All features" [ref=e278] [cursor=pointer]:
+              - /url: /features
+            - link "Use cases" [ref=e280] [cursor=pointer]:
+              - /url: /use-cases
+            - link "Boostcamp Pro" [ref=e282] [cursor=pointer]:
+              - /url: /pro
+            - link "Is Boostcamp free?" [ref=e284] [cursor=pointer]:
+              - /url: /is-boostcamp-free
+          - generic [ref=e285]:
+            - generic [ref=e286]: Resources
+            - link "Exercise guides" [ref=e288] [cursor=pointer]:
+              - /url: /exercises
+            - link "Coaches" [ref=e290] [cursor=pointer]:
+              - /url: /all-coaches
+            - link "Blog" [ref=e292] [cursor=pointer]:
+              - /url: /blogs
+          - generic [ref=e293]:
+            - generic [ref=e294]: Research & compare
+            - link "State of Lifting" [ref=e296] [cursor=pointer]:
+              - /url: /state-of-lifting
+            - link "Compare apps" [ref=e298] [cursor=pointer]:
+              - /url: /vs
+            - link "Alternatives" [ref=e300] [cursor=pointer]:
+              - /url: /alternatives
+            - link "Best apps by topic" [ref=e302] [cursor=pointer]:
+              - /url: /best
+          - generic [ref=e303]:
+            - generic [ref=e304]: Company
+            - link "About us" [ref=e306] [cursor=pointer]:
+              - /url: /about
+            - link "Contact us" [ref=e308] [cursor=pointer]:
+              - /url: /contact-us
+            - link "Privacy policy" [ref=e310] [cursor=pointer]:
+              - /url: /privacy-policy
+            - link "Terms & conditions" [ref=e312] [cursor=pointer]:
+              - /url: /terms-conditions
+        - generic [ref=e313]:
+          - generic [ref=e314]: Download
+          - generic [ref=e315]:
+            - img "AppleStore" [ref=e320] [cursor=pointer]
+            - img "GoogleStore" [ref=e325] [cursor=pointer]
+  - alert [ref=e326]
+  - iframe [aria-hidden] [ref=e339]
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T10-28-22-916Z.log#L128

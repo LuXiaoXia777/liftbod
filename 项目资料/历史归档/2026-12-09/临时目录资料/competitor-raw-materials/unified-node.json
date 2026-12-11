@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_child": false,
+    "node_token": "VzjYwlqzviLt2bkiX6wcZc8UnIX",
+    "node_type": "origin",
+    "obj_token": "NhPps7wJbhcbPUteGXic1Fe1nps",
+    "obj_type": "sheet",
+    "origin_node_token": "VzjYwlqzviLt2bkiX6wcZc8UnIX",
+    "parent_node_token": "CyphwyobyixymqkCdW1c9egSnuc",
+    "resolved_by": "parent_node_token",
+    "resolved_space_id": "7535744217981976579",
+    "space_id": "7535744217981976579",
+    "title": "竞品原始投放与运营素材",
+    "url": "https://my.feishu.cn/wiki/VzjYwlqzviLt2bkiX6wcZc8UnIX"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

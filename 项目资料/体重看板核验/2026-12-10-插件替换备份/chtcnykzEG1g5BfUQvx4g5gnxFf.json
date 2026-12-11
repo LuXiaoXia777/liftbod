@@ -1,0 +1,91 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "block": {
+      "ai_config": {
+        "chart_type": "line",
+        "data_sources": [
+          {
+            "base_token": "HAhvbbnvsajtq9smSrYc8Uncn8e",
+            "dimensions": [
+              {
+                "field": "记录日"
+              }
+            ],
+            "measures": [
+              {
+                "aggregation": "avg",
+                "field": "与乐图表体重（斤）"
+              }
+            ],
+            "pagination": {
+              "limit": 1000
+            },
+            "table_name": "体重记录"
+          }
+        ],
+        "edit_contract": {
+          "engine": "VChart",
+          "mode": "patch"
+        },
+        "engine": "VChart",
+        "spec": {
+          "axes": [
+            {
+              "max": 110,
+              "min": 95,
+              "orient": "left",
+              "type": "linear",
+              "zero": false
+            },
+            {
+              "categorySort": "ascending",
+              "orient": "bottom",
+              "type": "band"
+            }
+          ],
+          "data": [],
+          "label": {
+            "position": "top",
+            "visible": true
+          },
+          "large": true,
+          "legends": {
+            "visible": false
+          },
+          "point": {
+            "visible": true
+          },
+          "type": "line",
+          "xField": "dim_fldgDky3oJ",
+          "yField": "measure_avgfldEOCw5nG"
+        },
+        "sub_chart_type": "line"
+      },
+      "block_id": "chtcnykzEG1g5BfUQvx4g5gnxFf",
+      "name": "与乐（目标95斤）",
+      "position": {
+        "h": 3,
+        "w": 4,
+        "x": 0,
+        "y": 4
+      },
+      "standard_position": {
+        "h": 312,
+        "w": 498,
+        "x": 0,
+        "y": 416
+      },
+      "type": "ai_chart"
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

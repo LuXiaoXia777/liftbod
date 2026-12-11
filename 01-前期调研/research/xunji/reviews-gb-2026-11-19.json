@@ -1,0 +1,1272 @@
+{
+  "source": "https://itunes.apple.com/gb/rss/customerreviews/page=1/id=1464915553/sortby=mostrecent/json",
+  "checked": "2026-11-19",
+  "response": {
+    "feed": {
+      "author": {
+        "name": {
+          "label": "iTunes Store"
+        },
+        "uri": {
+          "label": "http://www.apple.com/uk/itunes/"
+        }
+      },
+      "entry": [
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id389966766"
+            },
+            "name": {
+              "label": "tsf*"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2026-03-14T19:27:56-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "7.0.284"
+          },
+          "id": {
+            "label": "13849282041"
+          },
+          "title": {
+            "label": "動作庫收錄全面講解清晰，記錄高效"
+          },
+          "content": {
+            "label": "動作庫文字解釋清晰詳盡，涉及發力和避免受傷提供了很多細節。",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1000977262"
+            },
+            "name": {
+              "label": "洗手液质检员"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2026-01-16T15:03:28-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "7.0.248"
+          },
+          "id": {
+            "label": "13641553422"
+          },
+          "title": {
+            "label": "真的很好用"
+          },
+          "content": {
+            "label": "动作完完全全够用，不过比较冷门和小众的训练可能涉及不到，但是很多统计的功能真的很好用",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1400474784"
+            },
+            "name": {
+              "label": "我旁边有个蓝色水杯"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2025-11-06T06:00:46-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "7.0.195"
+          },
+          "id": {
+            "label": "13363770710"
+          },
+          "title": {
+            "label": "好用的"
+          },
+          "content": {
+            "label": "好用",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id868580643"
+            },
+            "name": {
+              "label": "Doris_93"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2025-08-04T04:57:24-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "7.0.155"
+          },
+          "id": {
+            "label": "12974598885"
+          },
+          "title": {
+            "label": "Absolutely love it!"
+          },
+          "content": {
+            "label": "No ads, simple and effective design. I don’t look for other app since I found this app. \nOne tiny bug is the connection to the watch. I have downloaded it on the watch and sometimes it doesn’t connect to the phone, clear cache make it worse.",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1771240641"
+            },
+            "name": {
+              "label": "dhfucj"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2025-05-31T18:46:00-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "7.0.133"
+          },
+          "id": {
+            "label": "12721610826"
+          },
+          "title": {
+            "label": "很棒的记录软件"
+          },
+          "content": {
+            "label": "用起来很安心呢，真是很好的开发者",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id361076057"
+            },
+            "name": {
+              "label": "Joooooo."
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2025-03-10T18:57:30-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "7.0.111"
+          },
+          "id": {
+            "label": "12406465110"
+          },
+          "title": {
+            "label": "💥必须五星好评献给训记！！"
+          },
+          "content": {
+            "label": "作为一名女性健身爱好者，这三年来，训记一路相伴，已然成为我健身路上不可或缺的“最佳拍档”。\n\n它的经期记录功能真的太贴心，精准标注当下处于经期的哪个阶段，还会依据不同时期为我量身定制合适的训练建议。助力我从当初懵懂的健身小白一步步成长为如今的健身达人。\n\n在日常训练记录板块，操作便捷，无论是记录每次运动的时长、组数、重量，还是查看过往训练数据的变化趋势，都一目了然。这让我能够清晰地掌握自己的进步轨迹，随时调整训练策略。\n\n界面设计简洁美观，交互体验超流畅，完全没有复杂繁琐的操作流程，让人专注于健身本身。\n\n毫不夸张地说，训记重新定义了我的健身方式，真心期待它未来能带给我们更多惊喜，也强烈安利给每一位热爱健身、追求健康生活的朋友！ 🌟🌟🌟🌟🌟",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id591398915"
+            },
+            "name": {
+              "label": "Can Sun"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2025-01-12T19:55:11-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "7.00.88"
+          },
+          "id": {
+            "label": "12177996190"
+          },
+          "title": {
+            "label": "颜色有问题"
+          },
+          "content": {
+            "label": "软件很好。但选出的颜色会自动跳为其他颜色，希望改进这个bug",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id325497868"
+            },
+            "name": {
+              "label": "费力客死"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2024-11-27T11:21:11-07:00"
+          },
+          "im:rating": {
+            "label": "4"
+          },
+          "im:version": {
+            "label": "7.00.76"
+          },
+          "id": {
+            "label": "11998765729"
+          },
+          "title": {
+            "label": "请修复bug"
+          },
+          "content": {
+            "label": "功能很强大，付费了。这周突然登录不了，无法加载训练计划，无法清楚缓存",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1301546581"
+            },
+            "name": {
+              "label": "Dr.Bingley"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2024-11-21T22:15:25-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "7.00.75"
+          },
+          "id": {
+            "label": "11977574899"
+          },
+          "title": {
+            "label": "超好用的高分作业"
+          },
+          "content": {
+            "label": "跟着训记练就像抄高手作业，只要坚持不懈，就能收获不一样的好身材～",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1661517801"
+            },
+            "name": {
+              "label": "JmetayooO"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2024-05-28T15:10:14-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "6.30.15"
+          },
+          "id": {
+            "label": "11317872134"
+          },
+          "title": {
+            "label": "首评"
+          },
+          "content": {
+            "label": "好",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id641576186"
+            },
+            "name": {
+              "label": "dear little ming"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2024-04-11T08:06:20-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "6.21.06"
+          },
+          "id": {
+            "label": "11146322893"
+          },
+          "title": {
+            "label": "Love it"
+          },
+          "content": {
+            "label": "Love it! It is perfect for gym and self training",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1041954225"
+            },
+            "name": {
+              "label": "Bobby01233"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2024-04-07T06:03:41-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "6.21.06"
+          },
+          "id": {
+            "label": "11131638551"
+          },
+          "title": {
+            "label": "很好用"
+          },
+          "content": {
+            "label": "干净，直观，方便，建议提高pro价格",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id270447222"
+            },
+            "name": {
+              "label": "AreYouKiddingJoJo"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2023-12-20T08:33:17-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "6.19.07"
+          },
+          "id": {
+            "label": "10723210875"
+          },
+          "title": {
+            "label": "Keep it up!"
+          },
+          "content": {
+            "label": "Easy to use and really get me to the weight training road",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1241978354"
+            },
+            "name": {
+              "label": "yizhennn"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2023-12-15T10:18:32-07:00"
+          },
+          "im:rating": {
+            "label": "4"
+          },
+          "im:version": {
+            "label": "6.19.02"
+          },
+          "id": {
+            "label": "10697876986"
+          },
+          "title": {
+            "label": "好用但是最近一直有bug"
+          },
+          "content": {
+            "label": "之前一直很好，但是最近会出现“加载失败”的情况。之前可以看到整周的计划，现在这个error让我没有办法进行调整。 还会一直弹出重新加载一个新的计划的页面，也很讨厌。 希望赶紧解决",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1575846456"
+            },
+            "name": {
+              "label": "Superchain"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2023-12-15T02:47:59-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "6.19.02"
+          },
+          "id": {
+            "label": "10696523477"
+          },
+          "title": {
+            "label": "计划科学，记录准确"
+          },
+          "content": {
+            "label": "双加好",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1553104643"
+            },
+            "name": {
+              "label": "Martinet_"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2023-10-01T20:37:27-07:00"
+          },
+          "im:rating": {
+            "label": "4"
+          },
+          "im:version": {
+            "label": "6.13.04"
+          },
+          "id": {
+            "label": "10429185840"
+          },
+          "title": {
+            "label": "No English version"
+          },
+          "content": {
+            "label": "Cannot change language",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1211555855"
+            },
+            "name": {
+              "label": "AranjuezG"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2023-05-31T08:17:13-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "6.10.09"
+          },
+          "id": {
+            "label": "9984522473"
+          },
+          "title": {
+            "label": "最好用的健身app"
+          },
+          "content": {
+            "label": "感谢作者这么用心的做这个app！健身房小白通过这个app逐渐找到健身的感觉和乐趣🫡",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id226515605"
+            },
+            "name": {
+              "label": "xy好瘦"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2022-06-29T12:38:34-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "6.4.02"
+          },
+          "id": {
+            "label": "8823489300"
+          },
+          "title": {
+            "label": "页面简洁，好用！"
+          },
+          "content": {
+            "label": "如果可以记录生理期就更好了",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id38767561"
+            },
+            "name": {
+              "label": "Beckynonfatlatte"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2022-04-13T21:24:32-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "6.1.23"
+          },
+          "id": {
+            "label": "8565079913"
+          },
+          "title": {
+            "label": "Nice app! Highly recommend!"
+          },
+          "content": {
+            "label": "Nice",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id1306322533"
+            },
+            "name": {
+              "label": "NicammmmmmB"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2022-01-05T16:33:59-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "5.4.01"
+          },
+          "id": {
+            "label": "8208750936"
+          },
+          "title": {
+            "label": "簡潔明瞭"
+          },
+          "content": {
+            "label": "十分推介！簡單易用，但可以有䌓體版嗎？",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id432986594"
+            },
+            "name": {
+              "label": "joeylizh"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2021-11-26T02:22:28-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "5.3.02"
+          },
+          "id": {
+            "label": "8064582533"
+          },
+          "title": {
+            "label": "健身人士强推"
+          },
+          "content": {
+            "label": "可以给自己制定详细训练计划，自从用了以后健身的频率和效率都提高了好多！",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id484331350"
+            },
+            "name": {
+              "label": "Who wants to have peace"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2021-02-24T23:17:48-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "4.8.2"
+          },
+          "id": {
+            "label": "7035784523"
+          },
+          "title": {
+            "label": "非常方便实用的记录器"
+          },
+          "content": {
+            "label": "很难得想写评论，但训记真的很好用，搭配AW食用效果更佳～不是专业的训练者，那些超级组啊什么的精细功能还未用过，但是不用携带手机来记录训练量实在太过方便，因此用了一次后就买了终身会员……",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id176482922"
+            },
+            "name": {
+              "label": "YING1113"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2020-10-29T13:31:02-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "4.4.0"
+          },
+          "id": {
+            "label": "6587688865"
+          },
+          "title": {
+            "label": "很棒的一个健身笔记"
+          },
+          "content": {
+            "label": "十分符合我这个理科生的思维，很喜欢，强烈推荐！",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        },
+        {
+          "author": {
+            "uri": {
+              "label": "https://itunes.apple.com/gb/reviews/id223434228"
+            },
+            "name": {
+              "label": "A2Z.hang"
+            },
+            "label": ""
+          },
+          "updated": {
+            "label": "2020-09-30T07:28:25-07:00"
+          },
+          "im:rating": {
+            "label": "5"
+          },
+          "im:version": {
+            "label": "4.3.0"
+          },
+          "id": {
+            "label": "6484791695"
+          },
+          "title": {
+            "label": "好评"
+          },
+          "content": {
+            "label": "第一次写评论\n五星给训记\napp多余功能不多 清晰明了",
+            "attributes": {
+              "type": "text"
+            }
+          },
+          "link": {
+            "attributes": {
+              "rel": "related",
+              "href": "https://itunes.apple.com/gb/review?id=1464915553&type=Purple%20Software"
+            }
+          },
+          "im:voteSum": {
+            "label": "0"
+          },
+          "im:contentType": {
+            "attributes": {
+              "term": "Application",
+              "label": "Application"
+            }
+          },
+          "im:voteCount": {
+            "label": "0"
+          }
+        }
+      ],
+      "updated": {
+        "label": "2026-11-18T23:09:08-07:00"
+      },
+      "rights": {
+        "label": "Copyright 2008 Apple Inc."
+      },
+      "title": {
+        "label": "iTunes Store: Customer Reviews"
+      },
+      "icon": {
+        "label": "http://itunes.apple.com/favicon.ico"
+      },
+      "link": [
+        {
+          "attributes": {
+            "rel": "alternate",
+            "type": "text/html",
+            "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=gb&id=130"
+          }
+        },
+        {
+          "attributes": {
+            "rel": "self",
+            "href": "https://itunes.apple.com/gb/rss/customerreviews/page=1/id=1464915553/sortby=mostrecent/json"
+          }
+        },
+        {
+          "attributes": {
+            "rel": "first",
+            "href": "https://itunes.apple.com/gb/rss/customerreviews/page=1/id=1464915553/sortby=mostrecent/xml?urlDesc=/customerreviews/page=1/id=1464915553/sortby=mostrecent/json"
+          }
+        },
+        {
+          "attributes": {
+            "rel": "last",
+            "href": "https://itunes.apple.com/gb/rss/customerreviews/page=1/id=1464915553/sortby=mostrecent/xml?urlDesc=/customerreviews/page=1/id=1464915553/sortby=mostrecent/json"
+          }
+        },
+        {
+          "attributes": {
+            "rel": "previous",
+            "href": "https://itunes.apple.com/gb/rss/customerreviews/page=1/id=1464915553/sortby=mostrecent/xml?urlDesc=/customerreviews/page=1/id=1464915553/sortby=mostrecent/json"
+          }
+        },
+        {
+          "attributes": {
+            "rel": "next",
+            "href": "https://itunes.apple.com/gb/rss/customerreviews/page=2/id=1464915553/sortby=mostrecent/xml?urlDesc=/customerreviews/page=1/id=1464915553/sortby=mostrecent/json"
+          }
+        }
+      ],
+      "id": {
+        "label": "https://itunes.apple.com/gb/rss/customerreviews/page=1/id=1464915553/sortby=mostrecent/json"
+      }
+    }
+  }
+}

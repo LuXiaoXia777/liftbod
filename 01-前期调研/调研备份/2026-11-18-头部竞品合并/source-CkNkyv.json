@@ -1,0 +1,1669 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "approx_char_count": 20847,
+    "has_more": false,
+    "ranges": [
+      {
+        "actual_range": "A1:K18",
+        "cells": [
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Logo"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 512,
+                  "image_name": "",
+                  "image_token": "WIm8bcopzomhotx0yN0cVw0yntg",
+                  "image_width": 512,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "名称"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Maxed AI - Partner Workouts"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "点点链接"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://app.diandian.com/app/d2u6ur7kxw82dfd/ios?market=1\u0026country=24\u0026system=4\u0026id=6759180029\u0026n=Maxed%2520AI%2520-%2520Partner%2520Workouts",
+                  "text": "https://app.diandian.com/app/d2u6ur7kxw82dfd/ios?market=1\u0026country=24\u0026system=4\u0026id=6759180029\u0026n=Maxed%2520AI%2520-%2520Partner%2520Workouts",
+                  "type": "link"
+                }
+              ],
+              "value": "https://app.diandian.com/app/d2u6ur7kxw82dfd/ios?market=1\u0026country=24\u0026system=4\u0026id=6759180029\u0026n=Maxed%2520AI%2520-%2520Partner%2520Workouts"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "截图"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 480,
+                  "image_name": "",
+                  "image_token": "OXO0bpq7eoaClmxSnzcclKbInNa",
+                  "image_width": 221,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 480,
+                  "image_name": "",
+                  "image_token": "C4ZfbojhIoQYrrxN0ESc2GtLnve",
+                  "image_width": 221,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 480,
+                  "image_name": "",
+                  "image_token": "K20YbKn2kos7uwxjAgfc7GtqnVb",
+                  "image_width": 221,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 480,
+                  "image_name": "",
+                  "image_token": "HD7GbZxYhoIV9Ex7SahchGGbn9e",
+                  "image_width": 221,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 480,
+                  "image_name": "",
+                  "image_token": "QjDPb2T6yowqAlxIO9ac1vS2nAc",
+                  "image_width": 221,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "image_height": 480,
+                  "image_name": "",
+                  "image_token": "Ozl0bANCSoPLZuxkbz1c2beInIs",
+                  "image_width": 221,
+                  "text": "",
+                  "type": "embed-image"
+                }
+              ]
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "主要功能"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "双人结伴训练、小组挑战、训练计划、重量和次数记录、饮食记录、AI教练、身材扫描。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#fff258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "功能说明"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. Duo双人模式：邀请伴侣或朋友，各练各的计划，互相看训练进度。\n2. Crew小组模式：3～4人一起完成每周目标，查看排名。\n3. 训练记录：记录每组重量和次数，对照上次表现。\n4. 饮食管理：拍照记餐，查看热量和营养摄入。\n5. AI教练Max：通过对话讨论训练、调整计划；也提供身材扫描。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "产品类型"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "细分需求：搭子训练与互动"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "目标人群"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 想和伴侣、朋友互相督促健身的人。\n2. 已经有力量训练习惯，需要记录重量、次数和进步的人。\n3. 想把训练和饮食放在一个App里管理的人。\n它的宣传重点是“和熟人一起坚持”，更适合愿意分享训练过程的人。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "产品定位"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "以朋友或伴侣一起坚持训练为切入点。Duo为两人提供共同参与入口，Crew支持小组；每个人仍有自己的计划。与Hevy的动态分享相比，重点是固定伙伴之间的约定和提醒。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "核心路径"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "按产品介绍，可以这样理解它的使用过程：\n1. 设置目标和每周训练天数，生成自己的计划。\n2. 邀请朋友加入双人或小组训练。\n3. 每次训练记录重量和次数，完成后分享照片。\n4. 查看对方进度、互相鼓励，周末结算目标。\n首次使用时具体在哪一步付费，还需要下载确认。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "商业模式"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. Duo介绍为一份方案覆盖两人；Crew为3–4人，各自需要Pro。具体邀请、订阅归属和退出规则需要两台手机验证。\n2. 愿意付费的理由应是更容易一起坚持；如果找不到伙伴、训练水平不同或一人退出，价值会明显下降。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "订阅价格"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "美区商店展示的价格，单位为美元：\n1. 周订阅：7.99，另列2.99方案。\n2. 年订阅：24.99，另列19.99、29.99、34.99方案。\n3. 额外身体扫描：2.99；还列有其他扫描相关内购。\n官网主推24.99美元/年，但商店有多个方案，双人价格及当前可购权益以App内为准。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "公开数据"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 下载量：\u003e1万。\n2. 下载量最多的国家：加拿大（5%）。\n3. 收入：\u003e100美元。\n4. 收入最多的国家：危地马拉（21%）。\n以上为点点页面展示的估算范围，保留原页面的“\u003e”和取整占比。\n\n2026年11月16日查询美区App Store：\n1. 评分4.7分，共278个评分。\n2. 开发者：MAXED INC。\n3. 系统要求：iOS 17.0及以上。\n4. 支持简体中文等多种语言。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "用户反馈"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 11月3日有用户反映饮食记录无法保存、AI估算不理想；9月有用户希望支持Apple Watch。\n2. 这些评价早于当前1.8.4版本，不能据此判断新版Duo和Crew是否好用。新版结伴流程是本次实测重点。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "竞争优势"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 把坚持训练变成两个人的约定，比单人打卡多一层提醒。\n2. 各自训练、一起看进度，适合水平和时间不同的伙伴。\n3. 邀请伙伴有传播机会，但尚无邀请成功率和留存数据。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "可借鉴方向"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 先验证“一个人能开始，邀请后更有用”，避免没有伙伴就无法使用。\n2. 最小版本可保留共同目标、独立训练和完成提醒，不急于加入饮食、语音和动作识别。\n3. 设计伙伴暂停、退出和重新邀请的处理，防止一人流失带走另一人。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "增长与留存"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 产品内的Duo邀请是明确的传播入口；重点记录发出邀请、接受、首次共同完成三个步骤。\n2. 周目标和共同进度可能促进回访，实际效果仍需用户使用记录，不能等同于自然增长。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "right",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你实测"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 第二轮体验，需要两台手机和两个账号。由一人发起Duo，记录另一人接受邀请、获得权益和开始训练的步骤。\n2. 两人选择不同水平，检查计划是否独立；再测试一人缺席、退出后另一人的计划和权益。\n3. 录下首次付费页，确认谁付款、两人各得到什么，不能只根据商店内购名称判断。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 10,
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ]
+        ],
+        "col_indices": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K"
+        ],
+        "range": "A1:K18",
+        "row_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "truncated": false
+      }
+    ],
+    "returned_cell_count": 198,
+    "revision": 321,
+    "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

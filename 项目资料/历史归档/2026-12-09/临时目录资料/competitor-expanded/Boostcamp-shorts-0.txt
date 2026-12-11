@@ -1,0 +1,546 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: (current) [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+### Page
+- Page URL: https://www.youtube.com/@TrainWithBoostcamp/shorts
+- Page Title: Boostcamp App - YouTube
+- Console: 4 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e23] [cursor=pointer]
+      - generic [ref=e26]:
+        - search [ref=e27]:
+          - generic [ref=e29]:
+            - combobox "搜索" [ref=e32]
+            - button "Search" [ref=e33] [cursor=pointer]
+        - generic [ref=e38]:
+          - button "通过语音搜索内容" [ref=e40] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e45]:
+        - button "设置" [ref=e50] [cursor=pointer]
+        - link "登录" [ref=e56] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540TrainWithBoostcamp%252Fshorts&hl=zh-CN&ec=65620
+  - navigation [ref=e60]:
+    - generic [ref=e61]:
+      - link "首页" [ref=e63] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e69] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e75] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e81] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e86]:
+    - main [ref=e87]:
+      - generic [ref=e94]:
+        - generic [ref=e108]:
+          - heading "Boostcamp App" [level=1] [ref=e110]
+          - generic [ref=e111]:
+            - group [ref=e112]:
+              - generic [ref=e113]: "@TrainWithBoostcamp"
+            - generic [aria-hidden] [ref=e114]: •
+            - group [ref=e115]:
+              - generic "1,430位订阅者" [ref=e116]: 1430位订阅者
+              - generic [aria-hidden] [ref=e117]: •
+              - generic [ref=e118]: 342 个视频
+          - generic [ref=e120] [cursor=pointer]:
+            - generic [ref=e121]: Boostcamp is the last weight training app you'll ever need. Follow progression-based workout programs made by evidence-based coaches, create your own custom workouts, and track your training analytics.
+            - button "说明。Boostcamp is the last weight training app you'll ever need. …点按即可了解详情。" [ref=e122]:
+              - generic [ref=e123]: …更多
+          - generic [ref=e124]:
+            - link "boostcamp.app" [ref=e129] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWmNhYTNmNnhCR3B6bFRpYnpjbzd2TXxBQnJ0NjlrUGFYQVpCcVBXTFNXLVo4LVhtNUZxM0ZhZHltMGNvNkRSSjRXYUU2VnNuRnZwYTFpQmNmQXZfeThtWEdaSmtBcjlGOEhmTnFnV0E5WVI4NjJfRnZwZVBHYTk5b0Zu&q=https%3A%2F%2Fwww.boostcamp.app%2F
+            - button "和另外 1 个链接" [ref=e136] [cursor=pointer]
+          - button "订阅" [ref=e140] [cursor=pointer]
+        - tablist [ref=e146]:
+          - tablist [ref=e150]:
+            - tab "首页" [ref=e151] [cursor=pointer]
+            - tab "视频" [ref=e153] [cursor=pointer]
+            - tab "Shorts" [selected] [ref=e155] [cursor=pointer]
+            - tab "播客" [ref=e157] [cursor=pointer]
+            - tab "播放列表" [ref=e159] [cursor=pointer]
+            - tab "帖子" [ref=e161] [cursor=pointer]
+            - button "搜索" [ref=e166] [cursor=pointer]
+      - generic [ref=e174]:
+        - tablist [ref=e177]:
+          - tab "最新" [selected] [ref=e178] [cursor=pointer]
+          - tab "最热门" [ref=e181] [cursor=pointer]
+          - tab "最早" [ref=e184] [cursor=pointer]
+        - generic [ref=e187]:
+          - generic [ref=e191]:
+            - link [aria-hidden] [ref=e192] [cursor=pointer]:
+              - /url: /shorts/duKCeZRF9Bs
+            - generic [ref=e196] [cursor=pointer]:
+              - generic [ref=e197]:
+                - heading [level=3] [ref=e198]:
+                  - link "Training Legs 3 Times a Week Be Like..." [ref=e199]:
+                    - /url: /shorts/duKCeZRF9Bs
+                - generic [aria-hidden] [ref=e200]: 1.2万次观看
+              - button "其他操作" [ref=e202]
+          - generic [ref=e209]:
+            - link [aria-hidden] [ref=e210] [cursor=pointer]:
+              - /url: /shorts/LKaGdZaoWhM
+            - generic [ref=e214] [cursor=pointer]:
+              - generic [ref=e215]:
+                - heading [level=3] [ref=e216]:
+                  - link "BUILD Your Own Workout Program FREE" [ref=e217]:
+                    - /url: /shorts/LKaGdZaoWhM
+                - generic [aria-hidden] [ref=e218]: 1496次观看
+              - button "其他操作" [ref=e220]
+          - generic [ref=e227]:
+            - link [aria-hidden] [ref=e228] [cursor=pointer]:
+              - /url: /shorts/A5c55BakjL0
+            - generic [ref=e232] [cursor=pointer]:
+              - generic [ref=e233]:
+                - heading [level=3] [ref=e234]:
+                  - link "Waking Up For a Morning Workout Be Like..." [ref=e235]:
+                    - /url: /shorts/A5c55BakjL0
+                - generic [aria-hidden] [ref=e236]: 722次观看
+              - button "其他操作" [ref=e238]
+          - generic [ref=e245]:
+            - link [aria-hidden] [ref=e246] [cursor=pointer]:
+              - /url: /shorts/Eo31niFCqHM
+            - generic [ref=e250] [cursor=pointer]:
+              - generic [ref=e251]:
+                - heading [level=3] [ref=e252]:
+                  - link "Balancing Working Out, Work, and Fifa, Be Like..." [ref=e253]:
+                    - /url: /shorts/Eo31niFCqHM
+                - generic [aria-hidden] [ref=e254]: 1548次观看
+              - button "其他操作" [ref=e256]
+          - generic [ref=e263]:
+            - link [aria-hidden] [ref=e264] [cursor=pointer]:
+              - /url: /shorts/QsbgkH-96Ww
+            - generic [ref=e268] [cursor=pointer]:
+              - generic [ref=e269]:
+                - heading [level=3] [ref=e270]:
+                  - link "Why You Look WORSE When You Get Leaner The TRUTH!" [ref=e271]:
+                    - /url: /shorts/QsbgkH-96Ww
+                - generic [aria-hidden] [ref=e272]: 404次观看
+              - button "其他操作" [ref=e274]
+          - generic [ref=e281]:
+            - link [aria-hidden] [ref=e282] [cursor=pointer]:
+              - /url: /shorts/nbNIqUsYSgQ
+            - generic [ref=e286] [cursor=pointer]:
+              - generic [ref=e287]:
+                - heading [level=3] [ref=e288]:
+                  - link "You HAVE To Check Out This FREE Workout App" [ref=e289]:
+                    - /url: /shorts/nbNIqUsYSgQ
+                - generic [aria-hidden] [ref=e290]: 192次观看
+              - button "其他操作" [ref=e292]
+          - generic [ref=e299]:
+            - link [aria-hidden] [ref=e300] [cursor=pointer]:
+              - /url: /shorts/aUQJXCsl1sM
+            - generic [ref=e304] [cursor=pointer]:
+              - generic [ref=e305]:
+                - heading [level=3] [ref=e306]:
+                  - link "Stop Losing Motivation Fix Your Training Plateau NOW!" [ref=e307]:
+                    - /url: /shorts/aUQJXCsl1sM
+                - generic [aria-hidden] [ref=e308]: 398次观看
+              - button "其他操作" [ref=e310]
+          - generic [ref=e317]:
+            - link [aria-hidden] [ref=e318] [cursor=pointer]:
+              - /url: /shorts/dQQmmmYGAiw
+            - generic [ref=e322] [cursor=pointer]:
+              - generic [ref=e323]:
+                - heading [level=3] [ref=e324]:
+                  - link "Grow Your Delts Advanced Techniques for Massive Shoulder Growth" [ref=e325]:
+                    - /url: /shorts/dQQmmmYGAiw
+                - generic [aria-hidden] [ref=e326]: 726次观看
+              - button "其他操作" [ref=e328]
+          - generic [ref=e335]:
+            - link [aria-hidden] [ref=e336] [cursor=pointer]:
+              - /url: /shorts/I2e2UGlbmTI
+            - generic [ref=e340] [cursor=pointer]:
+              - generic [ref=e341]:
+                - heading [level=3] [ref=e342]:
+                  - link "Glycogen Depletion The Fast Twitch Fiber Secret Revealed!" [ref=e343]:
+                    - /url: /shorts/I2e2UGlbmTI
+                - generic [aria-hidden] [ref=e344]: 855次观看
+              - button "其他操作" [ref=e346]
+          - generic [ref=e353]:
+            - link [aria-hidden] [ref=e354] [cursor=pointer]:
+              - /url: /shorts/CQ2jZFmA_NE
+            - generic [ref=e358] [cursor=pointer]:
+              - generic [ref=e359]:
+                - heading [level=3] [ref=e360]:
+                  - link "Me In The Gym VS In Real Life..." [ref=e361]:
+                    - /url: /shorts/CQ2jZFmA_NE
+                - generic [aria-hidden] [ref=e362]: 1060次观看
+              - button "其他操作" [ref=e364]
+          - generic [ref=e371]:
+            - link [aria-hidden] [ref=e372] [cursor=pointer]:
+              - /url: /shorts/eRNqTC9-XbM
+            - generic [ref=e376] [cursor=pointer]:
+              - generic [ref=e377]:
+                - heading [level=3] [ref=e378]:
+                  - link "Arm Days Are They Actually Worth It?!" [ref=e379]:
+                    - /url: /shorts/eRNqTC9-XbM
+                - generic [aria-hidden] [ref=e380]: 1034次观看
+              - button "其他操作" [ref=e382]
+          - generic [ref=e389]:
+            - link [aria-hidden] [ref=e390] [cursor=pointer]:
+              - /url: /shorts/cKMDZdnnq9o
+            - generic [ref=e394] [cursor=pointer]:
+              - generic [ref=e395]:
+                - heading [level=3] [ref=e396]:
+                  - link "The ULTIMATE Free Workout App" [ref=e397]:
+                    - /url: /shorts/cKMDZdnnq9o
+                - generic [aria-hidden] [ref=e398]: 847次观看
+              - button "其他操作" [ref=e400]
+          - generic [ref=e407]:
+            - link [aria-hidden] [ref=e408] [cursor=pointer]:
+              - /url: /shorts/iOwtqbxIhSU
+            - generic [ref=e412] [cursor=pointer]:
+              - generic [ref=e413]:
+                - heading [level=3] [ref=e414]:
+                  - link "Treadmill Mindset Process vs Outcome" [ref=e415]:
+                    - /url: /shorts/iOwtqbxIhSU
+                - generic [aria-hidden] [ref=e416]: 243次观看
+              - button "其他操作" [ref=e418]
+          - generic [ref=e425]:
+            - link [aria-hidden] [ref=e426] [cursor=pointer]:
+              - /url: /shorts/u2iskyPwq3A
+            - generic [ref=e430] [cursor=pointer]:
+              - generic [ref=e431]:
+                - heading [level=3] [ref=e432]:
+                  - link "How To Build Your Own AI Training PROGRAM Free!" [ref=e433]:
+                    - /url: /shorts/u2iskyPwq3A
+                - generic [aria-hidden] [ref=e434]: 550次观看
+              - button "其他操作" [ref=e436]
+          - generic [ref=e443]:
+            - link [aria-hidden] [ref=e444] [cursor=pointer]:
+              - /url: /shorts/WBEDHwHFqZQ
+            - generic [ref=e448] [cursor=pointer]:
+              - generic [ref=e449]:
+                - heading [level=3] [ref=e450]:
+                  - link "Stop Following 'Optimal' Workout Plans! Adapt For YOUR Life" [ref=e451]:
+                    - /url: /shorts/WBEDHwHFqZQ
+                - generic [aria-hidden] [ref=e452]: 740次观看
+              - button "其他操作" [ref=e454]
+          - generic [ref=e461]:
+            - link [aria-hidden] [ref=e462] [cursor=pointer]:
+              - /url: /shorts/ySdEQaEGXuM
+            - generic [ref=e466] [cursor=pointer]:
+              - generic [ref=e467]:
+                - heading [level=3] [ref=e468]:
+                  - link "Rest Days VS Training Days..." [ref=e469]:
+                    - /url: /shorts/ySdEQaEGXuM
+                - generic [aria-hidden] [ref=e470]: 30次观看
+              - button "其他操作" [ref=e472]
+          - generic [ref=e479]:
+            - link [aria-hidden] [ref=e480] [cursor=pointer]:
+              - /url: /shorts/FKJEM0hIJ5M
+            - generic [ref=e484] [cursor=pointer]:
+              - generic [ref=e485]:
+                - heading [level=3] [ref=e486]:
+                  - link "Back Training Cheat to BUILD Muscle, Not Escape It!" [ref=e487]:
+                    - /url: /shorts/FKJEM0hIJ5M
+                - generic [aria-hidden] [ref=e488]: 49次观看
+              - button "其他操作" [ref=e490]
+          - generic [ref=e497]:
+            - link [aria-hidden] [ref=e498] [cursor=pointer]:
+              - /url: /shorts/bstkn0lbPTE
+            - generic [ref=e502] [cursor=pointer]:
+              - generic [ref=e503]:
+                - heading [level=3] [ref=e504]:
+                  - link "Cable Row Ultimate Upper Back & Thickness SECRET" [ref=e505]:
+                    - /url: /shorts/bstkn0lbPTE
+                - generic [aria-hidden] [ref=e506]: 102次观看
+              - button "其他操作" [ref=e508]
+          - generic [ref=e515]:
+            - link [aria-hidden] [ref=e516] [cursor=pointer]:
+              - /url: /shorts/xaHHPQVXvIQ
+            - generic [ref=e520] [cursor=pointer]:
+              - generic [ref=e521]:
+                - heading [level=3] [ref=e522]:
+                  - link "Your Strength Score App Feature! You Might Be Weaker Than You Think..." [ref=e523]:
+                    - /url: /shorts/xaHHPQVXvIQ
+                - generic [aria-hidden] [ref=e524]: 419次观看
+              - button "其他操作" [ref=e526]
+          - generic [ref=e533]:
+            - link [aria-hidden] [ref=e534] [cursor=pointer]:
+              - /url: /shorts/NMSIRRvUhfc
+            - generic [ref=e538] [cursor=pointer]:
+              - generic [ref=e539]:
+                - heading [level=3] [ref=e540]:
+                  - link "Unlock MUSCLE GROWTH The Double Progression SECRET" [ref=e541]:
+                    - /url: /shorts/NMSIRRvUhfc
+                - generic [aria-hidden] [ref=e542]: 53次观看
+              - button "其他操作" [ref=e544]
+          - generic [ref=e551]:
+            - link [aria-hidden] [ref=e552] [cursor=pointer]:
+              - /url: /shorts/WnTjOTvtdzY
+            - generic [ref=e556] [cursor=pointer]:
+              - generic [ref=e557]:
+                - heading [level=3] [ref=e558]:
+                  - link "Best Set Order for Max Gains First or Last" [ref=e559]:
+                    - /url: /shorts/WnTjOTvtdzY
+                - generic [aria-hidden] [ref=e560]: 45次观看
+              - button "其他操作" [ref=e562]
+          - generic [ref=e569]:
+            - link [aria-hidden] [ref=e570] [cursor=pointer]:
+              - /url: /shorts/tMggpat0VLk
+            - generic [ref=e574] [cursor=pointer]:
+              - generic [ref=e575]:
+                - heading [level=3] [ref=e576]:
+                  - link "Free AI Powered Program Builder?!" [ref=e577]:
+                    - /url: /shorts/tMggpat0VLk
+                - generic [aria-hidden] [ref=e578]: 24次观看
+              - button "其他操作" [ref=e580]
+          - generic [ref=e587]:
+            - link [aria-hidden] [ref=e588] [cursor=pointer]:
+              - /url: /shorts/8te3JECSdk0
+            - generic [ref=e592] [cursor=pointer]:
+              - generic [ref=e593]:
+                - heading [level=3] [ref=e594]:
+                  - link "Unlock Your Lean Body Why Some Struggle" [ref=e595]:
+                    - /url: /shorts/8te3JECSdk0
+                - generic [aria-hidden] [ref=e596]: 41次观看
+              - button "其他操作" [ref=e598]
+          - generic [ref=e605]:
+            - link [aria-hidden] [ref=e606] [cursor=pointer]:
+              - /url: /shorts/xJ7ezfBSYB4
+            - generic [ref=e610] [cursor=pointer]:
+              - generic [ref=e611]:
+                - heading [level=3] [ref=e612]:
+                  - link "Be Honest...Its Time To Do This To Get Lean" [ref=e613]:
+                    - /url: /shorts/xJ7ezfBSYB4
+                - generic [aria-hidden] [ref=e614]: 19次观看
+              - button "其他操作" [ref=e616]
+          - generic [ref=e623]:
+            - link [aria-hidden] [ref=e624] [cursor=pointer]:
+              - /url: /shorts/49iyBr0gwnk
+            - generic [ref=e628] [cursor=pointer]:
+              - generic [ref=e629]:
+                - heading [level=3] [ref=e630]:
+                  - link "SHOCKING Fat Loss Transformation Unlock Your Inner Prince Charming!" [ref=e631]:
+                    - /url: /shorts/49iyBr0gwnk
+                - generic [aria-hidden] [ref=e632]: 37次观看
+              - button "其他操作" [ref=e634]
+          - generic [ref=e641]:
+            - link [aria-hidden] [ref=e642] [cursor=pointer]:
+              - /url: /shorts/DUDcgJ4XRuU
+            - generic [ref=e646] [cursor=pointer]:
+              - generic [ref=e647]:
+                - heading [level=3] [ref=e648]:
+                  - link "Stop Chasing PRs Every Workout..." [ref=e649]:
+                    - /url: /shorts/DUDcgJ4XRuU
+                - generic [aria-hidden] [ref=e650]: 31次观看
+              - button "其他操作" [ref=e652]
+          - generic [ref=e659]:
+            - link [aria-hidden] [ref=e660] [cursor=pointer]:
+              - /url: /shorts/0MQDl6ZYoyI
+            - generic [ref=e664] [cursor=pointer]:
+              - generic [ref=e665]:
+                - heading [level=3] [ref=e666]:
+                  - link "This Fitness App Feature Is Actually Crazy" [ref=e667]:
+                    - /url: /shorts/0MQDl6ZYoyI
+                - generic [aria-hidden] [ref=e668]: 97次观看
+              - button "其他操作" [ref=e670]
+          - generic [ref=e677]:
+            - link [aria-hidden] [ref=e678] [cursor=pointer]:
+              - /url: /shorts/lQx1O3QFgRY
+            - generic [ref=e682] [cursor=pointer]:
+              - generic [ref=e683]:
+                - heading [level=3] [ref=e684]:
+                  - link "Effortless Results The Willpower Secret to Elite Physique" [ref=e685]:
+                    - /url: /shorts/lQx1O3QFgRY
+                - generic [aria-hidden] [ref=e686]: 22次观看
+              - button "其他操作" [ref=e688]
+          - generic [ref=e695]:
+            - link [aria-hidden] [ref=e696] [cursor=pointer]:
+              - /url: /shorts/4BcUnbVKyHk
+            - generic [ref=e700] [cursor=pointer]:
+              - generic [ref=e701]:
+                - heading [level=3] [ref=e702]:
+                  - link "Worst Gym Moment..." [ref=e703]:
+                    - /url: /shorts/4BcUnbVKyHk
+                - generic [aria-hidden] [ref=e704]: 30次观看
+              - button "其他操作" [ref=e706]
+          - generic [ref=e713]:
+            - link [aria-hidden] [ref=e714] [cursor=pointer]:
+              - /url: /shorts/GF8YYeZcerU
+            - generic [ref=e718] [cursor=pointer]:
+              - generic [ref=e719]:
+                - heading [level=3] [ref=e720]:
+                  - link "Muscle Fatigue Motor Unit Substitution Explained for Gains" [ref=e721]:
+                    - /url: /shorts/GF8YYeZcerU
+                - generic [aria-hidden] [ref=e722]: 45次观看
+              - button "其他操作" [ref=e724]
+          - generic [ref=e731]:
+            - link [aria-hidden] [ref=e732] [cursor=pointer]:
+              - /url: /shorts/p73iy4qoGWQ
+            - generic [ref=e736] [cursor=pointer]:
+              - generic [ref=e737]:
+                - heading [level=3] [ref=e738]:
+                  - 'link "A heavy load 🏋️😭 #meme #gym #gymmemes #bodybuilding #lifting" [ref=e739]':
+                    - /url: /shorts/p73iy4qoGWQ
+                - generic [aria-hidden] [ref=e740]: 144次观看
+              - button "其他操作" [ref=e742]
+          - generic [ref=e749]:
+            - link [aria-hidden] [ref=e750] [cursor=pointer]:
+              - /url: /shorts/yfxd8B4emRo
+            - generic [ref=e754] [cursor=pointer]:
+              - generic [ref=e755]:
+                - heading [level=3] [ref=e756]:
+                  - link "Bodyweight Exercise Excuses Conquer Them NOW!" [ref=e757]:
+                    - /url: /shorts/yfxd8B4emRo
+                - generic [aria-hidden] [ref=e758]: 43次观看
+              - button "其他操作" [ref=e760]
+          - generic [ref=e767]:
+            - link [aria-hidden] [ref=e768] [cursor=pointer]:
+              - /url: /shorts/xdEBWwDe8cU
+            - generic [ref=e772] [cursor=pointer]:
+              - generic [ref=e773]:
+                - heading [level=3] [ref=e774]:
+                  - link "They dont understand im going downhill..." [ref=e775]:
+                    - /url: /shorts/xdEBWwDe8cU
+                - generic [aria-hidden] [ref=e776]: 63次观看
+              - button "其他操作" [ref=e778]
+          - generic [ref=e785]:
+            - link [aria-hidden] [ref=e786] [cursor=pointer]:
+              - /url: /shorts/1O8wHTyWTQQ
+            - generic [ref=e790] [cursor=pointer]:
+              - generic [ref=e791]:
+                - heading [level=3] [ref=e792]:
+                  - link "Bodybuilding THE Secret to Unstoppable Self Efficacy" [ref=e793]:
+                    - /url: /shorts/1O8wHTyWTQQ
+                - generic [aria-hidden] [ref=e794]: 55次观看
+              - button "其他操作" [ref=e796]
+          - generic [ref=e803]:
+            - link [aria-hidden] [ref=e804] [cursor=pointer]:
+              - /url: /shorts/ND7IBBw4Hf8
+            - generic [ref=e808] [cursor=pointer]:
+              - generic [ref=e809]:
+                - heading [level=3] [ref=e810]:
+                  - link "Natural Lifters The Science of Muscle Growth Explained" [ref=e811]:
+                    - /url: /shorts/ND7IBBw4Hf8
+                - generic [aria-hidden] [ref=e812]: 37次观看
+              - button "其他操作" [ref=e814]
+          - generic [ref=e821]:
+            - link [aria-hidden] [ref=e822] [cursor=pointer]:
+              - /url: /shorts/9PBzkbPe3N8
+            - generic [ref=e826] [cursor=pointer]:
+              - generic [ref=e827]:
+                - heading [level=3] [ref=e828]:
+                  - link "Unlock Muscle Heavy vs Calisthenics for Strength" [ref=e829]:
+                    - /url: /shorts/9PBzkbPe3N8
+                - generic [aria-hidden] [ref=e830]: 52次观看
+              - button "其他操作" [ref=e832]
+          - generic [ref=e839]:
+            - link [aria-hidden] [ref=e840] [cursor=pointer]:
+              - /url: /shorts/vcwTcNKDqMQ
+            - generic [ref=e844] [cursor=pointer]:
+              - generic [ref=e845]:
+                - heading [level=3] [ref=e846]:
+                  - link "Supplements Are Mostly Useless Fix Your Training First!" [ref=e847]:
+                    - /url: /shorts/vcwTcNKDqMQ
+                - generic [aria-hidden] [ref=e848]: 28次观看
+              - button "其他操作" [ref=e850]
+          - generic [ref=e857]:
+            - link [aria-hidden] [ref=e858] [cursor=pointer]:
+              - /url: /shorts/Bq-kFuNe99U
+            - generic [ref=e862] [cursor=pointer]:
+              - generic [ref=e863]:
+                - heading [level=3] [ref=e864]:
+                  - 'link "This Workout Just Turned To WAR #gym #fitness #fit" [ref=e865]':
+                    - /url: /shorts/Bq-kFuNe99U
+                - generic [aria-hidden] [ref=e866]: 30次观看
+              - button "其他操作" [ref=e868]
+          - generic [ref=e875]:
+            - link [aria-hidden] [ref=e876] [cursor=pointer]:
+              - /url: /shorts/IeswX6KvyXc
+            - generic [ref=e880] [cursor=pointer]:
+              - generic [ref=e881]:
+                - heading [level=3] [ref=e882]:
+                  - link "Getting Sick and Losing All My Gains..." [ref=e883]:
+                    - /url: /shorts/IeswX6KvyXc
+                - generic [aria-hidden] [ref=e884]: 28次观看
+              - button "其他操作" [ref=e886]
+          - generic [ref=e893]:
+            - link [aria-hidden] [ref=e894] [cursor=pointer]:
+              - /url: /shorts/eOn-09aTcFI
+            - generic [ref=e898] [cursor=pointer]:
+              - generic [ref=e899]:
+                - heading [level=3] [ref=e900]:
+                  - link "Eccentric Training MYTH Busted Science Confirms Muscle Growth!" [ref=e901]:
+                    - /url: /shorts/eOn-09aTcFI
+                - generic [aria-hidden] [ref=e902]: 73次观看
+              - button "其他操作" [ref=e904]
+          - generic [ref=e911]:
+            - link [aria-hidden] [ref=e912] [cursor=pointer]:
+              - /url: /shorts/yfzB1aaCEOU
+            - generic [ref=e916] [cursor=pointer]:
+              - generic [ref=e917]:
+                - heading [level=3] [ref=e918]:
+                  - link "Bro Split Myth Busted Why It Fails Natural Lifters" [ref=e919]:
+                    - /url: /shorts/yfzB1aaCEOU
+                - generic [aria-hidden] [ref=e920]: 38次观看
+              - button "其他操作" [ref=e922]
+          - generic [ref=e929]:
+            - link [aria-hidden] [ref=e930] [cursor=pointer]:
+              - /url: /shorts/EynjlxhPsko
+            - generic [ref=e934] [cursor=pointer]:
+              - generic [ref=e935]:
+                - heading [level=3] [ref=e936]:
+                  - link "Deadlift World Record Attempt FAIL at Enhanced Games!" [ref=e937]:
+                    - /url: /shorts/EynjlxhPsko
+                - generic [aria-hidden] [ref=e938]: 103次观看
+              - button "其他操作" [ref=e940]
+          - generic [ref=e947]:
+            - link [aria-hidden] [ref=e948] [cursor=pointer]:
+              - /url: /shorts/RAzHgM1tQ-U
+            - generic [ref=e952] [cursor=pointer]:
+              - generic [ref=e953]:
+                - heading [level=3] [ref=e954]:
+                  - link "Hypertrophy Secret Calisthenics Superiority REVEALED!" [ref=e955]:
+                    - /url: /shorts/RAzHgM1tQ-U
+                - generic [aria-hidden] [ref=e956]: 47次观看
+              - button "其他操作" [ref=e958]
+          - generic [ref=e965]:
+            - link [aria-hidden] [ref=e966] [cursor=pointer]:
+              - /url: /shorts/yQ3O1wq4Afo
+            - generic [ref=e970] [cursor=pointer]:
+              - generic [ref=e971]:
+                - heading [level=3] [ref=e972]:
+                  - link "Stop Wasting Time! 10 Gym Lessons in 5 Minutes" [ref=e973]:
+                    - /url: /shorts/yQ3O1wq4Afo
+                - generic [aria-hidden] [ref=e974]: 55次观看
+              - button "其他操作" [ref=e976]
+          - generic [ref=e983]:
+            - link [aria-hidden] [ref=e984] [cursor=pointer]:
+              - /url: /shorts/jvOCFJCnsb8
+            - generic [ref=e988] [cursor=pointer]:
+              - generic [ref=e989]:
+                - heading [level=3] [ref=e990]:
+                  - link "Higher Protein Intake for Muscle Retention While Dieting" [ref=e991]:
+                    - /url: /shorts/jvOCFJCnsb8
+                - generic [aria-hidden] [ref=e992]: 108次观看
+              - button "其他操作" [ref=e994]
+    - text: •
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T10-23-14-378Z.log#L6-L7

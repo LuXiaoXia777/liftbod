@@ -1,0 +1,40 @@
+flowchart TB
+    subgraph Entry[" "]
+        direction LR
+        Start["首次引导"] --> Account["登录／注册"]
+    end
+    Entry --> Nav["主导航"]
+    Nav --> Stats["统计"]
+    Nav --> Train["训练"]
+    Nav --> Calendar["日历"]
+
+    Train --> Settings["设置"]
+    Train --> Library["动作库"]
+    Train --> MyPlans["我的计划"]
+    Train --> Official["官方计划详情"]
+
+    MyPlans --> Personal["个人计划详情"]
+    MyPlans --> Edit["创建与编辑"]
+    Settings --> Pro["订阅与权益"]
+
+    Calendar --> Agenda["安排"]
+    Calendar --> Record["记录"]
+    Train -. 查看安排 .-> Agenda
+    Agenda -.-> Official
+
+    Official --> Workout["训练中"]
+    Personal --> Workout
+    Workout --> Summary["训练总结"]
+    Summary --> RecordEnd["日历 · 记录"]
+
+    classDef entry fill:#ffffff,stroke:#a5b8ae,color:#172925,stroke-width:1px;
+    classDef primary fill:#205542,stroke:#205542,color:#ffffff,stroke-width:1px;
+    classDef tab fill:#e4f1e9,stroke:#79a08c,color:#123a2d,stroke-width:1.3px;
+    classDef page fill:#ffffff,stroke:#b7c8be,color:#172925,stroke-width:1px;
+    classDef workout fill:#eff6f2,stroke:#8dae9a,color:#123a2d,stroke-width:1.2px;
+    class Start,Account entry;
+    class Nav primary;
+    class Train,Calendar,Stats tab;
+    class Official,MyPlans,Library,Settings,Pro,Personal,Edit,Record,Agenda page;
+    class Workout,Summary,RecordEnd workout;
+    style Entry fill:none,stroke:none,color:#ffffff

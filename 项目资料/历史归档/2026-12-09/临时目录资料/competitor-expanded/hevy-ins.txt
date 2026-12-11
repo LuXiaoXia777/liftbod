@@ -1,0 +1,194 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: (current) [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+### Page
+- Page URL: https://www.instagram.com/hevyapp/
+- Page Title: Hevy (@hevyapp) · Instagram 照片和视频
+### Snapshot
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e8]:
+    - generic [ref=e10]:
+      - link [ref=e13] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e27]:
+        - link [ref=e29] [cursor=pointer]:
+          - /url: /accounts/login/?next=%2Fhevyapp%2F&source=desktop_nav
+          - text: 登录
+        - link [ref=e31] [cursor=pointer]:
+          - /url: /accounts/emailsignup/
+          - text: 注册
+    - main [ref=e32]:
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - button [ref=e38] [cursor=pointer]:
+            - link [ref=e40]
+          - generic [ref=e44]:
+            - heading [level=2] [ref=e48]:
+              - generic [ref=e49]: hevyapp
+            - button [ref=e54] [cursor=pointer]
+          - list [ref=e61]:
+            - listitem [ref=e62]:
+              - link [ref=e64] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e65]:
+                  - generic [ref=e66]: 6.5万
+                  - text: 粉丝
+            - listitem [ref=e67]:
+              - link [ref=e69] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e70]:
+                  - generic [ref=e71]: "141"
+                  - text: 关注
+          - generic [ref=e73]:
+            - generic [ref=e74]: Hevy
+            - link [ref=e78] [cursor=pointer]:
+              - /url: https://www.threads.com/@hevyapp?xmt=AQG0snGSX7EqZ5pjZ2JPwQvmjn8owtI9Dz0H-ODCjajILiw
+              - generic [ref=e82]: hevyapp
+            - button [ref=e85] [cursor=pointer]:
+              - generic [ref=e86]: The social app to get stronger Join +18 Million people training Hevy ⬇️
+            - link [ref=e93] [cursor=pointer]:
+              - /url: https://l.instagram.com/?u=https%3A%2F%2Fhevy.go.link%2Fdownload&e=AUA6bluh-yJWUdQz_KFCTAilapMJSrknbEv2gpQ9nMsH-edCaJKC34RUzBCP-FnFRmVoocvSJsKwan3_6ANWiM13-Dyk1uQOQA74G3nN5oes3_IWqKhd9Li_IYGHd3aV6BwLYua7BAV0DtDUU0FP6Vt8Jbk
+              - generic [ref=e94]: hevy.go.link/download
+          - menu [ref=e96]:
+            - list [ref=e100]:
+              - listitem [ref=e101]
+              - listitem [ref=e102]
+              - listitem [ref=e103]:
+                - link [ref=e106] [cursor=pointer]:
+                  - /url: /stories/highlights/18006538714969609/
+                  - button [ref=e107]:
+                    - button [ref=e108]
+                    - generic [ref=e112]: Community
+        - tablist [ref=e116]:
+          - link [ref=e118] [cursor=pointer]:
+            - /url: /hevyapp/
+          - link [ref=e131] [cursor=pointer]:
+            - /url: "#"
+          - link [ref=e136] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e142]:
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - link [ref=e148] [cursor=pointer]:
+                - /url: /hevyapp/p/DJkHaOER2aR/
+              - link [ref=e154] [cursor=pointer]:
+                - /url: /hevyapp/p/DN8s5trCAio/
+              - link [ref=e160] [cursor=pointer]:
+                - /url: /hevyapp/p/DJ7Rh_OxQUF/
+            - generic [ref=e165]:
+              - link [ref=e167] [cursor=pointer]:
+                - /url: /hevyapp/reel/DgiF_R9P3Ta/
+              - link [ref=e173] [cursor=pointer]:
+                - /url: /hevyapp/p/DgfgmZBiPSl/
+              - link [ref=e179] [cursor=pointer]:
+                - /url: /hevyapp/p/DgaXAk_iH5d/
+            - generic [ref=e184]:
+              - link [ref=e186] [cursor=pointer]:
+                - /url: /hevyapp/p/DgX1qlviLgl/
+              - link [ref=e192] [cursor=pointer]:
+                - /url: /nolanthchew/reel/DgLA89hBVA3/
+              - link [ref=e198] [cursor=pointer]:
+                - /url: /hevyapp/p/DgQGaDDCIB2/
+            - generic [ref=e203]:
+              - link [ref=e205] [cursor=pointer]:
+                - /url: /hevyapp/reel/DgIaheHPBWQ/
+              - link [ref=e211] [cursor=pointer]:
+                - /url: /hevyapp/reel/DgF1yI7vXB2/
+              - link [ref=e217] [cursor=pointer]:
+                - /url: /hevyapp/reel/Df-H_M6PmcG/
+          - button [ref=e222] [cursor=pointer]:
+            - generic [ref=e223]: 显示hevyapp的更多帖子
+    - contentinfo [ref=e225]:
+      - generic [ref=e226]:
+        - generic [ref=e228]:
+          - link [ref=e230] [cursor=pointer]:
+            - /url: https://about.meta.com/
+            - generic [ref=e231]: Meta
+          - link [ref=e233] [cursor=pointer]:
+            - /url: https://about.instagram.com/
+            - generic [ref=e234]: 关于
+          - link [ref=e236] [cursor=pointer]:
+            - /url: https://about.instagram.com/blog/
+            - generic [ref=e237]: 博客
+          - link [ref=e239] [cursor=pointer]:
+            - /url: https://about.instagram.com/about-us/careers
+            - generic [ref=e240]: 工作
+          - link [ref=e242] [cursor=pointer]:
+            - /url: https://help.instagram.com/
+            - generic [ref=e243]: 帮助
+          - link [ref=e245] [cursor=pointer]:
+            - /url: https://developers.facebook.com/docs/instagram
+            - generic [ref=e246]: API
+          - link [ref=e248] [cursor=pointer]:
+            - /url: /legal/privacy/
+            - generic [ref=e249]: 隐私设置
+          - link [ref=e251] [cursor=pointer]:
+            - /url: /legal/terms/
+            - generic [ref=e252]: 条款
+          - link [ref=e254] [cursor=pointer]:
+            - /url: /explore/locations/
+            - generic [ref=e255]: 地点
+          - link [ref=e257] [cursor=pointer]:
+            - /url: /popular/
+            - generic [ref=e258]: 热门
+          - link [ref=e260] [cursor=pointer]:
+            - /url: /web/lite/
+            - generic [ref=e261]: Instagram Lite
+          - link [ref=e263] [cursor=pointer]:
+            - /url: https://www.meta.ai/?utm_source=foa_web_footer
+            - generic [ref=e264]: Meta AI
+          - link [ref=e266] [cursor=pointer]:
+            - /url: https://muse.ai/
+            - generic [ref=e267]: Muse
+          - link [ref=e269] [cursor=pointer]:
+            - /url: https://www.threads.com/
+            - generic [ref=e270]: Threads
+          - link [ref=e272] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/instagram/261704639352628
+            - generic [ref=e273]: 联系人上传和非用户
+          - link [ref=e275] [cursor=pointer]:
+            - /url: /accounts/meta_verified/?entrypoint=web_footer
+            - generic [ref=e276]: Meta Verified
+        - generic [ref=e277]:
+          - generic [ref=e278] [cursor=pointer]:
+            - generic [ref=e279]: 中文(简体)
+            - combobox [ref=e285]
+          - generic [ref=e286]: © 2026 Instagram from Meta
+  - dialog "查看hevyapp的照片、视频和更多内容" [ref=e319]:
+    - generic [ref=e320]:
+      - button [active] [ref=e322] [cursor=pointer]:
+        - img "关闭" [ref=e324]
+      - generic [ref=e328]:
+        - generic [ref=e329]:
+          - link [ref=e331] [cursor=pointer]:
+            - img "hevyapp的头像" [ref=e332]
+          - generic [ref=e334]:
+            - generic [ref=e335]: 查看hevyapp的照片、视频和更多内容
+            - generic [ref=e336]: 注册就不会再错过hevyapp的帖子了。
+        - generic [ref=e338]:
+          - button "注册" [ref=e341] [cursor=pointer]
+          - button "登录" [ref=e344] [cursor=pointer]
+```

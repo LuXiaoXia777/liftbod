@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "attachments": {
+      "reczz28ibnump6eD": {
+        "fldR6PSuA6": [
+          {
+            "file_token": "C2t1b0fvEofgubxuhifcG487nrb",
+            "name": "01-homepage.png",
+            "size": 409879
+          }
+        ]
+      }
+    },
+    "rev": 30
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

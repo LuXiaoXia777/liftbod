@@ -1,0 +1,344 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldZb7GAi8",
+        "name": "产品能力核对",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldNEp3Ewa",
+        "name": "权益/价格/适用条件",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld32tWhWX",
+        "name": "目标人群与场景",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldsu25xQJ",
+        "name": "本轮业务目标",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldB6XlGOS",
+        "multiple": false,
+        "name": "所属方向",
+        "options": [
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "产品调研"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "运营投放"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "功能交互"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldC9l3UJW",
+        "name": "预算/周期/目标值",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldjaxNxuT",
+        "name": "上线条件与待补事项",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldOYRncAg",
+        "name": "样本范围与数量",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldvI09Uhj",
+        "name": "观察事实",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "id": "fldpzSBktL",
+        "name": "汇报重点",
+        "type": "checkbox"
+      },
+      {
+        "bidirectional": false,
+        "id": "fldcNdSvlZ",
+        "link_table": "tbl8iuWW5AVaxrRd",
+        "name": "素材证据",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fld2eJNLk1",
+        "name": "需要的素材与证明",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld2qhzsVU",
+        "name": "实际结果与下一步",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": false,
+        "id": "fldtfeWJt8",
+        "link_table": "tbl5MHaNE2a9tCrD",
+        "name": "关联竞品",
+        "type": "link"
+      },
+      {
+        "bidirectional": false,
+        "id": "fldpmeITeq",
+        "link_table": "tblOceasUQrYjCsY",
+        "name": "用户证据",
+        "type": "link"
+      },
+      {
+        "bidirectional": false,
+        "description": "关联该竞品表中已核对的实际样本，不把采集清单算作证据。",
+        "id": "fldk80kWLM",
+        "link_table": "tblCaUVemUpfURbN",
+        "name": "Boostcamp调研证据",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldotDQ6UC",
+        "name": "反例和证据限制",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldctHBjuD",
+        "multiple": false,
+        "name": "结论状态",
+        "options": [
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "待分析"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "观察事实已核对"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "假设待验证"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "需求待对齐"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "准备测试"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "测试中"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "结果待复核"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "已复盘"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "bidirectional": false,
+        "description": "关联该竞品表中已核对的实际样本，不把采集清单算作证据。",
+        "id": "fldUpM4Gzf",
+        "link_table": "tblQ7Kr9U7FTTKc4",
+        "name": "LADDER调研证据",
+        "type": "link"
+      },
+      {
+        "bidirectional": false,
+        "id": "fldcPMpLFz",
+        "link_table": "tblz2FlLQ4KvFeLB",
+        "name": "路径证据",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldj8eNx0c",
+        "name": "主要指标定义",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldSV1eKSB",
+        "name": "过程指标与来源识别",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldQqZxO0q",
+        "name": "计划复盘日期",
+        "style": {
+          "format": "yyyy-MM-dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fldzuMn3Nl",
+        "name": "建议渠道及依据",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld5zgp2wZ",
+        "name": "发现/需求标题",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldC5lp5af",
+        "name": "承接页面与用户动作",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": false,
+        "description": "关联该竞品表中已核对的实际样本，不把采集清单算作证据。",
+        "id": "fldUVumFwA",
+        "link_table": "tbldeRJmIYESaPo6",
+        "name": "Hevy调研证据",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldSDYZxLc",
+        "name": "继续调整停止标准",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldwaxo5fn",
+        "name": "解释与假设",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flduynk1VS",
+        "name": "产品/运营协作人",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": false,
+        "description": "关联该竞品表中已核对的实际样本，不把采集清单算作证据。",
+        "id": "fldpQJYAqQ",
+        "link_table": "tblwo8345ghrotx8",
+        "name": "Fitbod调研证据",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldHeQWQVq",
+        "name": "测试卖点A/B",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 32
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

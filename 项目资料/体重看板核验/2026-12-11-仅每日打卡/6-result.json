@@ -1,0 +1,20 @@
+{
+  "ok": false,
+  "identity": "user",
+  "error": {
+    "type": "api",
+    "subtype": "unknown",
+    "code": 800004001,
+    "message": "\"blkU0l9MWjshimFs\" is not a valid dashboard in base \"HAhvbbnvsajtq9smSrYc8Uncn8e\"",
+    "hint": "该 ID 不是有效的仪表盘，请检查 DashboardId",
+    "log_id": "20261211101919496A563D5195C66E8F7B"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

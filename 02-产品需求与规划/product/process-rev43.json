@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<title id=\"PdvAduoEHouxzXx1eYmc8GA9nRc\">健身App流程记录</title><p id=\"doxcnLTB6y1PggOlual3TBBSY2c\">当前处于竞品调研与方向筛选阶段，尚未确定最终产品。早期步骤于2026年11月18日补记；成果链接指向当前版本。</p><table id=\"doxcnS2ZHM1KnmiYKyC2rs4o1Dc\"><colgroup><col width=\"120\"/><col width=\"170\"/><col width=\"224\"/><col width=\"224\"/></colgroup><thead><tr><th vertical-align=\"top\"><p id=\"doxcn6ic1bY3bTJy9nEQSUkI2Ih\">日期</p></th><th vertical-align=\"top\"><p id=\"doxcnXSkqUOs6AfTcNtPYcJDhxh\">事项</p></th><th vertical-align=\"top\"><p id=\"doxcnrwtuBWj8glwRvyL8uwJald\">结果 / 调整</p></th><th vertical-align=\"top\"><p id=\"doxcnda12rDfjgRJurM9mazDzwf\">产出链接</p></th></tr></thead><tbody><tr><td vertical-align=\"top\"><p id=\"doxcnARQrSy50SKg8qouQiU64Be\">2026-11-18</p></td><td vertical-align=\"top\"><p id=\"doxcnbc7LKA5FFOvHpkffzxJ42b\">BetterMe实操与功能导图</p></td><td vertical-align=\"top\"><p id=\"doxcnkl2nbrSz6dhRJOczDJ59UA\">补73张截图及逐页说明，覆盖登录引导、订阅、首次训练、五个主Tab和主要子功能；导图按页面、功能和子功能整理。记录加载异常、独立加购及挑战收费；使用模拟资料，未连接真实健康数据。</p></td><td vertical-align=\"top\"><p id=\"doxcnekUJFdqKtbTuHb9801Ok1e\"><a href=\"https://my.feishu.cn/wiki/HR5hwPilGiN7Mek05LMcDEaen8b?sheet=j7hx1y\">BetterMe实操截图</a></p><p id=\"doxcnIyGbBHFQqWcaJAotjSNNIc\"><a href=\"https://my.feishu.cn/wiki/Vai8w1gNmijt6EknpmKcegImnVe\">功能思维导图</a></p></td></tr><tr><td vertical-align=\"top\"><p id=\"doxcnK8efDHb8WqAEA9wjfo8VWh\">2026-11-18</p></td><td vertical-align=\"top\"><p id=\"doxcnb8yRNgZp5DpPtBEfIdau2f\">Sweat实操与功能导图</p></td><td vertical-align=\"top\"><p id=\"doxcnMgIDMMo70ZEqnVIsPuptah\">补39张截图及逐页说明，覆盖注册、推荐计划、训练播放器与五个主Tab；整理页面功能导图。统一9个竞品表格为淡黄标题、黄色表头、白色正文。社区记录到公开昵称入口。</p></td><td vertical-align=\"top\"><p id=\"doxcnLTCqBAUqFDzS8rn9csKOSh\"><a href=\"https://my.feishu.cn/wiki/HR5hwPilGiN7Mek05LMcDEaen8b?sheet=j1FXoW\">Sweat实操截图</a></p><p id=\"doxcnqUY20X26yIjPInMLOwSzBc\"><a href=\"https://my.feishu.cn/wiki/Vai8w1gNmijt6EknpmKcegImnVe\">功能思维导图</a></p></td></tr><tr><td vertical-align=\"top\"><p id=\"doxcndZcNBrX13ExrwjFIHX2Zce\">2026-11-18</p></td><td vertical-align=\"top\"><p id=\"doxcntSJf53wwLvF6X7JFgl2BXg\">Alive免费功能实操与导图</p></td><td vertical-align=\"top\"><p id=\"doxcn9jyJ511C482RAYSwEivGzc\">补20张圆角黑框截图及逐页说明，查看五个Tab和设置子页面；标明训练、日记等订阅限制，仅调研免费部分。</p></td><td vertical-align=\"top\"><p id=\"doxcn725Z2ssqciTgQlixUZjK3b\"><a href=\"https://my.feishu.cn/wiki/HR5hwPilGiN7Mek05LMcDEaen8b?sheet=kTuOLb\">Alive实操截图</a></p><p id=\"doxcnkg8mI2tgOOVI9hq3ot8hrd\"><a href=\"https://my.feishu.cn/wiki/Vai8w1gNmijt6EknpmKcegImnVe#doxcnE2OQQnWIuf4Lw0jreFQOie\">功能思维导图</a></p></td></tr></tbody></table><p id=\"doxcnKsIdUH6bbJ381BajmGlQbQ\"><b>接下来：</b>先体验Hevy、Fitbod、Gymverse和LADDER，再结合目标用户访谈、关键词和收入数据，决定具体方向。任务详见<a href=\"https://my.feishu.cn/wiki/RNTZw5x5KiWtoYk4fa4cfxVDngc?sheet=JEZADO\">橙色待办</a>。</p><p id=\"doxcn5a3sMFr70BOULfnC5hRgob\"><b>记录原则：</b>同类工作合并，关键优化和方向调整单列，只保留结果与成果链接。</p>",
+      "document_id": "PdvAduoEHouxzXx1eYmc8GA9nRc",
+      "revision_id": 43
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

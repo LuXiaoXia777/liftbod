@@ -1,0 +1,45 @@
+%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 30, "padding": 12, "curve": "basis"}, "themeVariables": {"fontSize": "17px"}}}%%
+flowchart TB
+    First["首次引导 · 六步<br/>训练目标／频次／性别<br/>身高与体重／可选体脂率／训练提醒"]
+    Login["账号 · Apple 或邮箱登录／注册<br/>重新登录可找回已保存数据"]
+    Home["Liftbod · 主导航"]
+    First --> Login --> Home
+    subgraph Navigation["三大主页面"]
+        direction LR
+        Train["训练 · 首页<br/>今天练什么／官方力量计划<br/>顶部进入我的计划<br/>动作库／查看安排／设置"]
+        Calendar["日历<br/>记录（默认）：已保存动作、心得<br/>历史补录、修改与删除<br/>安排：今日起待练官方计划、计划提醒"]
+        Stats["统计<br/>目标进展：体重／可选体脂率<br/>训练概览：周／月／年<br/>动作进步：按动作回看表现"]
+        Train ~~~ Calendar ~~~ Stats
+    end
+    Home --> Navigation
+    subgraph Cycle["训练主流程"]
+        direction TB
+        Select["选择训练<br/>官方力量计划：目标优先、性别辅助推荐<br/>查看详情 → 加入周期／开始训练<br/>我的计划：创建、编辑、复制或选择计划<br/>动作库：搜索、筛选、查看教程／选动作"]
+        Execute["训练中<br/>记录重量和次数、完成组数<br/>查看教程、追加动作／组、组间休息"]
+        Save["结束并保存<br/>只保存有效完成组 → 训练总结／可选心得"]
+        History["日历 · 记录／统计<br/>部分完成也计入已保存记录与统计"]
+        Checkin["官方打卡／安排<br/>完整完成并保存后，移出当天场次<br/>后续场次保留"]
+        Select --> Execute --> Save
+        Save --> History
+        Save --> Checkin
+    end
+    subgraph Settings["设置与权益 · 从训练首页进入"]
+        direction TB
+        Profile["资料与偏好<br/>目标、身体数据、kg／lb<br/>提醒开关与时间、账号"]
+        Access["订阅 · 免费／Liftbod Pro<br/>动作库全量开放；Pro 解锁付费官方训练<br/>个人计划：免费最多 12 个，Pro 不限"]
+        Profile ~~~ Access
+    end
+    Navigation --> Cycle
+    Navigation --> Settings
+    Train -. "查看安排" .-> Calendar
+    classDef root fill:#205542,stroke:#205542,color:#ffffff,stroke-width:1px;
+    classDef tab fill:#eef6f1,stroke:#8caa99,color:#142923,stroke-width:1px;
+    classDef contents fill:#ffffff,stroke:#b6c9bd,color:#142923,stroke-width:1px;
+    classDef output fill:#e4f0e8,stroke:#8caa99,color:#142923,stroke-width:1px;
+    class Home root;
+    class First,Login,Train,Calendar,Stats tab;
+    class Select,Execute,Save,Profile,Access contents;
+    class History,Checkin output;
+    style Navigation fill:#f8faf8,stroke:#d2dfd5,color:#142923
+    style Cycle fill:#f8faf8,stroke:#d2dfd5,color:#142923
+    style Settings fill:#f8faf8,stroke:#d2dfd5,color:#142923

@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AppName — 原型交付</title>
+<!--
+  Studio shell reference template.
+
+  Adapt this file into the handoff `index.html`:
+  1. Replace PROJECT below with real product metadata.
+  2. Replace SCREENS with the full screen inventory. Every entry must match
+     SCREEN-MANIFEST.csv one-to-one: same ID, same image path, same journey.
+  3. Keep everything inline and local. Screen images live in artifacts/,
+     the interactive prototype is Liftbod-Prototype.html next to this file.
+
+  Two modes:
+  - 交互模式: embeds Liftbod-Prototype.html in a phone-sized frame.
+  - 全部页面: renders every screen image grouped by journey, with the
+    short annotation and interactive preview link per screen.
+-->
+<style>
+  :root { --green: #191919;
+    --bg: #f4f5f7;
+    --panel: #ffffff;
+    --border: #e2e4e9;
+    --text: #1c1e26;
+    --muted: #6b7080;
+    --accent: #191919;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "PingFang SC", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 20px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  header h1 { font-size: 16px; margin: 0; }
+  header .meta { font-size: 12px; color: var(--muted); }
+  .switcher { margin-left: auto; display: flex; gap: 8px; }
+  .switcher button {
+    font-size: 13px;
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--panel);
+    cursor: pointer;
+  }
+  .switcher button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .layout { display: flex; min-height: calc(100vh - 53px); }
+  nav {
+    width: 240px;
+    flex: none;
+    padding: 16px 12px;
+    border-right: 1px solid var(--border);
+    background: var(--panel);
+    overflow-y: auto;
+  }
+  nav h2 {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 16px 8px 6px;
+  }
+  nav h2:first-child { margin-top: 0; }
+  nav a {
+    display: block;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  nav a:hover { background: var(--bg); }
+  nav a .num { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 6px; }
+  main { flex: 1; padding: 24px; min-width: 0; }
+
+  /* Interactive mode */
+  #interactive-view { display: flex; justify-content: center; }
+  #interactive-view iframe {
+    width: 393px;
+    height: 852px;
+    max-height: calc(100vh - 110px);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    background: #fff;
+    box-shadow: 0 12px 40px rgba(20, 24, 40, 0.12);
+  }
+
+  /* All-pages mode */
+  .journey { margin-bottom: 88px; }
+  .journey > h2 { font-size: 15px; margin: 0 0 12px; }
+  .board {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(0, min(100%, 393px)));
+    gap: 20px;
+  }
+  .screen-card {
+    min-width: 0;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .screen-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+  }
+  .screen-card .title { font-size: 13px; font-weight: 600; }
+  .screen-card .title .num { color: var(--accent); margin-right: 6px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 720px) {
+    nav { display: none; }
+    main { padding: 16px; }
+  }
+
+#interactive-view {display:grid;grid-template-columns:393px minmax(250px,330px);gap:36px;justify-content:center;align-items:start}
+#interactive-view iframe{max-height:none;flex-shrink:0}
+#live-notes{background:#fff;border:1px solid #e0e0e0;border-radius:16px;padding:25px;position:sticky;top:100px;color:#191919;line-height:1.8;min-width:0}
+#live-notes .note-kicker{font-size:11px;letter-spacing:1px;color:#191919}
+#live-notes h2{font-size:22px;line-height:1.4;margin:12px 0 14px;letter-spacing:-.5px}
+#live-notes h3{font-size:12px;margin:24px 0 9px;color:#191919}
+#live-notes p,#live-notes li{font-size:13px;color:#6a6a6a;line-height:1.85}
+#live-notes ul{padding-left:18px;margin:0}#live-notes li+li{margin-top:8px}
+#live-note-state{padding:13px;margin-top:23px;background:#f0f0f0;border-radius:9px;font-size:12px;color:#191919}
+#live-note-reference{border-top:1px solid #e6e6e6;padding-top:15px;margin-top:24px;font-size:10px!important;color:#8e8e8e!important}
+@media(max-width:1100px){#interactive-view{grid-template-columns:393px;gap:20px}#live-notes{position:static}}
+@media(max-width:450px){#interactive-view{grid-template-columns:minmax(0,1fr)}#interactive-view iframe{width:100%;height:852px}#live-notes{padding:20px}}
+
+
+#page-map a.active{background:#ebebeb;color:#191919;box-shadow:inset 3px 0 #191919;font-weight:650}#page-map a.active .num{color:#191919}#resume-session{background:#f0f0f0;color:#191919;font-size:11px}
+#demo-console{border-top:1px solid #e0e0e0;margin-top:24px;padding-top:4px}#demo-console label{display:block;font-size:13px;margin:12px 0}#demo-console select{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid #e0e0e0;border-radius:8px;background:white}#demo-console button{padding:9px 12px;border:1px solid #e0e0e0;border-radius:8px;background:#f5f5f5;color:#191919;cursor:pointer}#demo-console button:disabled{opacity:.4;cursor:default}
+
+[hidden]{display:none!important}header{padding:20px 24px}nav{height:calc(100vh - 80px);position:sticky;top:80px;overflow:auto}.screen-card img{width:100%;display:block}.board{grid-template-columns:repeat(auto-fill,minmax(0,min(100%,393px)));gap:24px}.gallery-intro{margin-bottom:25px;padding:24px;border:1px solid #e0e0e0;background:white;border-radius:14px}.gallery-intro p{font-size:13px;color:#727272;line-height:1.8}.gallery-intro a{color:#191919} .board-downloads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.board-downloads a{font-size:12px;padding:14px;background:#eeeeee;border-radius:8px;text-decoration:none}.switcher a{font-size:12px;align-self:center;margin-left:12px;color:#191919} @media(max-width:800px){.layout>nav{display:none}.board-downloads{grid-template-columns:1fr}header{flex-wrap:wrap}.board{grid-template-columns:repeat(auto-fill,minmax(0,min(100%,393px)))}.switcher{margin:10px 0 0}main{padding:15px}}iframe{border-radius:24px!important}
+
+/* Keep each category together in the gallery and in static exports. */
+.journey {
+  max-width: calc(var(--board-columns, 1) * 393px + (var(--board-columns, 1) - 1) * 20px);
+}
+.board { grid-template-columns: repeat(var(--board-columns, 1), minmax(0, 1fr)); gap:112px 20px; }
+.screen-card { max-width:393px; }
+@media (min-width: 1003px) {
+  #all-pages-view .board > .starts-board-row { grid-column-start: 1; }
+}
+@media (max-width: 1002px) {
+  .board { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap:60px 16px; }
+}
+
+header,.layout>nav,#live-notes{background:rgba(255,255,255,.78);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+.switcher button.active,.switcher button[aria-pressed=true]{background:#191919;color:#fff}
+nav a.active{background:#e1e2e5;color:#191919;box-shadow:inset 3px 0 #191919}
+.source-preview{width:100%;aspect-ratio:393/852;overflow:hidden;background:transparent;contain:layout paint}
+/* Scale the full phone canvas without changing its internal layout. */
+#interactive-view{--preview-width:350px;--preview-scale:.890585;grid-template-columns:var(--preview-width) minmax(250px,330px)}
+.interactive-phone-stage{position:relative;width:var(--preview-width);height:calc(var(--preview-width) * 852 / 393)}
+#interactive-view .interactive-phone-stage iframe{position:absolute;inset:0;width:393px;height:852px;max-height:none;transform:scale(var(--preview-scale));transform-origin:top left}
+@media(max-width:1100px){#interactive-view{grid-template-columns:var(--preview-width)}}
+@media(min-width:1101px){.interactive-phone-stage{position:sticky;top:var(--studio-header-height,80px)}}
+/* Separate the review labels and notes from the phone canvas. */
+.screen-card{display:flex;flex-direction:column;gap:8px;align-self:start;background:transparent;border:0;border-radius:0;overflow:visible}
+.screen-card>.title{margin:0;min-height:0;line-height:20px;font-size:13px;font-weight:600;overflow-wrap:anywhere}
+/* Match the 40px phone radius at every preview scale; clip only once. */
+.screen-card>.source-preview{flex:none;border-radius:10.178117% / 4.694836%;overflow:hidden;background:transparent}
+.screen-card>.info{
+  display:flex;align-items:center;gap:var(--lb-space-8);
+  padding:var(--lb-space-4) var(--lb-space-8) var(--lb-space-4) var(--lb-space-12);
+  background:color-mix(in srgb,var(--lb-card) 65%,transparent);
+  border-radius:var(--lb-radius-12);color:var(--lb-secondary);
+}
+.state-summary{flex:1;min-width:0;margin:0;font-size:var(--lb-body);line-height:1.5;overflow-wrap:anywhere}
+.screen-card .state-link{
+  display:grid;place-items:center;flex:none;margin:0;
+  width:var(--lb-icon-hit);height:var(--lb-icon-hit);
+  color:var(--lb-ink);border-radius:var(--lb-radius-8);text-decoration:none;
+}
+.state-link:hover{background:var(--lb-card)}
+.state-link:focus-visible{outline:2px solid var(--lb-accent);outline-offset:-2px}
+.component-examples{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:var(--lb-space-8);padding:0;margin:0;list-style:none;
+}
+.component-example{
+  grid-column:1/-1;min-width:0;margin:0;padding:var(--lb-space-8) var(--lb-space-12);
+  border:1px solid var(--lb-line);border-radius:var(--lb-radius-12);background:var(--lb-card);
+}
+.component-example.half-width{grid-column:auto}
+.component-example figcaption{margin-block-end:var(--lb-space-6);color:var(--lb-secondary);font-size:var(--lb-caption)}
+.component-example figcaption a{color:inherit;text-decoration:none}
+.component-example figcaption a:hover{text-decoration:underline}
+.component-fragment{display:block}
+.related-states{display:flex;flex-wrap:wrap;gap:var(--lb-space-4) var(--lb-space-12);padding:0 var(--lb-space-12)}
+.related-states a{margin:0;color:var(--lb-secondary);font-size:var(--lb-caption);line-height:1.5}
+.related-states a:hover,.related-states a:focus-visible{color:var(--lb-ink)}
+#all-pages-view > .journey .screen-card > :is(.info,.component-examples,.related-states) {
+  /* In the static gallery, use the same scale and original width as the phone. */
+  width:393px;
+  zoom:var(--preview-scale,1);
+}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="project-name"></h1>
+  <span class="meta" id="project-meta"></span>
+  <div class="switcher">
+
+    <button id="btn-interactive">交互模式</button>
+    <button id="btn-all-pages" class="active">全部页面</button>
+    <a href="Liftbod-功能架构图.html" target="_blank" rel="noopener" style="align-self:center;padding:0 10px;font-size:13px;color:inherit">功能架构图 ↗</a>
+    <a href="Liftbod-设计规范.html" target="_blank" rel="noopener" style="align-self:center;padding:0 10px;font-size:13px;color:inherit">设计规范 ↗</a>
+    <button id="resume-session" hidden>返回刚才的交互进度</button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="page-map"></nav>
+  <main>
+    <div id="interactive-view" hidden>
+      <div class="interactive-phone-stage"><iframe src="Liftbod-Prototype.html#embed" title="交互原型"></iframe></div>
+      <aside id="live-notes" aria-label="当前页面交互说明" aria-live="polite">
+        <span class="note-kicker" id="live-note-id">交互说明</span>
+        <h2 id="live-note-title">正在连接当前页面…</h2>
+        <p id="live-note-purpose">进入页面后，这里会同步展示操作、状态与业务规则。</p>
+        <h3>如何操作</h3><ul id="live-note-actions"></ul>
+        <h3>业务规则</h3><ul id="live-note-rules"></ul>
+        <div id="live-note-state" hidden></div>
+        <p id="live-note-reference"></p>
+        <a id="live-note-architecture" href="Liftbod-功能架构图.html" target="_blank" rel="noopener">查看本页按钮与去向 ↗</a>
+        <section id="demo-console"><h3>原型控制台</h3>
+        <label>演示场景<select id="demo-seed"><option value="new">新用户</option><option value="pro">有效 Pro</option><option value="expired">Pro 到期</option><option value="history" selected>有训练历史</option></select></label>
+        <button id="demo-reset">加载场景</button>
+        <label>会员状态<select data-demo="member"><option value="free">免费</option><option value="pro">有效 Pro</option><option value="expired">Pro 到期</option></select></label>
+        <label><input type="checkbox" data-demo="failSave">模拟保存失败</label>
+        
+        <label><input type="checkbox" data-demo="failPlan">模拟计划生成或保存失败</label>
+        </section>
+      </aside>
+    </div>
+    <div id="all-pages-view" hidden><section class="gallery-intro"><h2>全部页面 · 与交互源码同步</h2><p>__COUNT__ 张页面稿，同页组件状态合并展示。点击手机图标打开交互状态。</p></section></div>
+  </main>
+</div>
+
+<script>
+// ─── Replace with real project data ─────────────────────────────────────────
+const PROJECT = {"name": "Liftbod · 力量训练交互原型", "meta": "PRD V2 · 中文 iPhone · __COUNT__ 张页面稿 · 本地离线"};
+const SCREENS = __REVIEW_SCREENS__;
+// ────────────────────────────────────────────────────────────────────────────
+
+document.getElementById("project-name").textContent = PROJECT.name;
+document.getElementById("project-meta").textContent = PROJECT.meta;
+document.title = PROJECT.name + " — 原型交付";
+
+const screenById = new Map(SCREENS.map(screen=>[screen.id,screen]));
+const boardPage = id => screenById.get(id)?.mergedInto || id;
+const appScreens=SCREENS.filter(s=>!s.id.startsWith("D00") && !s.mergedInto);
+const journeys = new Map();
+for (const screen of appScreens) {
+  if (!journeys.has(screen.journey)) journeys.set(screen.journey, []);
+  journeys.get(screen.journey).push(screen);
+}
+
+const pageMap = document.getElementById("page-map");
+for (const [journey, screens] of journeys) {
+  const heading = document.createElement("h2");
+  heading.textContent = journey;
+  pageMap.append(heading);
+  for (const screen of screens) {
+    const link = document.createElement("a");
+    link.href = "#screen-" + screen.id;
+    link.innerHTML =
+      '<span class="num">' + screen.id + "</span>" + screen.name;
+    link.dataset.screenId=screen.id;
+    link.addEventListener("click", event => {event.preventDefault();if(window.flowCanvas && !allPagesView.hidden)flowCanvas.locate(screen.id);else navigateToScreen(screen.id);});
+    pageMap.append(link);
+  }
+}
+
+const allPagesView = document.getElementById("all-pages-view");
+for (const [journey, screens] of journeys) {
+  const section = document.createElement("section");
+  section.className = "journey";
+  section.dataset.group = screens[0].group;
+  const columns = Math.min(screens.length, 15);
+  section.style.setProperty("--board-columns", columns);
+  const heading = document.createElement("h2");
+  heading.textContent = journey;
+  section.append(heading);
+  const board = document.createElement("div");
+  board.className = "board";
+  let occupied = 0;
+  for (const [index, screen] of screens.entries()) {
+    const card = document.createElement("article");
+    card.className = "screen-card";
+    card.id = "screen-" + screen.id;
+    if (screen.startRow && occupied) {
+      card.classList.add("starts-board-row");
+      occupied = 0;
+    }
+    if (screen.family && screens[index - 1]?.family !== screen.family) {
+      const groupSize = screens.filter(item => item.family === screen.family).length;
+      if (occupied && occupied + groupSize > columns) {
+        card.classList.add("starts-board-row");
+        occupied = 0;
+      }
+    }
+    occupied = (occupied + 1) % columns;
+    card.innerHTML =
+      '<h3 class="title"><span class="num">' + screen.id + "</span> " + screen.name + "</h3>" +
+      '<div class="source-preview" data-preview-id="' + screen.id + '" role="img" aria-label="' + screen.name + '"></div>' +
+      '<div class="info"><p class="state-summary"></p>' +
+      '<a class="state-link" href="Liftbod-Prototype.html#state=' + screen.id + '" title="打开此交互状态">' +
+      '<svg class="lb-icon lb-icon-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+      '<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></a></div>';
+    card.querySelector(".state-summary").textContent = screen.summary;
+    card.querySelector(".state-link").setAttribute("aria-label", "打开交互状态：" + screen.name);
+    if (screen.focus) card.querySelector(".source-preview").dataset.reviewFocus = screen.focus;
+    const linkedStates = SCREENS.filter(item => item.mergedInto === screen.id && item.stateLink);
+    if (linkedStates.length) {
+      const links = document.createElement("div");
+      links.className = "related-states";
+      links.setAttribute("role", "group");
+      links.setAttribute("aria-label", "打开其他交互状态");
+      for (const state of linkedStates) {
+        const link = document.createElement("a");
+        link.href = "Liftbod-Prototype.html#state=" + state.id;
+        link.textContent = state.stateLink;
+        links.append(link);
+      }
+      card.append(links);
+    }
+    const examples = SCREENS.filter(item=>item.mergedInto===screen.id && item.component);
+    if (examples.length) {
+      const panel = document.createElement("div");
+      panel.className = "component-examples";
+      panel.setAttribute("aria-label","组件状态");
+      for (const example of examples) {
+        const figure = document.createElement("figure");
+        figure.className = "component-example" + (example.component.halfWidth ? " half-width" : "");
+        const caption = document.createElement("figcaption");
+        const open = document.createElement("a");
+        open.href = "Liftbod-Prototype.html#state=" + example.id;
+        open.textContent = example.component.label;
+        open.title = "打开此交互状态";
+        caption.append(open);
+        const fragment = document.createElement("div");
+        fragment.className = "component-fragment";
+        fragment.dataset.componentId = example.id;
+        fragment.inert = true;
+        figure.append(caption,fragment);
+        panel.append(figure);
+      }
+      card.append(panel);
+    }
+    board.append(card);
+  }
+  section.append(board);
+  allPagesView.append(section);
+}
+
+const interactiveView = document.getElementById("interactive-view");
+const interactiveButton = document.getElementById("btn-interactive");
+const allPagesButton = document.getElementById("btn-all-pages");
+let reviewReady = false;
+
+function showInteractive() {
+  window.flowCanvas?.exit();
+  interactiveView.hidden = false;
+  requestAnimationFrame(resizeInteractivePreview);
+  allPagesView.hidden = true;
+  interactiveButton.classList.add("active");
+  allPagesButton.classList.remove("active");
+}
+function showAllPages() {
+  interactiveView.hidden = true;
+  allPagesButton.classList.add("active");
+  interactiveButton.classList.remove("active");
+  if (!/^#all(?:-G\d{2})?$/.test(location.hash))
+    history.replaceState(null, "", "#all");
+  // The export grid is also the input to the canvas. Keep it hidden until setup is complete.
+  if (!reviewReady) return;
+  allPagesView.hidden = false;
+  window.flowCanvas?.enter();
+}
+
+const prototypeFrame = document.querySelector('#interactive-view iframe');
+function resizeInteractivePreview(){
+  if(interactiveView.hidden)return;
+  const headerHeight=document.querySelector('header').getBoundingClientRect().height;
+  interactiveView.style.setProperty('--studio-header-height',(headerHeight+12)+'px');
+  const width=Math.max(1,Math.min(350,interactiveView.clientWidth,(window.innerHeight-headerHeight-48)*393/852));
+  interactiveView.style.setProperty('--preview-width',width+'px');
+  interactiveView.style.setProperty('--preview-scale',width/393);
+}
+window.addEventListener('resize',resizeInteractivePreview);
+const interactiveSizeObserver=new ResizeObserver(resizeInteractivePreview);
+interactiveSizeObserver.observe(document.querySelector('main'));
+interactiveSizeObserver.observe(document.querySelector('header'));
+
+try{localStorage.setItem('form-prototype-language','zh')}catch{}
+let pendingNavigation=null;
+let currentScreen=null;
+function highlightScreen(id){
+  id=boardPage(id);
+  if(currentScreen===id)return;currentScreen=id;
+
+  const links=pageMap.querySelectorAll('a[data-screen-id]');
+  for(const link of links){const active=link.dataset.screenId===id;link.classList.toggle('active',active);if(active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');}
+  const active=[...links].find(link=>link.dataset.screenId===id);
+  if(active){const a=active.getBoundingClientRect(),n=pageMap.getBoundingClientRect();if(a.top<n.top+12)pageMap.scrollTop+=a.top-n.top-12;else if(a.bottom>n.bottom-12)pageMap.scrollTop+=a.bottom-n.bottom+12;}
+}
+function navigateToScreen(id){
+ id=({"P20-02":"P20-01","P21-13":"P21-01","P07-15":"P07-13","P08-03":"P07-13"})[id] || id;
+ if(!SCREENS.some(screen=>screen.id===id))return;
+ pendingNavigation=id;showInteractive();
+ prototypeFrame.contentWindow?.postMessage({type:'form-review-navigate',id},'*');
+ history.replaceState(null,'','#screen-'+id);
+}
+function demoCommand(action,value){prototypeFrame.contentWindow?.postMessage({type:'form-demo-control',action,value},'*');}
+document.querySelectorAll('[data-demo]').forEach(el=>el.addEventListener('change',()=>demoCommand(el.dataset.demo,el.type==='checkbox'?el.checked:el.value)));
+document.getElementById('demo-reset').addEventListener('click',()=>{if(confirm('确认加载演示场景？当前演示数据将被替换。'))demoCommand('reset',document.getElementById('demo-seed').value);});
+function requestContext(){prototypeFrame.contentWindow?.postMessage({type:'form-review-request'}, '*');}
+
+window.addEventListener('message', event => {
+  if(event.source!==prototypeFrame.contentWindow || event.data?.type!=='form-review-context')return;
+  const note=event.data.payload;
+  if(!note || typeof note.title!=='string' || !Array.isArray(note.actions) || !Array.isArray(note.rules))return;
+  if(pendingNavigation&&note.id!==pendingNavigation){prototypeFrame.contentWindow?.postMessage({type:'form-review-navigate',id:pendingNavigation},'*');return;}
+  pendingNavigation=null;
+  if(!interactiveView.hidden){
+    highlightScreen(note.id);
+    if(note.reviewing)history.replaceState(null,'','#screen-'+note.id);
+    else if(location.hash.startsWith('#screen-'))history.replaceState(null,'',location.pathname+location.search);
+  }
+  if(note.controls) {
+    document.querySelectorAll('[data-demo]').forEach(el=>{if(el.type==='checkbox')el.checked=!!note.controls[el.dataset.demo];else el.value=note.controls[el.dataset.demo];});
+  }
+  document.getElementById('resume-session').hidden=!note.reviewing;
+  document.getElementById('live-note-id').textContent=note.id+' · 当前交互说明';
+  document.getElementById('live-note-title').textContent=note.title;
+  document.getElementById('live-note-purpose').textContent=note.purpose;
+  for(const [key,items] of [['actions',note.actions],['rules',note.rules]]){
+    const list=document.getElementById('live-note-'+key);list.replaceChildren();
+    for(const item of items){const li=document.createElement('li');li.textContent=item;list.append(li);}
+  }
+  const state=document.getElementById('live-note-state');state.textContent=note.state||'';state.hidden=!note.state;
+  document.getElementById('live-note-reference').textContent=note.reference;
+  const params = new URLSearchParams();
+  if (detailSources(note.id)?.has(note.movementSource)) params.set("from",note.movementSource);
+  if (note.settingsOrigin) params.set("from",note.settingsOrigin);
+  if (note.previewSwap) params.set("previewSwap","1");
+  const origin = params.size ? "?" + params : "";
+  document.getElementById('live-note-architecture').href='Liftbod-功能架构图.html'+(SCREENS.some(screen=>screen.id===note.id)?'#'+note.id+origin:'');
+  document.getElementById('live-notes').dataset.contextRoute=note.route;
+  document.getElementById('live-notes').dataset.contextSheet=note.sheet;
+});
+prototypeFrame.addEventListener('load',()=>{if(pendingNavigation)prototypeFrame.contentWindow?.postMessage({type:'form-review-navigate',id:pendingNavigation},'*');else requestContext();});
+document.getElementById('resume-session').addEventListener('click',()=>{pendingNavigation=null;prototypeFrame.contentWindow?.postMessage({type:'form-review-resume'},'*');showInteractive();});
+requestContext();
+
+interactiveButton.addEventListener("click", () => {
+  showInteractive();
+  history.replaceState(null, '', '#interactive');
+  requestContext();
+});
+allPagesButton.addEventListener("click", showAllPages);
+function readReviewLink(){
+  const id=location.hash.match(/^#screen-(P\d{2}-\d{2}|D00-\d{2})$/)?.[1];
+  const group=location.hash.match(/^#all-(G\d{2})$/)?.[1];
+  if(id)navigateToScreen(id);
+  else if(location.hash==="#interactive")showInteractive();
+  else {
+    showAllPages();
+    if(group) window.flowCanvas?.locateGroup(group);
+  }
+}
+window.addEventListener("hashchange",readReviewLink);
+history.scrollRestoration = "manual";
+if (performance.getEntriesByType("navigation")[0]?.type === "reload")
+  history.replaceState(null, "", "#all");
+</script>
+</body>
+</html>

@@ -1,0 +1,485 @@
+{
+  "approx_char_count": 4132,
+  "has_more": false,
+  "ranges": [
+    {
+      "actual_range": "A1:G15",
+      "cells": [
+        [
+          {
+            "value": "平台"
+          },
+          {
+            "value": "原标题／内容名称"
+          },
+          {
+            "value": "发布账号"
+          },
+          {
+            "value": "内容类型"
+          },
+          {
+            "value": "原始内容链接（点击打开）"
+          },
+          {
+            "value": "访问说明"
+          },
+          {
+            "value": "采集日期"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "The Most Requested Hevy Feature Is Finally Here (+ 5 More Updates) | Product Updates"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=zjCawAdEvhY",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Don’t let the Gym Overwhelm You - Hevy Trainer"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=fGu5KnGDBZg",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Hevy Trainer: Your Personalized Workout Coach for Strength & Muscle"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=DcGawOfDqk4",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "The Fastest Way to Track your Workouts"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/DwJPm6MAB-E",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Hevy Trainer is now live and included in Hevy Pro"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/7YBvZWnq8fc",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Are yoh working your biceps properly? :thinking_face:#hevyapp"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/pgQTVp6Gu0Q",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "On the road to 315! How long will it take? 🤔 #hevyapp #benchpress"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/waz0ULyoaz0",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Life hack to getting jacked #hevyapp"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/QAh3uLH5Mpk",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "What do you love about Hevy?"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/m8XL9S8mtH8",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "Reddit"
+          },
+          {
+            "value": "Hevy Community Update #2: Better notes, Trainer grows up, Hevy in ChatGPT, and more"
+          },
+          {
+            "value": "Hevy产品团队（帖子自述）"
+          },
+          {
+            "value": "产品更新帖"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.reddit.com/r/Hevy/comments/1xg5xc1/hevy_community_update_2_better_notes_trainer/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "公开文本可检索；浏览器可能需要登录或人机验证。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "Reddit"
+          },
+          {
+            "value": "Hevy Community Update #1: Trainer, native redesign, faster app, and more"
+          },
+          {
+            "value": "Gustavo｜Head of Product（帖子自述）"
+          },
+          {
+            "value": "产品更新帖"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.reddit.com/r/Hevy/comments/1umaz02/hevy_community_update_1_trainer_native_redesign/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "公开文本可检索；浏览器可能需要登录或人机验证。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "Reddit"
+          },
+          {
+            "value": "2025 Hevy Recap & Update"
+          },
+          {
+            "value": "Hevy团队（帖子自述）"
+          },
+          {
+            "value": "年度更新帖"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.reddit.com/r/Hevy/comments/1q6e2fx/2025_hevy_recap_update/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "公开文本可检索；历史发布内容。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "官网内容"
+          },
+          {
+            "value": "How to Log & Track Workouts Easier and Faster"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "功能介绍"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.hevyapp.com/features/track-workouts/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "原站公开页面可检索。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "官网内容"
+          },
+          {
+            "value": "Social Media Shareables - Show off Your Gym Progress With Hevy"
+          },
+          {
+            "value": "Hevy"
+          },
+          {
+            "value": "功能介绍"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.hevyapp.com/features/shareable/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "原站公开页面可检索。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ]
+      ],
+      "col_indices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "range": "A1:G15",
+      "row_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "truncated": false
+    }
+  ],
+  "returned_cell_count": 105,
+  "revision": 11,
+  "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+}

@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "tables": [
+      {
+        "id": "tblO4SHryJ5AmgvN",
+        "name": "Table",
+        "records_count": 10,
+        "rev": 0
+      },
+      {
+        "id": "tblznGhb2eNvhcm7",
+        "name": "00 使用说明",
+        "records_count": 10,
+        "rev": 1
+      },
+      {
+        "id": "tbl5MHaNE2a9tCrD",
+        "name": "01 竞品与采集计划",
+        "records_count": 4,
+        "rev": 1
+      },
+      {
+        "id": "tblOceasUQrYjCsY",
+        "name": "02 用户需求证据",
+        "records_count": 0,
+        "rev": 0
+      },
+      {
+        "id": "tbl8iuWW5AVaxrRd",
+        "name": "03 广告与内容素材",
+        "records_count": 0,
+        "rev": 1
+      },
+      {
+        "id": "tblz2FlLQ4KvFeLB",
+        "name": "04 点击后与产品体验",
+        "records_count": 0,
+        "rev": 0
+      },
+      {
+        "id": "tbl0f5ABbvcsBirz",
+        "name": "05 素材观察快照",
+        "records_count": 0,
+        "rev": 0
+      },
+      {
+        "id": "tbl0Kwot7B1rXVUc",
+        "name": "06 发现与投放需求",
+        "records_count": 0,
+        "rev": 1
+      }
+    ],
+    "total": 8
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

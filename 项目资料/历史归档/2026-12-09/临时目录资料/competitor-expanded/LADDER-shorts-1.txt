@@ -1,0 +1,713 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: (current) [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+### Page
+- Page URL: https://www.youtube.com/@Joinladder/shorts
+- Page Title: Ladder | Strength Training Plans - YouTube
+- Console: 6 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e19] [cursor=pointer]
+      - generic [ref=e22]:
+        - search [ref=e23]:
+          - generic [ref=e25]:
+            - combobox "搜索" [ref=e28]
+            - button "Search" [ref=e29] [cursor=pointer]
+        - generic [ref=e32]:
+          - button "通过语音搜索内容" [ref=e34] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e39]:
+        - button "设置" [ref=e44] [cursor=pointer]
+        - link "登录" [ref=e48] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540Joinladder%252Fshorts&hl=zh-CN&ec=65620
+  - navigation [ref=e52]:
+    - generic [ref=e993]:
+      - link "首页" [ref=e995] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e1001] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e1007] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e1013] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e53]:
+    - main [ref=e54]:
+      - generic [ref=e61]:
+        - generic [ref=e78]:
+          - heading "Ladder | Strength Training Plans" [level=1] [ref=e80]
+          - generic [ref=e81]:
+            - group [ref=e82]:
+              - generic [ref=e83]: "@Joinladder"
+            - generic [aria-hidden] [ref=e84]: •
+            - group [ref=e85]:
+              - generic "6,940位订阅者" [ref=e86]: 6940位订阅者
+              - generic [aria-hidden] [ref=e87]: •
+              - generic [ref=e88]: 113 个视频
+          - generic [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]: A strength-training plan from the world's best coaches, every single day.
+            - button "说明。A strength-training plan from the world's best coaches, ever…点按即可了解详情。" [ref=e92]:
+              - generic [ref=e93]: …更多
+          - generic [ref=e94]:
+            - link "ladder.fit/LadderStrengthTraining" [ref=e99] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IYXlBU2VmRXRRaXUySy13bHZZb21UM3xBQnJ0NjlrQjFYb253QzRFUU1pX0oyNjBIMkxDeGFFR2JucWRPS2xWMVFQMjdwSDBQTUNLU0s0cWlDeFRHeVZvQVJkMkotaXFyMVFMeEpmdmZaR0lhcWptREJwX3c5OFBCUE1z&q=https%3A%2F%2Fladder.fit%2FLadderStrengthTraining
+            - button "和另外 2 个链接" [ref=e104] [cursor=pointer]
+          - button "订阅" [ref=e108] [cursor=pointer]
+        - tablist [ref=e114]:
+          - tablist [ref=e118]:
+            - tab "首页" [ref=e119] [cursor=pointer]
+            - tab "视频" [ref=e121] [cursor=pointer]
+            - tab "Shorts" [selected] [ref=e123] [cursor=pointer]
+            - tab "播客" [ref=e125] [cursor=pointer]
+            - tab "播放列表" [ref=e127] [cursor=pointer]
+            - button "搜索" [ref=e132] [cursor=pointer]
+      - generic [ref=e138]:
+        - tablist [ref=e141]:
+          - tab "最新" [selected] [ref=e142] [cursor=pointer]
+          - tab "最热门" [ref=e145] [cursor=pointer]
+          - tab "最早" [ref=e148] [cursor=pointer]
+        - generic [ref=e151]:
+          - generic [ref=e155]:
+            - link [aria-hidden] [ref=e156] [cursor=pointer]:
+              - /url: /shorts/wC8DFIepczg
+            - generic [ref=e160] [cursor=pointer]:
+              - generic [ref=e161]:
+                - heading [level=3] [ref=e162]:
+                  - link "Is WWE Fake? A 4x Champion Answers 👀" [ref=e163]:
+                    - /url: /shorts/wC8DFIepczg
+                - generic [aria-hidden] [ref=e164]: 1266次观看
+              - button "其他操作" [ref=e166]
+          - generic [ref=e173]:
+            - link [aria-hidden] [ref=e174] [cursor=pointer]:
+              - /url: /shorts/HPJH4EVmpiU
+            - generic [ref=e178] [cursor=pointer]:
+              - generic [ref=e179]:
+                - heading [level=3] [ref=e180]:
+                  - link "How Much of WWE Actually Hurts?" [ref=e181]:
+                    - /url: /shorts/HPJH4EVmpiU
+                - generic [aria-hidden] [ref=e182]: 1197次观看
+              - button "其他操作" [ref=e184]
+          - generic [ref=e191]:
+            - link [aria-hidden] [ref=e192] [cursor=pointer]:
+              - /url: /shorts/s6wI4jLlaWE
+            - generic [ref=e196] [cursor=pointer]:
+              - generic [ref=e197]:
+                - heading [level=3] [ref=e198]:
+                  - link "4X WWE Champ Humbled By Women in The Gym 💪" [ref=e199]:
+                    - /url: /shorts/s6wI4jLlaWE
+                - generic [aria-hidden] [ref=e200]: 1265次观看
+              - button "其他操作" [ref=e202]
+          - generic [ref=e209]:
+            - link [aria-hidden] [ref=e210] [cursor=pointer]:
+              - /url: /shorts/D4jv1zKLuKE
+            - generic [ref=e214] [cursor=pointer]:
+              - generic [ref=e215]:
+                - heading [level=3] [ref=e216]:
+                  - link "Behind The Scenes with Ladder Coach Brady" [ref=e217]:
+                    - /url: /shorts/D4jv1zKLuKE
+                - generic [aria-hidden] [ref=e218]: 1351次观看
+              - button "其他操作" [ref=e220]
+          - generic [ref=e227]:
+            - link [aria-hidden] [ref=e228] [cursor=pointer]:
+              - /url: /shorts/32UZ9aLqQik
+            - generic [ref=e232] [cursor=pointer]:
+              - generic [ref=e233]:
+                - heading [level=3] [ref=e234]:
+                  - link "Insulin Resistance Explained in 60 Seconds 🚪" [ref=e235]:
+                    - /url: /shorts/32UZ9aLqQik
+                - generic [aria-hidden] [ref=e236]: 800次观看
+              - button "其他操作" [ref=e238]
+          - generic [ref=e245]:
+            - link [aria-hidden] [ref=e246] [cursor=pointer]:
+              - /url: /shorts/POf6LpufmGA
+            - generic [ref=e250] [cursor=pointer]:
+              - generic [ref=e251]:
+                - heading [level=3] [ref=e252]:
+                  - link "The Culprit Behind Inflammation Is Sleep." [ref=e253]:
+                    - /url: /shorts/POf6LpufmGA
+                - generic [aria-hidden] [ref=e254]: 125次观看
+              - button "其他操作" [ref=e256]
+          - generic [ref=e263]:
+            - link [aria-hidden] [ref=e264] [cursor=pointer]:
+              - /url: /shorts/9gdxb1NytAs
+            - generic [ref=e268] [cursor=pointer]:
+              - generic [ref=e269]:
+                - heading [level=3] [ref=e270]:
+                  - link "What Most Doctors Won’t Tell You About Your Period" [ref=e271]:
+                    - /url: /shorts/9gdxb1NytAs
+                - generic [aria-hidden] [ref=e272]: 1323次观看
+              - button "其他操作" [ref=e274]
+          - generic [ref=e281]:
+            - link [aria-hidden] [ref=e282] [cursor=pointer]:
+              - /url: /shorts/fSHgaXcIiBU
+            - generic [ref=e286] [cursor=pointer]:
+              - generic [ref=e287]:
+                - heading [level=3] [ref=e288]:
+                  - link "Watch the full episode ➡️" [ref=e289]:
+                    - /url: /shorts/fSHgaXcIiBU
+                - generic [aria-hidden] [ref=e290]: 92次观看
+              - button "其他操作" [ref=e292]
+          - generic [ref=e299]:
+            - link [aria-hidden] [ref=e300] [cursor=pointer]:
+              - /url: /shorts/n_M20L6LH_8
+            - generic [ref=e304] [cursor=pointer]:
+              - generic [ref=e305]:
+                - heading [level=3] [ref=e306]:
+                  - link "Keeping Up With Our Coaches Is A Challenge 😅" [ref=e307]:
+                    - /url: /shorts/n_M20L6LH_8
+                - generic [aria-hidden] [ref=e308]: 1414次观看
+              - button "其他操作" [ref=e310]
+          - generic [ref=e317]:
+            - link [aria-hidden] [ref=e318] [cursor=pointer]:
+              - /url: /shorts/Bp1IqbnrRuc
+            - generic [ref=e322] [cursor=pointer]:
+              - generic [ref=e323]:
+                - heading [level=3] [ref=e324]:
+                  - link "Best Feeling ➡️ Hitting a Workout with Bestie" [ref=e325]:
+                    - /url: /shorts/Bp1IqbnrRuc
+                - generic [aria-hidden] [ref=e326]: 1726次观看
+              - button "其他操作" [ref=e328]
+          - generic [ref=e335]:
+            - link [aria-hidden] [ref=e336] [cursor=pointer]:
+              - /url: /shorts/AAHEzbcLapw
+            - generic [ref=e340] [cursor=pointer]:
+              - generic [ref=e341]:
+                - heading [level=3] [ref=e342]:
+                  - link "He Was Burning 9800 Calories a Day 🤯" [ref=e343]:
+                    - /url: /shorts/AAHEzbcLapw
+                - generic [aria-hidden] [ref=e344]: 1155次观看
+              - button "其他操作" [ref=e346]
+          - generic [ref=e353]:
+            - link [aria-hidden] [ref=e354] [cursor=pointer]:
+              - /url: /shorts/y_vV_M8OlII
+            - generic [ref=e358] [cursor=pointer]:
+              - generic [ref=e359]:
+                - heading [level=3] [ref=e360]:
+                  - link "Mathew Fraser used to train six hours a day." [ref=e361]:
+                    - /url: /shorts/y_vV_M8OlII
+                - generic [aria-hidden] [ref=e362]: 901次观看
+              - button "其他操作" [ref=e364]
+          - generic [ref=e371]:
+            - link [aria-hidden] [ref=e372] [cursor=pointer]:
+              - /url: /shorts/V4OaHlqjuEw
+            - generic [ref=e376] [cursor=pointer]:
+              - generic [ref=e377]:
+                - heading [level=3] [ref=e378]:
+                  - link "The Fittest Man on Earth ate 9,000 Calories a Day 🤯" [ref=e379]:
+                    - /url: /shorts/V4OaHlqjuEw
+                - generic [aria-hidden] [ref=e380]: 823次观看
+              - button "其他操作" [ref=e382]
+          - generic [ref=e389]:
+            - link [aria-hidden] [ref=e390] [cursor=pointer]:
+              - /url: /shorts/jK-wIyszwSc
+            - generic [ref=e394] [cursor=pointer]:
+              - generic [ref=e395]:
+                - heading [level=3] [ref=e396]:
+                  - link "Most people wait for January." [ref=e397]:
+                    - /url: /shorts/jK-wIyszwSc
+                - generic [aria-hidden] [ref=e398]: 1586次观看
+              - button "其他操作" [ref=e400]
+          - generic [ref=e407]:
+            - link [aria-hidden] [ref=e408] [cursor=pointer]:
+              - /url: /shorts/oC9J0xdM5-Y
+            - generic [ref=e412] [cursor=pointer]:
+              - generic [ref=e413]:
+                - heading [level=3] [ref=e414]:
+                  - link "What GLP-1s Do to Men vs. Women Will Surprise You" [ref=e415]:
+                    - /url: /shorts/oC9J0xdM5-Y
+                - generic [aria-hidden] [ref=e416]: 1433次观看
+              - button "其他操作" [ref=e418]
+          - generic [ref=e425]:
+            - link [aria-hidden] [ref=e426] [cursor=pointer]:
+              - /url: /shorts/KC_h0v4fsJs
+            - generic [ref=e430] [cursor=pointer]:
+              - generic [ref=e431]:
+                - heading [level=3] [ref=e432]:
+                  - link "The Protein Rule Every Adult Should Follow | Longevity Doctor" [ref=e433]:
+                    - /url: /shorts/KC_h0v4fsJs
+                - generic [aria-hidden] [ref=e434]: 219次观看
+              - button "其他操作" [ref=e436]
+          - generic [ref=e443]:
+            - link [aria-hidden] [ref=e444] [cursor=pointer]:
+              - /url: /shorts/-eqR2hzqZ1w
+            - generic [ref=e448] [cursor=pointer]:
+              - generic [ref=e449]:
+                - heading [level=3] [ref=e450]:
+                  - 'link "Longevity Doctor: The Only Organ You Can Control" [ref=e451]':
+                    - /url: /shorts/-eqR2hzqZ1w
+                - generic [aria-hidden] [ref=e452]: 1203次观看
+              - button "其他操作" [ref=e454]
+          - generic [ref=e461]:
+            - link [aria-hidden] [ref=e462] [cursor=pointer]:
+              - /url: /shorts/MtLQIKo12-s
+            - generic [ref=e466] [cursor=pointer]:
+              - generic [ref=e467]:
+                - heading [level=3] [ref=e468]:
+                  - 'link "Pilates Coach spills it all. #pilates #fitness #ladderapp" [ref=e469]':
+                    - /url: /shorts/MtLQIKo12-s
+                - generic [aria-hidden] [ref=e470]: 1034次观看
+              - button "其他操作" [ref=e472]
+          - generic [ref=e479]:
+            - link [aria-hidden] [ref=e480] [cursor=pointer]:
+              - /url: /shorts/YGL3MRe7Aqo
+            - generic [ref=e484] [cursor=pointer]:
+              - generic [ref=e485]:
+                - heading [level=3] [ref=e486]:
+                  - link "Are you ready to lock in?" [ref=e487]:
+                    - /url: /shorts/YGL3MRe7Aqo
+                - generic [aria-hidden] [ref=e488]: 1509次观看
+              - button "其他操作" [ref=e490]
+          - generic [ref=e497]:
+            - link [aria-hidden] [ref=e498] [cursor=pointer]:
+              - /url: /shorts/cdaBbMi2qu8
+            - generic [ref=e502] [cursor=pointer]:
+              - generic [ref=e503]:
+                - heading [level=3] [ref=e504]:
+                  - link "Let's finish what we started" [ref=e505]:
+                    - /url: /shorts/cdaBbMi2qu8
+                - generic [aria-hidden] [ref=e506]: 487次观看
+              - button "其他操作" [ref=e508]
+          - generic [ref=e515]:
+            - link [aria-hidden] [ref=e516] [cursor=pointer]:
+              - /url: /shorts/FDOBcMXANME
+            - generic [ref=e520] [cursor=pointer]:
+              - generic [ref=e521]:
+                - heading [level=3] [ref=e522]:
+                  - link "Stavros Halkias Bloopers & Outtakes from Ladder’s Quitter’s Day Fairy Commercial" [ref=e523]:
+                    - /url: /shorts/FDOBcMXANME
+                - generic [aria-hidden] [ref=e524]: 2570次观看
+              - button "其他操作" [ref=e526]
+          - generic [ref=e533]:
+            - link [aria-hidden] [ref=e534] [cursor=pointer]:
+              - /url: /shorts/_2C4QUfOfIY
+            - generic [ref=e538] [cursor=pointer]:
+              - generic [ref=e539]:
+                - heading [level=3] [ref=e540]:
+                  - link "Stavros Halkias is the Quitter’s Day Fairy" [ref=e541]:
+                    - /url: /shorts/_2C4QUfOfIY
+                - generic [aria-hidden] [ref=e542]: 2081次观看
+              - button "其他操作" [ref=e544]
+          - generic [ref=e551]:
+            - link [aria-hidden] [ref=e552] [cursor=pointer]:
+              - /url: /shorts/EIAg04lSdY8
+            - generic [ref=e556] [cursor=pointer]:
+              - generic [ref=e557]:
+                - heading [level=3] [ref=e558]:
+                  - 'link "Let me show you how to get sculpted! #pilates #fitness" [ref=e559]':
+                    - /url: /shorts/EIAg04lSdY8
+                - generic [aria-hidden] [ref=e560]: 7390次观看
+              - button "其他操作" [ref=e562]
+          - generic [ref=e569]:
+            - link [aria-hidden] [ref=e570] [cursor=pointer]:
+              - /url: /shorts/AGOe0P53cjA
+            - generic [ref=e574] [cursor=pointer]:
+              - generic [ref=e575]:
+                - heading [level=3] [ref=e576]:
+                  - 'link "Grow Rounder Glutes with this movement! Join my program and I''ll teach you how! #fitness" [ref=e577]':
+                    - /url: /shorts/AGOe0P53cjA
+                - generic [aria-hidden] [ref=e578]: 5960次观看
+              - button "其他操作" [ref=e580]
+          - generic [ref=e587]:
+            - link [aria-hidden] [ref=e588] [cursor=pointer]:
+              - /url: /shorts/AZjFxdLporI
+            - generic [ref=e592] [cursor=pointer]:
+              - generic [ref=e593]:
+                - heading [level=3] [ref=e594]:
+                  - 'link "Want a shelf? Isolate your glutes. #motivation" [ref=e595]':
+                    - /url: /shorts/AZjFxdLporI
+                - generic [aria-hidden] [ref=e596]: 9430次观看
+              - button "其他操作" [ref=e598]
+          - generic [ref=e605]:
+            - link [aria-hidden] [ref=e606] [cursor=pointer]:
+              - /url: /shorts/Aaw9TOVJQxg
+            - generic [ref=e610] [cursor=pointer]:
+              - generic [ref=e611]:
+                - heading [level=3] [ref=e612]:
+                  - 'link "My Body Transformation Journey! #motivation" [ref=e613]':
+                    - /url: /shorts/Aaw9TOVJQxg
+                - generic [aria-hidden] [ref=e614]: 3668次观看
+              - button "其他操作" [ref=e616]
+          - generic [ref=e623]:
+            - link [aria-hidden] [ref=e624] [cursor=pointer]:
+              - /url: /shorts/R8Dyg89_PIg
+            - generic [ref=e628] [cursor=pointer]:
+              - generic [ref=e629]:
+                - heading [level=3] [ref=e630]:
+                  - link "Start the 3-2-1 Method today!" [ref=e631]:
+                    - /url: /shorts/R8Dyg89_PIg
+                - generic [aria-hidden] [ref=e632]: 9.4万次观看
+              - button "其他操作" [ref=e634]
+          - generic [ref=e641]:
+            - link [aria-hidden] [ref=e642] [cursor=pointer]:
+              - /url: /shorts/Kh9IdtWiJAA
+            - generic [ref=e646] [cursor=pointer]:
+              - generic [ref=e647]:
+                - heading [level=3] [ref=e648]:
+                  - link "Explaining my body transformation" [ref=e649]:
+                    - /url: /shorts/Kh9IdtWiJAA
+                - generic [aria-hidden] [ref=e650]: 3082次观看
+              - button "其他操作" [ref=e652]
+          - generic [ref=e659]:
+            - link [aria-hidden] [ref=e660] [cursor=pointer]:
+              - /url: /shorts/ioEpM3_SM5w
+            - generic [ref=e664] [cursor=pointer]:
+              - generic [ref=e665]:
+                - heading [level=3] [ref=e666]:
+                  - link "It's time to train with a plan. We start Monday." [ref=e667]:
+                    - /url: /shorts/ioEpM3_SM5w
+                - generic [aria-hidden] [ref=e668]: 2784次观看
+              - button "其他操作" [ref=e670]
+          - generic [ref=e677]:
+            - link [aria-hidden] [ref=e678] [cursor=pointer]:
+              - /url: /shorts/l_eEGXsOLGg
+            - generic [ref=e682] [cursor=pointer]:
+              - generic [ref=e683]:
+                - heading [level=3] [ref=e684]:
+                  - link "Ladder 2024 Awards - Best Strength Training App by Women's Health Magazine" [ref=e685]:
+                    - /url: /shorts/l_eEGXsOLGg
+                - generic [aria-hidden] [ref=e686]: 1899次观看
+              - button "其他操作" [ref=e688]
+          - generic [ref=e695]:
+            - link [aria-hidden] [ref=e696] [cursor=pointer]:
+              - /url: /shorts/3255VbRgGRk
+            - generic [ref=e700] [cursor=pointer]:
+              - generic [ref=e701]:
+                - heading [level=3] [ref=e702]:
+                  - link "\"The Ladder app gave me so much confidence.\" | Ladder App Review" [ref=e703]:
+                    - /url: /shorts/3255VbRgGRk
+                - generic [aria-hidden] [ref=e704]: 2358次观看
+              - button "其他操作" [ref=e706]
+          - generic [ref=e713]:
+            - link [aria-hidden] [ref=e714] [cursor=pointer]:
+              - /url: /shorts/M_MTs4WGnrk
+            - generic [ref=e718] [cursor=pointer]:
+              - generic [ref=e719]:
+                - heading [level=3] [ref=e720]:
+                  - link "\"I do the workouts every day.\" | Ladder App Review" [ref=e721]:
+                    - /url: /shorts/M_MTs4WGnrk
+                - generic [aria-hidden] [ref=e722]: 3267次观看
+              - button "其他操作" [ref=e724]
+          - generic [ref=e731]:
+            - link [aria-hidden] [ref=e732] [cursor=pointer]:
+              - /url: /shorts/clZ7xnLCZVo
+            - generic [ref=e736] [cursor=pointer]:
+              - generic [ref=e737]:
+                - heading [level=3] [ref=e738]:
+                  - link "\"I've tried EVERYTHING.\" | Ladder App Review" [ref=e739]:
+                    - /url: /shorts/clZ7xnLCZVo
+                - generic [aria-hidden] [ref=e740]: 4743次观看
+              - button "其他操作" [ref=e742]
+          - generic [ref=e749]:
+            - link [aria-hidden] [ref=e750] [cursor=pointer]:
+              - /url: /shorts/AnCuzksIV2M
+            - generic [ref=e754] [cursor=pointer]:
+              - generic [ref=e755]:
+                - heading [level=3] [ref=e756]:
+                  - link "\"My teammates and my coach are right there with me.\" | Ladder App Review" [ref=e757]:
+                    - /url: /shorts/AnCuzksIV2M
+                - generic [aria-hidden] [ref=e758]: 1611次观看
+              - button "其他操作" [ref=e760]
+          - generic [ref=e767]:
+            - link [aria-hidden] [ref=e768] [cursor=pointer]:
+              - /url: /shorts/LwWDOIya9VE
+            - generic [ref=e772] [cursor=pointer]:
+              - generic [ref=e773]:
+                - heading [level=3] [ref=e774]:
+                  - link "\"It's addictive, it's fun.\" | Ladder App Review" [ref=e775]:
+                    - /url: /shorts/LwWDOIya9VE
+                - generic [aria-hidden] [ref=e776]: 2121次观看
+              - button "其他操作" [ref=e778]
+          - generic [ref=e785]:
+            - link [aria-hidden] [ref=e786] [cursor=pointer]:
+              - /url: /shorts/TRn1YYb2YFo
+            - generic [ref=e790] [cursor=pointer]:
+              - generic [ref=e791]:
+                - heading [level=3] [ref=e792]:
+                  - link "\"It helps me be consistent.\" | Ladder App Review" [ref=e793]:
+                    - /url: /shorts/TRn1YYb2YFo
+                - generic [aria-hidden] [ref=e794]: 1991次观看
+              - button "其他操作" [ref=e796]
+          - generic [ref=e803]:
+            - link [aria-hidden] [ref=e804] [cursor=pointer]:
+              - /url: /shorts/utDv3SPL36I
+            - generic [ref=e808] [cursor=pointer]:
+              - generic [ref=e809]:
+                - heading [level=3] [ref=e810]:
+                  - link "Dr. Robin B on why her team on the Ladder app is about so much more than just the physical" [ref=e811]:
+                    - /url: /shorts/utDv3SPL36I
+                - generic [aria-hidden] [ref=e812]: 1440次观看
+              - button "其他操作" [ref=e814]
+          - generic [ref=e821]:
+            - link [aria-hidden] [ref=e822] [cursor=pointer]:
+              - /url: /shorts/TwEDIeWVqzo
+            - generic [ref=e826] [cursor=pointer]:
+              - generic [ref=e827]:
+                - heading [level=3] [ref=e828]:
+                  - link "Ladder Coach Sarah Ryan on why she trains" [ref=e829]:
+                    - /url: /shorts/TwEDIeWVqzo
+                - generic [aria-hidden] [ref=e830]: 1168次观看
+              - button "其他操作" [ref=e832]
+          - generic [ref=e839]:
+            - link [aria-hidden] [ref=e840] [cursor=pointer]:
+              - /url: /shorts/7bf9E6sCPyg
+            - generic [ref=e844] [cursor=pointer]:
+              - generic [ref=e845]:
+                - heading [level=3] [ref=e846]:
+                  - link "\"Fitness is about so much more than just working out\" | Ladder" [ref=e847]:
+                    - /url: /shorts/7bf9E6sCPyg
+                - generic [aria-hidden] [ref=e848]: 2362次观看
+              - button "其他操作" [ref=e850]
+          - generic [ref=e857]:
+            - link [aria-hidden] [ref=e858] [cursor=pointer]:
+              - /url: /shorts/AEQUCXMksys
+            - generic [ref=e862] [cursor=pointer]:
+              - generic [ref=e863]:
+                - heading [level=3] [ref=e864]:
+                  - link "Corey Perkins on committing to a plan with the Ladder app" [ref=e865]:
+                    - /url: /shorts/AEQUCXMksys
+                - generic [aria-hidden] [ref=e866]: 1651次观看
+              - button "其他操作" [ref=e868]
+          - generic [ref=e875]:
+            - link [aria-hidden] [ref=e876] [cursor=pointer]:
+              - /url: /shorts/iEXdb4ZNwhY
+            - generic [ref=e880] [cursor=pointer]:
+              - generic [ref=e881]:
+                - heading [level=3] [ref=e882]:
+                  - link "Why Kelly Matthews loves coaching on the Ladder app" [ref=e883]:
+                    - /url: /shorts/iEXdb4ZNwhY
+                - generic [aria-hidden] [ref=e884]: 2424次观看
+              - button "其他操作" [ref=e886]
+          - generic [ref=e893]:
+            - link [aria-hidden] [ref=e894] [cursor=pointer]:
+              - /url: /shorts/qnh6Dcx_gGQ
+            - generic [ref=e898] [cursor=pointer]:
+              - generic [ref=e899]:
+                - heading [level=3] [ref=e900]:
+                  - link "Teams on Ladder" [ref=e901]:
+                    - /url: /shorts/qnh6Dcx_gGQ
+                - generic [aria-hidden] [ref=e902]: 1671次观看
+              - button "其他操作" [ref=e904]
+          - generic [ref=e911]:
+            - link [aria-hidden] [ref=e912] [cursor=pointer]:
+              - /url: /shorts/XUwTa6q4UMU
+            - generic [ref=e916] [cursor=pointer]:
+              - generic [ref=e917]:
+                - heading [level=3] [ref=e918]:
+                  - link "Welcome to the 2024 Ladder Season" [ref=e919]:
+                    - /url: /shorts/XUwTa6q4UMU
+                - generic [aria-hidden] [ref=e920]: 1411次观看
+              - button "其他操作" [ref=e922]
+          - generic [ref=e929]:
+            - link [aria-hidden] [ref=e930] [cursor=pointer]:
+              - /url: /shorts/utkSpFt_e_0
+            - generic [ref=e934] [cursor=pointer]:
+              - generic [ref=e935]:
+                - heading [level=3] [ref=e936]:
+                  - link "You Don't Need More" [ref=e937]:
+                    - /url: /shorts/utkSpFt_e_0
+                - generic [aria-hidden] [ref=e938]: 1101次观看
+              - button "其他操作" [ref=e940]
+          - generic [ref=e947]:
+            - link [aria-hidden] [ref=e948] [cursor=pointer]:
+              - /url: /shorts/4qI5LMUfbUI
+            - generic [ref=e952] [cursor=pointer]:
+              - generic [ref=e953]:
+                - heading [level=3] [ref=e954]:
+                  - 'link "Busy Mom Reviews the Ladder App #fitness #losefat #workout #burnfat" [ref=e955]':
+                    - /url: /shorts/4qI5LMUfbUI
+                - generic [aria-hidden] [ref=e956]: 6110次观看
+              - button "其他操作" [ref=e958]
+          - generic [ref=e1025]:
+            - link [aria-hidden] [ref=e1026] [cursor=pointer]:
+              - /url: /shorts/aUWgzgHzjN8
+            - generic [ref=e1030] [cursor=pointer]:
+              - generic [ref=e1031]:
+                - heading [level=3] [ref=e1032]:
+                  - link "4-2-1 Method for Snatching Your Waist" [ref=e1033]:
+                    - /url: /shorts/aUWgzgHzjN8
+                - generic [aria-hidden] [ref=e1034]: 1474次观看
+              - button "其他操作" [ref=e1036]
+          - generic [ref=e1043]:
+            - link [aria-hidden] [ref=e1044] [cursor=pointer]:
+              - /url: /shorts/mTHwu17kKws
+            - generic [ref=e1048] [cursor=pointer]:
+              - generic [ref=e1049]:
+                - heading [level=3] [ref=e1050]:
+                  - 'link "How to build lean muscle and drop fat for summer #strengthexercises #fitness" [ref=e1051]':
+                    - /url: /shorts/mTHwu17kKws
+                - generic [aria-hidden] [ref=e1052]: 4896次观看
+              - button "其他操作" [ref=e1054]
+          - generic [ref=e1061]:
+            - link [aria-hidden] [ref=e1062] [cursor=pointer]:
+              - /url: /shorts/3JNPCakRAW8
+            - generic [ref=e1066] [cursor=pointer]:
+              - generic [ref=e1067]:
+                - heading [level=3] [ref=e1068]:
+                  - link "how to lose fat and get toned this summer with combo full body workouts" [ref=e1069]:
+                    - /url: /shorts/3JNPCakRAW8
+                - generic [aria-hidden] [ref=e1070]: 1万次观看
+              - button "其他操作" [ref=e1072]
+          - generic [ref=e1079]:
+            - link [aria-hidden] [ref=e1080] [cursor=pointer]:
+              - /url: /shorts/a_OzuGC1Xwc
+            - generic [ref=e1084] [cursor=pointer]:
+              - generic [ref=e1085]:
+                - heading [level=3] [ref=e1086]:
+                  - link "Wrist mobility exercises for wrist pain and front squats" [ref=e1087]:
+                    - /url: /shorts/a_OzuGC1Xwc
+                - generic [aria-hidden] [ref=e1088]: 1.5万次观看
+              - button "其他操作" [ref=e1090]
+          - generic [ref=e1097]:
+            - link [aria-hidden] [ref=e1098] [cursor=pointer]:
+              - /url: /shorts/8ycpWOSpFPw
+            - generic [ref=e1102] [cursor=pointer]:
+              - generic [ref=e1103]:
+                - heading [level=3] [ref=e1104]:
+                  - link "How to build stronger & bigger glutes for this summer" [ref=e1105]:
+                    - /url: /shorts/8ycpWOSpFPw
+                - generic [aria-hidden] [ref=e1106]: 4779次观看
+              - button "其他操作" [ref=e1108]
+          - generic [ref=e1115]:
+            - link [aria-hidden] [ref=e1116] [cursor=pointer]:
+              - /url: /shorts/a1z1iASyMHw
+            - generic [ref=e1120] [cursor=pointer]:
+              - generic [ref=e1121]:
+                - heading [level=3] [ref=e1122]:
+                  - link "How to drop fat and build lean muscle with progressive overload" [ref=e1123]:
+                    - /url: /shorts/a1z1iASyMHw
+                - generic [aria-hidden] [ref=e1124]: 1584次观看
+              - button "其他操作" [ref=e1126]
+          - generic [ref=e1133]:
+            - link [aria-hidden] [ref=e1134] [cursor=pointer]:
+              - /url: /shorts/tJdXumc-XOA
+            - generic [ref=e1138] [cursor=pointer]:
+              - generic [ref=e1139]:
+                - heading [level=3] [ref=e1140]:
+                  - link "how to train like an athlete and feel good" [ref=e1141]:
+                    - /url: /shorts/tJdXumc-XOA
+                - generic [aria-hidden] [ref=e1142]: 1518次观看
+              - button "其他操作" [ref=e1144]
+          - generic [ref=e1151]:
+            - link [aria-hidden] [ref=e1152] [cursor=pointer]:
+              - /url: /shorts/_iTU75ne5do
+            - generic [ref=e1156] [cursor=pointer]:
+              - generic [ref=e1157]:
+                - heading [level=3] [ref=e1158]:
+                  - link "strength workout to tone abs and work your core" [ref=e1159]:
+                    - /url: /shorts/_iTU75ne5do
+                - generic [aria-hidden] [ref=e1160]: 3853次观看
+              - button "其他操作" [ref=e1162]
+          - generic [ref=e1169]:
+            - link [aria-hidden] [ref=e1170] [cursor=pointer]:
+              - /url: /shorts/Bll37Uy4Oeg
+            - generic [ref=e1174] [cursor=pointer]:
+              - generic [ref=e1175]:
+                - heading [level=3] [ref=e1176]:
+                  - link "Full body gym transformation using progressive overload workouts on Ladder" [ref=e1177]:
+                    - /url: /shorts/Bll37Uy4Oeg
+                - generic [aria-hidden] [ref=e1178]: 8.4万次观看
+              - button "其他操作" [ref=e1180]
+          - generic [ref=e1187]:
+            - link [aria-hidden] [ref=e1188] [cursor=pointer]:
+              - /url: /shorts/ZPItVbCHDE4
+            - generic [ref=e1192] [cursor=pointer]:
+              - generic [ref=e1193]:
+                - heading [level=3] [ref=e1194]:
+                  - link "How to build muscle & drop fat with strength training & pilates" [ref=e1195]:
+                    - /url: /shorts/ZPItVbCHDE4
+                - generic [aria-hidden] [ref=e1196]: 3956次观看
+              - button "其他操作" [ref=e1198]
+          - generic [ref=e1205]:
+            - link [aria-hidden] [ref=e1206] [cursor=pointer]:
+              - /url: /shorts/ZOjk1BeGHOQ
+            - generic [ref=e1210] [cursor=pointer]:
+              - generic [ref=e1211]:
+                - heading [level=3] [ref=e1212]:
+                  - link "How to train like an athlete in the gym and be more athletic" [ref=e1213]:
+                    - /url: /shorts/ZOjk1BeGHOQ
+                - generic [aria-hidden] [ref=e1214]: 3163次观看
+              - button "其他操作" [ref=e1216]
+          - generic [ref=e1223]:
+            - link [aria-hidden] [ref=e1224] [cursor=pointer]:
+              - /url: /shorts/GCpoWxjgJqs
+            - generic [ref=e1228] [cursor=pointer]:
+              - generic [ref=e1229]:
+                - heading [level=3] [ref=e1230]:
+                  - link "How to get toned and strong for the summer" [ref=e1231]:
+                    - /url: /shorts/GCpoWxjgJqs
+                - generic [aria-hidden] [ref=e1232]: 3119次观看
+              - button "其他操作" [ref=e1234]
+          - generic [ref=e1241]:
+            - link [aria-hidden] [ref=e1242] [cursor=pointer]:
+              - /url: /shorts/LTBxS4nk7L0
+            - generic [ref=e1246] [cursor=pointer]:
+              - generic [ref=e1247]:
+                - heading [level=3] [ref=e1248]:
+                  - link "Let me guess how you plan your workouts." [ref=e1249]:
+                    - /url: /shorts/LTBxS4nk7L0
+                - generic [aria-hidden] [ref=e1250]: 3337次观看
+              - button "其他操作" [ref=e1252]
+          - generic [ref=e1259]:
+            - link [aria-hidden] [ref=e1260] [cursor=pointer]:
+              - /url: /shorts/_ueKGpCTuMo
+            - generic [ref=e1264] [cursor=pointer]:
+              - generic [ref=e1265]:
+                - heading [level=3] [ref=e1266]:
+                  - link "Lower body transformation using progressive overload training with Ladder" [ref=e1267]:
+                    - /url: /shorts/_ueKGpCTuMo
+                - generic [aria-hidden] [ref=e1268]: 5951次观看
+              - button "其他操作" [ref=e1270]
+          - generic [ref=e1277]:
+            - link [aria-hidden] [ref=e1278] [cursor=pointer]:
+              - /url: /shorts/iEUt8TImAsw
+            - generic [ref=e1282] [cursor=pointer]:
+              - generic [ref=e1283]:
+                - heading [level=3] [ref=e1284]:
+                  - link "Progress Overload Training burns fat faster than HIIT workouts!" [ref=e1285]:
+                    - /url: /shorts/iEUt8TImAsw
+                - generic [aria-hidden] [ref=e1286]: 2766次观看
+              - button "其他操作" [ref=e1288]
+          - generic [ref=e1295]:
+            - link [aria-hidden] [ref=e1296] [cursor=pointer]:
+              - /url: /shorts/ABdSPdpDpJc
+            - generic [ref=e1300] [cursor=pointer]:
+              - generic [ref=e1301]:
+                - heading [level=3] [ref=e1302]:
+                  - 'link "Team Intro: Treigning Day" [ref=e1303]':
+                    - /url: /shorts/ABdSPdpDpJc
+                - generic [aria-hidden] [ref=e1304]: 1007次观看
+              - button "其他操作" [ref=e1306]
+          - generic [ref=e1313]:
+            - link [aria-hidden] [ref=e1314] [cursor=pointer]:
+              - /url: /shorts/v2qdN1L-_3Y
+            - generic [ref=e1318] [cursor=pointer]:
+              - generic [ref=e1319]:
+                - heading [level=3] [ref=e1320]:
+                  - link "Ladder — A workout plan for every day." [ref=e1321]:
+                    - /url: /shorts/v2qdN1L-_3Y
+                - generic [aria-hidden] [ref=e1322]: 9339次观看
+              - button "其他操作" [ref=e1324]
+    - text: •
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T10-22-41-622Z.log#L8-L9

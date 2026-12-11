@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<title id=\"MzIKdFCYNoO6pWxJJW1c5SpinAf\">开源动作库与训练计划资源</title><p id=\"doxcnNf3kMYFjSnxpJKnaDD1beh\">整理用于动作库建设和官方训练计划编排的公开资源，后续可继续补充。</p><h2 id=\"doxcnWsOrX5HLeKCfU8jdJJQq5f\">1. Workout Splits</h2><p id=\"doxcnMvlE565cUkSohByJgKZCxc\"><b>仓库：</b><a href=\"https://github.com/Mr-Saikiran/workout-splits\">查看 Workout Splits</a></p><p id=\"doxcnOG7J1KbhDDXWhsNf6NXwZM\"><b>内容：</b>提供全身、上下肢、推拉腿、力量等训练拆分，包含动作、组数、次数和休息时间等字段。</p><p id=\"doxcnTMJ5TkcBfukmsn1vS2bdie\"><b>用途：</b>参考计划结构，整理不同训练目标下的候选动作组合。</p><p id=\"doxcnX27r6qB5N2iEPZchTeOKnc\"><b>使用注意：</b>仓库标注 MIT 许可，使用受许可覆盖的内容时保留版权与许可声明；第三方素材单独核查。项目自称依据研究编排，但每套组合仍需专业人员审核。</p><h2 id=\"doxcnIgsZoD55FPZdzMbo395NBb\">2. Gym Generator</h2><p id=\"doxcnKWVWIW6TO8Bcu8yhEIFGHf\"><b>仓库：</b><a href=\"https://github.com/deep-kapadia-6/Gym-Generator\">查看 Gym Generator</a></p><p id=\"doxcn6q7zRKV0aZW4bmWy7MR4fh\"><b>内容：</b>提供上肢、下肢等动作池与组合示例，包括卧推、下拉、肩推和划船等。</p><p id=\"doxcn8fJr4ZNciMx9wjIcGUPaAd\"><b>用途：</b>补充健身房动作清单，参考不同肌群如何组合。</p><p id=\"doxcnAySqSSNURbB8peBfb5WQgg\"><b>使用注意：</b>仓库标注 MIT 许可，使用时保留版权与许可声明。项目会随机选择动作，不代表每次生成的组合都适合直接作为官方训练计划。</p><h2 id=\"doxcn5Q5tTndfEvCKgNoJSXlxqc\">3. Free Exercise DB</h2><p id=\"doxcni7CFzGnISTLISFK8TXSpcd\"><b>仓库：</b><a href=\"https://github.com/yuhonas/free-exercise-db\">查看 Free Exercise DB</a></p><p id=\"doxcndR4FhLvHlIFGh7zDzpC9zf\"><b>内容：</b>提供 800 多个动作的结构化数据和图片，包括动作名称、肌群、器械与说明。</p><p id=\"doxcnkkoFgR7QeprqW23TND6E1c\"><b>用途：</b>作为动作库资料候选，帮助整理动作名称、分类、肌群与器械。</p><p id=\"doxcnxRU6tYd01gZCeK8f1G7Owf\"><b>使用注意：</b>仓库标注 Unlicense，具体素材来源与权利仍需逐项核查。它是动作数据集，不是完整训练计划；静态图片也不等于动画教程。</p><h2 id=\"doxcnPRm1Fvo4NYUzlhoMjwPH2g\">训练计划编排参考</h2><p id=\"doxcnB9QcxZfHbF17oea90nj0Le\"><a href=\"https://acsm.org/resistance-training-guidelines-update-2026/\">ACSM 2026 力量训练指导</a>可作为编排方向参考。官方计划的动作组合、组数、次数、休息时间与适用人群仍需人工编排和专业审核；不能把指导原则直接当作每位用户适用的完整方案。</p>",
+      "document_id": "MzIKdFCYNoO6pWxJJW1c5SpinAf",
+      "revision_id": 2
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

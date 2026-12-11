@@ -1,0 +1,585 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: (current) [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+### Page
+- Page URL: https://www.joinladder.com/
+- Page Title: Ladder | Your Daily Workout Plan
+### Snapshot
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e4]:
+    - link "rocket New 6 week strength series starts Mon, Nov 2nd → START FREE WEEK" [ref=e5] [cursor=pointer]:
+      - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=banner&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+      - img "rocket" [ref=e6]: 🚀
+      - generic [ref=e7]: New 6 week strength series starts Mon, Nov 2nd → START FREE WEEK
+    - navigation [ref=e8]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: /
+        - img "Ladder Logo" [ref=e11]
+      - generic [ref=e12]:
+        - link "Find your plan" [ref=e14] [cursor=pointer]:
+          - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=hero-cta&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+        - button "open menu" [ref=e15] [cursor=pointer]
+    - generic [ref=e17]:
+      - generic [ref=e21]:
+        - heading "HILARY DUFF TRAINS ON LADDER" [level=1] [ref=e22]
+        - generic [ref=e23]:
+          - link "Find your plan" [ref=e25] [cursor=pointer]:
+            - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=hero-cta&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+          - paragraph [ref=e26]: No Credit Card To Start • Cancel anytime
+        - generic [ref=e27]:
+          - img "App Store App of the Year 2025 Finalist" [ref=e28]
+          - img "App Store App of the Year 2025 Finalist" [ref=e29]
+      - generic [ref=e31]:
+        - heading "FEATURED ON" [level=2] [ref=e32]
+        - img "featured logos" [ref=e33]
+      - generic [ref=e34]:
+        - heading "For busy people who prioritize fitness" [level=2] [ref=e35]
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - img "clock" [ref=e38]
+            - heading "Results in less time" [level=3] [ref=e39]
+            - paragraph [ref=e40]: Make the most of your workouts and spend no time planning.
+          - generic [ref=e41]:
+            - img "calendar" [ref=e42]
+            - heading "New workouts weekly" [level=3] [ref=e43]
+            - paragraph [ref=e44]: 5+ new workouts each week and a variety of training plans to choose from.
+          - generic [ref=e45]:
+            - img "friends" [ref=e46]
+            - heading "Always with you" [level=3] [ref=e47]
+            - paragraph [ref=e48]: Stay consistent with challenging workouts that can be done from anywhere.
+          - generic [ref=e49]:
+            - img "chat" [ref=e50]
+            - heading "Real Coaching" [level=3] [ref=e51]
+            - paragraph [ref=e52]: Have confidence in your workouts and form, get answers to all your questions.
+      - generic [ref=e56]:
+        - img "Ladder app showing daily workout" [ref=e62]
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - generic [ref=e67]: M
+            - generic [ref=e68]: T
+            - generic [ref=e69]: W
+            - generic [ref=e70]: T
+            - generic [ref=e71]: F
+            - generic [ref=e72]: S
+            - generic [ref=e73]: S
+          - heading "Know exactly what WORKOUT to do, eVERY day" [level=2] [ref=e74]
+          - paragraph [ref=e75]: A workout plan for every day, created by an expert coach and new each week.
+          - link "Find your plan" [ref=e76] [cursor=pointer]:
+            - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=hero-cta&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+      - generic [ref=e78]:
+        - img "Watch" [ref=e80]
+        - generic [ref=e81]:
+          - heading "Save time & train on your schedule" [level=2] [ref=e82]:
+            - generic [ref=e83]: Save time & train
+            - generic [ref=e84]: on your schedule
+          - paragraph [ref=e85]: Workouts that are easy-to-follow, fit into your schedule, and can be done from anywhere.
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - img "Airpods" [ref=e89]
+          - img "Airpods" [ref=e91]
+        - generic [ref=e92]:
+          - heading "EXPERIENCE AN app built for" [level=3] [ref=e93]
+          - heading "strength training" [level=2] [ref=e94]
+        - paragraph [ref=e95]: In-ear coaching, video demonstrations, and precise pacing built-in.
+      - generic [ref=e96]:
+        - img "Corey" [ref=e97]
+        - generic [ref=e99]:
+          - heading "Learn from the best" [level=2] [ref=e100]
+          - paragraph [ref=e101]: Get answers to your questions and expert coaching through it all.
+          - link "Find your plan" [ref=e103] [cursor=pointer]:
+            - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=hero-cta&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+      - generic [ref=e104]:
+        - img "Records" [ref=e105]
+        - generic [ref=e107]:
+          - heading "Track Your Progress" [level=2] [ref=e108]
+          - paragraph [ref=e109]: Integrated rep & weight tracking to visualize your progress, get PR alerts, and manage training notes in one place.
+          - link "Find your plan" [ref=e111] [cursor=pointer]:
+            - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=hero-cta&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+      - generic [ref=e112]:
+        - img "Ladder nutrition tracking showing meal logging and macro tracking" [ref=e114]
+        - generic [ref=e116]:
+          - heading "Track Nutrition" [level=2] [ref=e117]: TrackNutrition
+          - paragraph [ref=e118]: Log meals in seconds to track nutrition and workouts in one app
+          - link "Find your plan" [ref=e120] [cursor=pointer]:
+            - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=hero-cta&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+      - generic [ref=e121]:
+        - heading "ONLY THE BEST STRENGTH COACHES" [level=2] [ref=e125]
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - generic [ref=e130]:
+              - img "Define"
+              - generic [ref=e132]:
+                - text: Coach Maia
+                - heading "DEFINE" [level=3] [ref=e133]
+                - paragraph [ref=e134]: Sculpt a toned, lean body with pilates and strength training
+            - generic [ref=e137]:
+              - img "Embody"
+              - generic [ref=e139]:
+                - text: Coach Allegra
+                - heading "EMBODY" [level=3] [ref=e140]
+                - paragraph [ref=e141]: Low-impact pilates sculpt with targeted glute and core work
+            - generic [ref=e144]:
+              - img "Vitality"
+              - generic [ref=e146]:
+                - text: Coach Brian
+                - heading "VITALITY" [level=3] [ref=e147]
+                - paragraph [ref=e148]: Energize your body and mind with functional strength training using minimal equipment
+            - generic [ref=e151]:
+              - img "Endure"
+              - generic [ref=e153]:
+                - text: Coach Jennifer
+                - heading "ENDURE" [level=3] [ref=e154]
+                - paragraph [ref=e155]: Enhance longevity and sustainable strength with only dumbbells
+            - generic [ref=e158]:
+              - img "Versa"
+              - generic [ref=e160]:
+                - text: Coach Abbie
+                - heading "VERSA" [level=3] [ref=e161]
+                - paragraph [ref=e162]: Hybrid strength training for competitive performance and an athletic physique
+            - generic [ref=e165]:
+              - img "Transform"
+              - generic [ref=e167]:
+                - text: Coach Shelby
+                - heading "TRANSFORM" [level=3] [ref=e168]
+                - paragraph [ref=e169]: Glute focused strength training without the bulk
+            - generic [ref=e172]:
+              - img "Forged"
+              - generic [ref=e174]:
+                - text: Coach Corey
+                - heading "FORGED" [level=3] [ref=e175]
+                - paragraph [ref=e176]: Maximize muscle size, symmetry, and definition with traditional bodybuilding
+            - generic [ref=e179]:
+              - img "Movewell"
+              - generic [ref=e181]:
+                - text: Coach Nicole
+                - heading "MOVEWELL" [level=3] [ref=e182]
+                - paragraph [ref=e183]: Develop strength and endurance with beginner-friendly strength training and running
+            - generic [ref=e186]:
+              - img "LIMITLESS"
+              - generic [ref=e188]:
+                - text: Coach Kelly
+                - heading "LIMITLESS" [level=3] [ref=e189]
+                - paragraph [ref=e190]: Build an athletic physique with heavy strength training and conditioning
+            - generic [ref=e193]:
+              - img "Elevate"
+              - generic [ref=e195]:
+                - text: Coach Elise
+                - heading "ELEVATE" [level=3] [ref=e196]
+                - paragraph [ref=e197]: Get fit fast with 30 minute high-intensity cardio and strength
+            - generic [ref=e200]:
+              - img "Ascend"
+              - generic [ref=e202]:
+                - text: Coach Aria
+                - heading "ASCEND" [level=3] [ref=e203]
+                - paragraph [ref=e204]: Shape an hourglass physique with traditional bodybuilding
+            - generic [ref=e207]:
+              - img "Formation"
+              - generic [ref=e209]:
+                - text: Coach Robin
+                - heading "FORMATION" [level=3] [ref=e210]
+                - paragraph [ref=e211]: Sculpt, tone, and maximize efficiency with HIIT-focused workouts
+            - generic [ref=e214]:
+              - img "Project Alpha"
+              - generic [ref=e216]:
+                - text: Coach Sam
+                - heading "PROJECT ALPHA" [level=3] [ref=e217]
+                - paragraph [ref=e218]: Hybrid strength training for athletic performance
+            - generic [ref=e221]:
+              - img "Body & Bell"
+              - generic [ref=e223]:
+                - text: Coach Lauren
+                - heading "BODY & BELL" [level=3] [ref=e224]
+                - paragraph [ref=e225]: Master kettlebell training for explosive power and functional strength
+            - generic [ref=e228]:
+              - img "Align"
+              - generic [ref=e230]:
+                - text: Coach Sasha
+                - heading "ALIGN" [level=3] [ref=e231]
+                - paragraph [ref=e232]: Balance yoga and strength training for improved mobility and muscle definition
+            - generic [ref=e235]:
+              - img "Evolve"
+              - generic [ref=e237]:
+                - text: Coach Samantha
+                - heading "EVOLVE" [level=3] [ref=e238]
+                - paragraph [ref=e239]: Build aesthetic muscle with glute-focused bodybuilding
+            - generic [ref=e242]:
+              - img "Crews Control"
+              - generic [ref=e244]:
+                - text: Coach André
+                - heading "CREWS CONTROL" [level=3] [ref=e245]
+                - paragraph [ref=e246]: High intensity functional body building with minimal equipment
+            - generic [ref=e249]:
+              - img "MAXIMUS"
+              - generic [ref=e251]:
+                - text: Coach Bobby & Joe
+                - heading "MAXIMUS" [level=3] [ref=e252]
+                - paragraph [ref=e253]: Perfect the fundamentals with push-pull strength training
+            - generic [ref=e256]:
+              - img "Resilient"
+              - generic [ref=e258]:
+                - text: Coach Neen
+                - heading "RESILIENT" [level=3] [ref=e259]
+                - paragraph [ref=e260]: Build explosive power with athletic strength and conditioning
+            - generic [ref=e263]:
+              - img "Ignite"
+              - generic [ref=e265]:
+                - text: Coach Stevie
+                - heading "IGNITE" [level=3] [ref=e266]
+                - paragraph [ref=e267]: Get started with strength training from home.
+            - generic [ref=e270]:
+              - img "Vantage"
+              - generic [ref=e272]:
+                - text: Coach Brady
+                - heading "VANTAGE" [level=3] [ref=e273]
+                - paragraph [ref=e274]: Build a lean, athletic physique — without spending hours at the gym.
+            - generic [ref=e277]:
+              - img "Era"
+              - generic [ref=e279]:
+                - text: Coach Dani
+                - heading "ERA" [level=3] [ref=e280]
+                - paragraph [ref=e281]: Grow Your Glutes & Reshape Your Body
+            - generic [ref=e284]:
+              - img "Flourish"
+              - generic [ref=e286]:
+                - text: Coach Kimmie
+                - heading "FLOURISH" [level=3] [ref=e287]
+                - paragraph [ref=e288]: Classical Mat Pilates Blended with Strength
+            - generic [ref=e291]:
+              - img "Varsity"
+              - generic [ref=e293]:
+                - text: Coach Adrianna
+                - heading "VARSITY" [level=3] [ref=e294]
+                - paragraph [ref=e295]: Train like an athlete with a progressive plan
+          - generic [ref=e298]:
+            - button "Go to slide 1" [ref=e299] [cursor=pointer]
+            - button "Go to slide 2" [ref=e301] [cursor=pointer]
+            - button "Go to slide 3" [ref=e303] [cursor=pointer]
+            - button "Go to slide 4" [ref=e305] [cursor=pointer]
+            - button "Go to slide 5" [ref=e307] [cursor=pointer]
+            - button "Go to slide 6" [ref=e309] [cursor=pointer]
+      - generic [ref=e311]:
+        - generic [ref=e313]:
+          - heading "find the perfect plan for you" [level=2] [ref=e314]:
+            - generic [ref=e315]: find the perfect plan
+            - text: for you
+          - paragraph [ref=e316]: Receive a personalized recommendation based on your training goals and preferred training styles.
+          - link "Find your plan" [ref=e317] [cursor=pointer]:
+            - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=hero-cta&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+        - img "ladder coaches" [ref=e319]
+      - generic [ref=e321]:
+        - generic [ref=e322]:
+          - img "womans health award" [ref=e324]
+          - heading "WHAT PEOPLE LIKE YOU ARE SAYING" [level=3] [ref=e326]
+        - generic [ref=e328]:
+          - generic [ref=e331]:
+            - generic [ref=e332]: Michelle H.
+            - generic [ref=e333]: I needed structure in my life, I need someone to tell me what to do.
+          - generic [ref=e336]:
+            - generic [ref=e337]: Michael L.
+            - generic [ref=e338]: My coach in my ear pushing me to be better, not just physically, but mentally day in day out.
+          - generic [ref=e341]:
+            - generic [ref=e342]: Kelly C.
+            - generic [ref=e343]: Gave me the confidence to go to the gym, I know what to do now
+          - generic [ref=e346]:
+            - generic [ref=e347]: Ross B.
+            - generic [ref=e348]: It helps me be consistent. I have a coach in my ear, telling me what to do.
+          - generic [ref=e351]:
+            - generic [ref=e352]: Liz W.
+            - generic [ref=e353]: Do the workout like it is. It’s there for a reason. It’s programed.
+          - generic [ref=e356]:
+            - generic [ref=e357]: CC A.
+            - generic [ref=e358]: Honestly from the first workout I was like this is it. This is addictive, this is fun, this is very beneficial.
+      - generic [ref=e367]:
+        - generic [ref=e368]:
+          - generic [ref=e369]:
+            - heading "What you need" [level=4] [ref=e371]
+            - paragraph [ref=e384]: Jimmy V
+          - paragraph [ref=e385]: You think you only have 25-40 minute daily for your health/exercise? That is not a problem. You will have everything you need with this app. From timing every workout to having videos and a chat with the coaches. No gear? No problem. Suit yourself for an amazing experience.
+        - generic [ref=e386]:
+          - generic [ref=e387]:
+            - heading "Best coaching around" [level=4] [ref=e389]
+            - paragraph [ref=e402]: Reyez042287
+          - paragraph [ref=e403]: I've been working out for over 13 years and tried everything from personal trainers, crossfit, etc. This programming has changed my life. I’m stronger and able to lift heavier then I ever have and working out 6 days a week. My body alone has changed for the better in just the 2 short months i’ve been a member. And this team. let me tell you about this team that builds you up, challenges you daily and holds you accountable.
+        - generic [ref=e404]:
+          - generic [ref=e405]:
+            - heading "Amazing Workout Platform" [level=4] [ref=e407]
+            - paragraph [ref=e420]: Mdubb57
+          - paragraph [ref=e421]: The vibe and energy on the Ladders platform is unlike any other. I used to search to find strength workouts ahead of my workouts and try to mix and match body parts and splits. It's all taken care of for me thru the App. No thinking. Just work. Not always in the mood for it but Bobby and Joe push you thru it and you happy when it's over!
+        - generic [ref=e422]:
+          - generic [ref=e423]:
+            - heading "Elevate is Great!" [level=4] [ref=e425]
+            - paragraph [ref=e438]: Annie4273
+          - paragraph [ref=e439]: I joined Coach Elise's elevate team on Ladder and love the motivation and intention in her workouts and among the team members. The workouts are generally :0-40 minutes and they fly by thanks to Elise's pace and style of switching things up. I feel stronger already and look forward to the workouts every day!
+        - generic [ref=e440]:
+          - generic [ref=e441]:
+            - heading "This program checked all the boxes for me." [level=4] [ref=e443]
+            - paragraph [ref=e456]: JB140.6
+          - paragraph [ref=e457]: ✅ Structured Workouts ✅ Coached Sessions ✅ Workout from home ✅ Flexibility ✅ Accountability. Having coached workout sessions delivered every Sunday evening for the upcoming week is a lifesaver! Knowing my week is already planned allows me to stay focused and on track with my fitness goals.
+        - generic [ref=e458]:
+          - generic [ref=e459]:
+            - heading "Do Body and Bell" [level=4] [ref=e461]
+            - paragraph [ref=e474]: DarcyDP
+          - paragraph [ref=e475]: The workouts are extremely fun and motivating. I can't wait to login and see my workouts each day. Lauren is a great coach. She is smart, funny, raw, and unfiltered. It is well thought out programming at its best. She builds on what you have learned while keeping it fresh and engaging. I would highly recommend.
+        - generic [ref=e476]:
+          - generic [ref=e477]:
+            - heading "Alpha Wolfpack" [level=4] [ref=e479]
+            - paragraph [ref=e492]: mattyb5702
+          - paragraph [ref=e493]: Great personal training app for those with hectic schedules and no time to plan their own training sessions. Literally start the app and push ‘Start Workout' and you are being led through a training plan with tangible goal posts and noticeable strength increases. Highly recommend for time constrained athletes!
+        - generic [ref=e494]:
+          - generic [ref=e495]:
+            - heading "For Athletes!" [level=4] [ref=e497]
+            - paragraph [ref=e510]: Cashashworth
+          - paragraph [ref=e511]: Best training I've had since college athletics. If you're looking for fun and functional workouts that will push you, start with Body+Bell on the Ladder App. Coach Lauren is incredibly knowledgeable w/ no frills (in the best way possible). My best app investment ever.
+        - generic [ref=e512]:
+          - generic [ref=e513]:
+            - heading "Best training 'app', hands down" [level=4] [ref=e515]
+            - paragraph [ref=e528]: wbdenks
+          - paragraph [ref=e529]: "Calling this an 'app' undersells what it truly is: a gateway to amazing trainers (Lauren Kanski in particular!) and team members, with ever changing programming, and a ton of support to keep you motivated. I'm 50 days in, and have worked out 48 of them - not just because I want my 'badge' (I do), but because I look forward to the workouts."
+        - generic [ref=e530]:
+          - generic [ref=e531]:
+            - heading "Team Crews Control" [level=4] [ref=e533]
+            - paragraph [ref=e546]: Pr2rcan
+          - paragraph [ref=e547]: This app is amazing and my coach and team are even more amazing. Coach Andre has built an incredible program that's easy to follow, with clear coaching. The work outs are very challenging but do not be intimidated by them. Coach Andre will help you modify your work outs according to your fitness level and knowledge.
+        - generic [ref=e548]:
+          - generic [ref=e549]:
+            - heading "Exceeded expectations!" [level=4] [ref=e551]
+            - paragraph [ref=e564]: aàv
+          - paragraph [ref=e565]: I've been using the ladder app for a little over 2 months now and it has exceeded my expectations in every way. From the unique programming, coach engagement, the ladder community, it is one of the best fitness apps I've tried. Will be sticking with this plan for a while. Love the progress so far!
+        - generic [ref=e566]:
+          - generic [ref=e567]:
+            - heading "Great app for home workouts!" [level=4] [ref=e569]
+            - paragraph [ref=e582]: cannan138
+          - paragraph [ref=e583]: I signed up with Team Maximus. The app works great. Coaches set up the daily routine, client hits go! Ofers a great way to communicate with team coaches and other members. Plus, it integrates well with Apple Music to keep your playlist going.
+        - generic [ref=e584]:
+          - generic [ref=e585]:
+            - 'heading "Love #TeamBoundless" [level=4] [ref=e587]'
+            - paragraph [ref=e600]: Sodonne4
+          - paragraph [ref=e601]: Tried the free week trial and was hooked. Unbelievable value. You get new weekly workouts, coach videos, coaching and suggestions during the workouts, and chat support with your team and coaches. I thought I was in decent shape, but these workouts are a whole new kind of challenge. Absolutely love it!
+        - generic [ref=e602]:
+          - generic [ref=e603]:
+            - heading "The End All Of All Apps" [level=4] [ref=e605]
+            - paragraph [ref=e618]: Johnatlanticism
+          - paragraph [ref=e619]: I've been working out religiously for 10+ years. Always circuit training. I've used a lot of sites and apps, trust me. This one is hands down the best. My search for THE App is over. The layout is clean, a fresh week of workouts every Sunday night. You can't beat it. You just can't. So many different teams and coaches to go with your style, you can't go wrong. It's worth the price. I'm a member for life.
+        - generic [ref=e620]:
+          - generic [ref=e621]:
+            - heading "The best workout app out there!" [level=4] [ref=e623]
+            - paragraph [ref=e636]: TJ1TJ2TJ3
+          - paragraph [ref=e637]: Fantastic workout app. Fresh new workouts every week - 7 days a week! Super convenient as you can get a workout in on your own schedule which has helped me get in a workout in every day vs. relying on getting out to a physical gym, which wasn't happening 7 days a week. Highly recommend this app!
+        - generic [ref=e638]:
+          - generic [ref=e639]:
+            - heading "Climb with me" [level=4] [ref=e641]
+            - paragraph [ref=e654]: eormada
+          - paragraph [ref=e655]: Wow! Can I just say how awesome Andre is?! He makes you feel comfortable no matter what skill level you are. Good explanations and there is always a modification. I went from a few times a week to working out everyday. The workouts are varied and never a dull day. Also they are fast. Like around 30 minutes each. Been very happy and am seeing results.
+      - generic [ref=e657]:
+        - generic [ref=e658]:
+          - heading "100% FREE TRIAL, No credit card needed." [level=2] [ref=e659]
+          - img "ladder app" [ref=e661]
+        - link "Find your plan" [ref=e662] [cursor=pointer]:
+          - /url: /pricing
+      - generic [ref=e664]:
+        - heading "Still have questions?" [level=2] [ref=e665]
+        - generic [ref=e666]:
+          - generic [ref=e667]:
+            - generic [ref=e668] [cursor=pointer]: Do I need to give a credit card to start a trial?
+            - generic [ref=e674]:
+              - paragraph [ref=e858]: Nope! Ladder offers a 7 day, completely free test drive.
+              - paragraph [ref=e860]: Ladder will not ask for a credit card to start a trial. No payment info is collected until AFTER the free trial ends.
+          - generic [ref=e679]:
+            - generic [ref=e680] [cursor=pointer]: How do I find the right plan/program?
+            - generic [ref=e686]:
+              - paragraph [ref=e862]: Ladder features some of the best strength coaches in the world, each offering unique coaching and training styles.
+              - paragraph [ref=e864]:
+                - text: To find the right team/fitness plan, we recommend taking the
+                - link "team quiz" [ref=e865] [cursor=pointer]:
+                  - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage
+                - text: . This quiz will connect you with the best coach/team based on your goals and preferences.
+          - generic [ref=e692]:
+            - generic [ref=e693] [cursor=pointer]: Can I change plans after I make a choice?
+            - generic [ref=e699]:
+              - paragraph [ref=e867]: Yes! During your free trial, you can try as many teams as you would like. Our goal is for you to find the right match, we are confident that we have a team for everyone.
+              - paragraph [ref=e869]: For subscribed members, we offer the PRO Annual plan to get access to all teams whenever you want. For the PRO Monthly plan, you can change teams twice per month.
+          - generic [ref=e704]:
+            - generic [ref=e705] [cursor=pointer]: Is Ladder for people who work out at home or at the gym?
+            - paragraph [ref=e871]: Ladder members work out at home, at the gym, outside, or across all three. With Ladder your workout programming is in your pocket and ready when you are.
+          - generic [ref=e714]:
+            - generic [ref=e715] [cursor=pointer]: How is Ladder different from other fitness apps?
+            - generic [ref=e721]:
+              - paragraph [ref=e873]: Ladder is built for strength training and specifically for busy people who are already motivated to workout.
+              - paragraph [ref=e875]: This isn't just a library of random workout content. Ladder gives you a complete workout plan to help you maximize your workouts and achieve real results.
+              - paragraph [ref=e877]: With Ladder you'll know exactly what workout to do, with a daily workout plan that's programmed by an expert coach and new each week.
+              - paragraph [ref=e879]: "With Ladder, you get:"
+              - paragraph [ref=e881]: ✓ Results in less time
+              - paragraph [ref=e883]: ✓ New workouts every week
+              - paragraph [ref=e885]: ✓ A training plan that's always with you
+              - paragraph [ref=e887]: ✓ Real coaching
+              - paragraph [ref=e889]: The Ladder app is built specifically for progressive strength training, with in-ear coaching, video demonstrations and precise pacing built-in.
+              - paragraph [ref=e891]: And Ladder doesn't force its own music into your workouts.
+              - paragraph [ref=e893]: The Ladder app works seamlessly with Spotify and Apple Music to integrate your playlists into your workout experience - complete with volume control that automatically lowers the volume of your music when your coach is speaking and raises it when you're working hardest.
+          - button "show all FAQs" [ref=e745] [cursor=pointer]: Show All
+      - generic [ref=e747]:
+        - generic [ref=e748]:
+          - heading "Join a community" [level=3] [ref=e749]
+          - heading "THAT SHARES YOUR PASSION" [level=2] [ref=e750]
+          - paragraph [ref=e751]: Start your free 7 day trial now.
+          - link "Find your plan" [ref=e753] [cursor=pointer]:
+            - /url: https://www.joinladder.com/quiz?utm_medium=organic&utm_source=website&utm_campaign=homepage&utm_term=hero-cta&utm_content=homepagesurvey&variant=riddler_hybrid_og_v2&page=0
+        - img "community" [ref=e754]
+      - generic [ref=e755]:
+        - img "Ladder Logo" [ref=e758]
+        - generic [ref=e759]:
+          - generic [ref=e760]:
+            - generic [ref=e761]:
+              - heading "Pages" [level=2] [ref=e762]
+              - list [ref=e763]:
+                - listitem [ref=e764]:
+                  - link "Home" [ref=e765] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/
+                - listitem [ref=e766]:
+                  - link "Pricing" [ref=e767] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/pricing
+                - listitem [ref=e768]:
+                  - link "Free Workout Of The Day" [ref=e769] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/app/workout/today
+                - listitem [ref=e770]:
+                  - link "Ladder Shop" [ref=e771] [cursor=pointer]:
+                    - /url: https://shop.joinladder.com
+                - listitem [ref=e772]:
+                  - link "Find Your Plan" [ref=e773] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/quiz
+                - listitem [ref=e774]:
+                  - link "Help Center" [ref=e775] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/help-center
+                - listitem [ref=e776]:
+                  - link "Blog" [ref=e777] [cursor=pointer]:
+                    - /url: https://blog.joinladder.com
+                - listitem [ref=e778]:
+                  - link "Careers" [ref=e779] [cursor=pointer]:
+                    - /url: https://jobs.ashbyhq.com/ladder
+                - listitem [ref=e780]:
+                  - link "Ladder for Groups" [ref=e781] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/groups
+                - listitem [ref=e782]:
+                  - link "Consumer Health Privacy" [ref=e783] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/consumer-health-privacy
+            - generic [ref=e784]:
+              - heading "Programs" [level=2] [ref=e785]
+              - list [ref=e786]:
+                - listitem [ref=e787]:
+                  - link "Ascend" [ref=e788] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/ascend
+                - listitem [ref=e789]:
+                  - link "Align" [ref=e790] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/align
+                - listitem [ref=e791]:
+                  - link "Body & Bell" [ref=e792] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/body-and-bell
+                - listitem [ref=e793]:
+                  - link "Crews Control" [ref=e794] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/crews-control
+                - listitem [ref=e795]:
+                  - link "Define" [ref=e796] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/define
+                - listitem [ref=e797]:
+                  - link "Elevate" [ref=e798] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/elevate
+                - listitem [ref=e799]:
+                  - link "Endure" [ref=e800] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/endure
+                - listitem [ref=e801]:
+                  - link "Era" [ref=e802] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/era
+                - listitem [ref=e803]:
+                  - link "Evolve" [ref=e804] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/evolve
+                - listitem [ref=e805]:
+                  - link "Flourish" [ref=e806] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/flourish
+                - listitem [ref=e807]:
+                  - link "Forged" [ref=e808] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/forged
+                - listitem [ref=e809]:
+                  - link "Formation" [ref=e810] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/formation
+                - listitem [ref=e811]:
+                  - link "Ignite" [ref=e812] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/ignite
+                - listitem [ref=e813]:
+                  - link "Limitless" [ref=e814] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/limitless
+                - listitem [ref=e815]:
+                  - link "Maximus" [ref=e816] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/maximus
+                - listitem [ref=e817]:
+                  - link "Movewell" [ref=e818] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/movewell
+                - listitem [ref=e819]:
+                  - link "Project Alpha" [ref=e820] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/project-alpha
+                - listitem [ref=e821]:
+                  - link "Resilient" [ref=e822] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/resilient
+                - listitem [ref=e823]:
+                  - link "Transform" [ref=e824] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/transform
+                - listitem [ref=e825]:
+                  - link "Vantage" [ref=e826] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/vantage
+                - listitem [ref=e827]:
+                  - link "Varsity" [ref=e828] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/varsity
+                - listitem [ref=e829]:
+                  - link "Versa" [ref=e830] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/versa
+                - listitem [ref=e831]:
+                  - link "Vitality" [ref=e832] [cursor=pointer]:
+                    - /url: https://www.joinladder.com/team/vitality
+          - generic [ref=e833]:
+            - link [ref=e834] [cursor=pointer]:
+              - /url: https://tiktok.com/@joinladder
+              - img "tiktok" [ref=e835]
+            - link [ref=e836] [cursor=pointer]:
+              - /url: https://instagram.com/joinladder
+              - img "instagram" [ref=e837]
+            - link [ref=e838] [cursor=pointer]:
+              - /url: https://facebook.com/joinladder
+              - img "facebook" [ref=e839]
+            - link [ref=e840] [cursor=pointer]:
+              - /url: mailto:support@joinladder.com
+              - img "mail" [ref=e841]
+        - generic [ref=e842]:
+          - generic [ref=e843]: © 2026 Ladder Technologies, Inc.
+          - generic [ref=e844]:
+            - link "Terms" [ref=e845] [cursor=pointer]:
+              - /url: https://www.joinladder.com/terms
+            - generic [ref=e846]: •
+            - link "Privacy" [ref=e847] [cursor=pointer]:
+              - /url: https://www.joinladder.com/privacy
+            - generic [ref=e848]: •
+            - link "Consumer Health Privacy" [ref=e849] [cursor=pointer]:
+              - /url: https://www.joinladder.com/consumer-health-privacy
+            - generic [ref=e850]: •
+            - link "Sitemap" [ref=e851] [cursor=pointer]:
+              - /url: /sitemap
+    - button "👋" [ref=e853] [cursor=pointer]
+  - alert [ref=e855]
+```

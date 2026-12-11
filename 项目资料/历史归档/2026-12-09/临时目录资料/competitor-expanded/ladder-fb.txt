@@ -1,0 +1,317 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: (current) [(1) Facebook](https://www.facebook.com/joinladder/)
+### Page
+- Page URL: https://www.facebook.com/joinladder/
+- Page Title: (1) Facebook
+- Console: 1 errors, 3 warnings
+### Snapshot
+```yaml
+- generic [ref=e5]:
+  - banner:
+    - generic [ref=e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "搜索 Facebook" [ref=e20] [cursor=pointer]
+    - navigation "Facebook" [ref=e24]:
+      - list [ref=e25]:
+        - listitem [ref=e26]:
+          - link "首页" [ref=e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e33]:
+          - link "Reels" [ref=e36] [cursor=pointer]:
+            - /url: /reel/?s=tab
+        - listitem [ref=e41]:
+          - link "好友" [ref=e44] [cursor=pointer]:
+            - /url: /friends/
+        - listitem [ref=e48]:
+          - link "小组" [ref=e51] [cursor=pointer]:
+            - /url: /groups/
+    - navigation "账户控制选项和设置" [ref=e56]:
+      - button "Facebook 菜单" [ref=e61] [cursor=pointer]
+      - button "Messenger" [ref=e68] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "通知，1条未读" [ref=e75] [cursor=pointer]
+        - button [aria-hidden] [ref=e78] [cursor=pointer]:
+          - generic [ref=e79]:
+            - generic [ref=e80]: 未读通知数量
+            - generic [aria-hidden] [ref=e81]: "1"
+      - button "账户，你的主页" [ref=e84] [cursor=pointer]:
+        - img "你的个人主页" [ref=e86]
+  - main [ref=e102]:
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - link "查看主页封面照片" [ref=e115] [cursor=pointer]:
+          - /url: https://www.facebook.com/photo/?fbid=536599545136655&set=a.536599541803322
+        - generic [ref=e123]:
+          - link "Ladder" [ref=e127] [cursor=pointer]:
+            - /url: https://www.facebook.com/photo/?fbid=536599575136652&set=a.536599531803323&__tn__=%3C
+            - img "Ladder" [ref=e129]
+          - generic [ref=e135]:
+            - generic [ref=e137]:
+              - generic [ref=e140]:
+                - button "Ladder" [ref=e145] [cursor=pointer]
+                - generic [ref=e148]:
+                  - link [ref=e149] [cursor=pointer]:
+                    - /url: https://www.facebook.com/joinladder/followers/
+                    - strong [ref=e150]: 13 万
+                    - text: 位粉丝
+                  - text: •
+                  - link [ref=e151] [cursor=pointer]:
+                    - /url: https://www.facebook.com/joinladder/following/
+                    - text: 关注
+                    - strong [ref=e152]: "2"
+                    - text: 人
+              - generic [ref=e155]:
+                - link "详细了解" [ref=e158] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fladder.fit%2FLadder%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH3_bypfCecXh49c7vqG9Vd8BmKQmx6EPo1rxi0TQzTABhasrtyp44xh66exh_aem_dr_0yvWtU-maoBmTTag-Nw&h=AUDDnDfmI6zSrtuDYB8WTCgH-mQATGu_zKjraMk3Rl6avZOQ32lNNvv2s2KqNXDtvxBeLZ9n70F41ggrIBLGWsKV4JDBCint97hJXdG5o8A41Mn0Ooq2Vy6IzI6je6SbzQecWJfCXPU
+                - button "发消息" [ref=e164] [cursor=pointer]
+                - button "关注" [ref=e171] [cursor=pointer]
+            - generic [ref=e175]: The fitness app that gives you a workout plan, every day. Get weekly programming, an expert coach, a
+            - list "精选详情" [ref=e180]:
+              - listitem [ref=e181]:
+                - button "运动与健身指导，类别" [ref=e185] [cursor=pointer]: 运动与健身指导
+      - generic [ref=e194]:
+        - tablist [ref=e202]:
+          - generic:
+            - generic:
+              - generic [ref=e204]: 展开
+              - tab "全部" [selected] [ref=e210] [cursor=pointer]
+              - tab "简介" [ref=e214] [cursor=pointer]
+              - tab "Reels" [ref=e218] [cursor=pointer]
+              - tab "照片" [ref=e222] [cursor=pointer]
+              - tab "粉丝" [ref=e226] [cursor=pointer]
+              - tab "更多个人主页版块" [ref=e230] [cursor=pointer]:
+                - generic [ref=e231]: 展开
+        - button "个人主页设置“查看更多”选项" [ref=e239] [cursor=pointer]
+    - generic [ref=e248]:
+      - generic [ref=e252]:
+        - generic [ref=e254]:
+          - generic [ref=e258]:
+            - heading "详细信息" [level=2] [ref=e263]
+            - list "详细信息" [ref=e265]:
+              - button "86% 推荐（28 条点评）" [ref=e266] [cursor=pointer]:
+                - listitem [ref=e271]:
+                  - generic [ref=e272]: 86% 推荐（28 条点评）
+              - listitem [ref=e278]:
+                - link "1005 E St Elmo Rd, Austin, TX, United States, 78745" [ref=e281] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.bing.com%2Fmaps%2Fdefault.aspx%3Fv%3D2%26pc%3DFACEBK%26mid%3D8100%26where1%3D30.21574325673%252C%2520-97.760639190674%26FORM%3DFBKPL1%26name%3D1005%2520E%2520St%2520Elmo%2520Rd%252C%2520Austin%252C%2520TX%252C%2520United%2520States%252C%252078745%26mkt%3Den-US%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHy0R5nu3BfqxVAL-M1fhPYGDwie3OxxeLrTJbN5C6xLYKi7wFJ24nVTns0H1_aem_XXKFG_7XxWR3pktwa_2oxA&h=AUA531-NpnoJEqe0FZdWv63HYb-TJW3UtIx_xtSXngMNH3BnaY9euYWAh3ad2X30v5Q9p2j2PQBYDTZrwOCMp782fecmqaHHuTpyfPnkqy34Upn7oS9Lq1qhT55izZcrv_iFzR_YzQ
+          - generic [ref=e285]:
+            - heading "链接" [level=2] [ref=e290]
+            - list "链接" [ref=e292]:
+              - listitem [ref=e297]:
+                - link "ladder.fit" [ref=e301] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=http%3A%2F%2Fladder.fit%2FLadder%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH3_bypfCecXh49c7vqG9Vd8BmKQmx6EPo1rxi0TQzTABhasrtyp44xh66exh_aem_dr_0yvWtU-maoBmTTag-Nw&h=AUAzoTTpZgbEURkc9LmJm91h_wovnLijjFZ3Lyy4h9FgFxCulNQDZePfVAgyTAJfp0H43ZO2eDip0hEmmiDHieG7eni8xuU469-HeIH-LYfI37kuYW7DbO4C0SAFmtWh__qMmjK_ew
+          - generic [ref=e305]:
+            - heading "联系方式" [level=2] [ref=e310]
+            - list "联系方式" [ref=e312]:
+              - listitem [ref=e317]:
+                - link "hello@joinladder.com" [ref=e320] [cursor=pointer]:
+                  - /url: mailto:hello@joinladder.com
+              - listitem [ref=e325]:
+                - generic [ref=e326]:
+                  - generic [ref=e327]: Messenger，
+                  - button "Ladder，Messenger" [ref=e328] [cursor=pointer]: Ladder
+        - generic [ref=e332]:
+          - generic [ref=e339]:
+            - heading [level=2] [ref=e341]:
+              - link "照片" [ref=e344] [cursor=pointer]:
+                - /url: https://www.facebook.com/joinladder/photos
+            - link "查看所有照片" [ref=e349] [cursor=pointer]:
+              - /url: https://www.facebook.com/joinladder/photos
+          - generic [ref=e354]:
+            - link [aria-hidden] [ref=e357] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839532179310&set=pb.100063598417984.-2207520000
+            - link [aria-hidden] [ref=e363] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839528845977&set=pb.100063598417984.-2207520000
+            - link [aria-hidden] [ref=e369] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839525512644&set=pb.100063598417984.-2207520000
+            - link [aria-hidden] [ref=e375] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839522179311&set=pb.100063598417984.-2207520000
+            - link [aria-hidden] [ref=e381] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839518845978&set=pb.100063598417984.-2207520000
+            - link [aria-hidden] [ref=e387] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839515512645&set=pb.100063598417984.-2207520000
+            - link [aria-hidden] [ref=e393] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839512179312&set=pb.100063598417984.-2207520000
+            - link [aria-hidden] [ref=e399] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839508845979&set=pb.100063598417984.-2207520000
+            - link [aria-hidden] [ref=e405] [cursor=pointer]:
+              - /url: /photo/?fbid=1832839505512646&set=pb.100063598417984.-2207520000
+        - contentinfo "Facebook" [ref=e409]:
+          - list [ref=e411]:
+            - listitem [ref=e412]:
+              - link "隐私政策" [ref=e413] [cursor=pointer]:
+                - /url: /privacy/policy/?entry_point=comet_dropdown
+              - generic [ref=e414]: ·
+            - listitem [ref=e416]:
+              - link "服务条款" [ref=e417] [cursor=pointer]:
+                - /url: /policies?ref=pf
+              - generic [ref=e418]: ·
+            - listitem [ref=e420]:
+              - link "广告" [ref=e421] [cursor=pointer]:
+                - /url: /business/
+              - generic [ref=e422]: ·
+            - listitem [ref=e424]:
+              - link "Ad Choices" [ref=e425] [cursor=pointer]:
+                - /url: /help/568137493302217
+              - generic [ref=e431]: ·
+            - listitem [ref=e433]:
+              - link "Cookie" [ref=e434] [cursor=pointer]:
+                - /url: /policies/cookies/
+              - generic [ref=e435]: ·
+            - listitem [ref=e437]:
+              - button "更多页脚链接" [ref=e438] [cursor=pointer]: 更多
+      - generic [ref=e439]:
+        - generic [ref=e443]:
+          - heading "帖子" [level=2] [ref=e447]
+          - button "筛选条件" [ref=e452] [cursor=pointer]
+        - generic [ref=e458]:
+          - 'article "Ladder 4天 分享对象： 公开 pov: the world’s best coaches 可能是包含下列内容的图片：运动服. 没有照片描述。. 没有照片描述。. 可能是包含下列内容的图片：运动服. 可能是包含下列内容的图片：一人或多人、一群人在健身和运动服 可能是包含下列内容的图片：运动服 没有照片描述。 没有照片描述。 可能是包含下列内容的图片：运动服 可能是包含下列内容的图片：一人或多人、一群人在健身和运动服, 还剩8项内容 分享了帖子 赞：148位用户 大爱：69位用户" [ref=e465]':
+            - generic [ref=e473]:
+              - generic [ref=e475]:
+                - link "Ladder" [ref=e479] [cursor=pointer]:
+                  - /url: https://www.facebook.com/joinladder?__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=%3C%3C%2CP-R
+                  - img "Ladder" [ref=e481]
+                - generic [ref=e486]:
+                  - heading [level=2] [ref=e490]:
+                    - link "Ladder" [ref=e496] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder?__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=-UC%2CP-R
+                  - generic [ref=e500]:
+                    - generic [ref=e504]:
+                      - generic [aria-hidden] [ref=e505]: 4天，4天前
+                      - generic [aria-hidden] [ref=e506]: 2026年12月3日周四06:50
+                      - link "4天，4天前" [ref=e507] [cursor=pointer]:
+                        - /url: https://www.facebook.com/joinladder/posts/pfbid0iBSBg5N3ho52AYk6o8RxjkbFzgwbugppeLkirntN6u4gw8rThTsyYpf1SxwzoNNgl?__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=%2CO%2CP-R
+                        - text: 4天
+                    - generic [ref=e508]: ·
+                    - img "分享对象： 公开" [ref=e515]
+                - button "可对Ladder的这篇帖子执行的操作" [ref=e523] [cursor=pointer]
+              - generic [ref=e527]:
+                - generic [ref=e528]: "pov: the world’s best coaches"
+                - link "查看翻译" [ref=e538] [cursor=pointer]:
+                  - /url: "#"
+                - generic [ref=e541]:
+                  - generic [ref=e542]: 可能是包含下列内容的图片：运动服. 没有照片描述。. 没有照片描述。. 可能是包含下列内容的图片：运动服. 可能是包含下列内容的图片：一人或多人、一群人在健身和运动服
+                  - generic [ref=e544]:
+                    - link "可能是包含下列内容的图片：运动服" [ref=e546] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=1832839515512645&set=pcb.1832839595512637&__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=*b0H-R
+                    - link "没有照片描述。" [ref=e551] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=1832839502179313&set=pcb.1832839595512637&__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=*b1H-R
+                    - link "没有照片描述。" [ref=e556] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=1832839528845977&set=pcb.1832839595512637&__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=*b2H-R
+                    - link "可能是包含下列内容的图片：运动服" [ref=e561] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=1832839512179312&set=pcb.1832839595512637&__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=*b3H-R
+                    - link "可能是包含下列内容的图片：一人或多人、一群人在健身和运动服, 还剩8项内容" [ref=e566] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=1832839505512646&set=pcb.1832839595512637&__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=*b4H-R
+                      - generic: "+8"
+                - generic [ref=e570]: 分享了帖子
+              - generic [ref=e573]:
+                - generic [ref=e577]:
+                  - generic [ref=e578]:
+                    - button "给Ladder的帖子留下心情：赞" [ref=e579] [cursor=pointer]:
+                      - generic [ref=e580]: "217"
+                    - button "给Ladder的帖子留下心情" [ref=e586] [cursor=pointer]
+                  - button "评论Ladder的帖子，4条评论" [ref=e590] [cursor=pointer]:
+                    - generic [ref=e591]: "4"
+                  - button "分享Ladder的帖子，18次分享" [ref=e597] [cursor=pointer]:
+                    - generic [ref=e598]: "18"
+                  - toolbar "查看留下心情的用户" [ref=e604]:
+                    - generic [ref=e605]:
+                      - button "赞：148位用户" [ref=e609] [cursor=pointer]
+                      - button "大爱：69位用户" [ref=e613] [cursor=pointer]
+                - generic [ref=e614]:
+                  - button "查看更多评论" [ref=e618] [cursor=pointer]
+                  - article "评论者：Tammy Dailey-Drabenstadt4天前" [ref=e624]:
+                    - link [aria-hidden] [ref=e628] [cursor=pointer]:
+                      - /url: https://www.facebook.com/tammy.drabenstadt?comment_id=Y29tbWVudDoxODMyODM5NTk1NTEyNjM3XzI5MTAwODE1MTkzNzMyMDQ%3D&__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=R-R
+                    - generic [ref=e634]:
+                      - generic [ref=e635]:
+                        - generic [ref=e638]:
+                          - generic [ref=e639]:
+                            - link "Tammy Dailey-Drabenstadt" [ref=e643] [cursor=pointer]:
+                              - /url: https://www.facebook.com/tammy.drabenstadt?comment_id=Y29tbWVudDoxODMyODM5NTk1NTEyNjM3XzI5MTAwODE1MTkzNzMyMDQ%3D&__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=R-R
+                            - generic [ref=e647]:
+                              - generic [ref=e648]: ·
+                              - generic [ref=e652]:
+                                - generic [aria-hidden] [ref=e653]: 2026年12月3日周四09:56
+                                - link "4天" [ref=e655] [cursor=pointer]:
+                                  - /url: https://www.facebook.com/joinladder/posts/pfbid0iBSBg5N3ho52AYk6o8RxjkbFzgwbugppeLkirntN6u4gw8rThTsyYpf1SxwzoNNgl?comment_id=2910081519373204&__cft__[0]=AZhH-CAND6RK9fCTRMQ8OHGJ_D-OUp45hW0_XS7zWjSfxQbh5suqEpZ0rdUL2qdq1LCfnRzD8GLgSExbDTQJTRKl7oDEzq9CHMe88EivPihgU8oVXTqfxJWaGQ3SZOK30HT9hDhUU8KJcdc8fqX4m3GxS1VBGOF6s1_-rZsOEEQvwzZDdHnFZU_1B-k&__tn__=R-R
+                          - generic [ref=e660]:
+                            - text: GOAT
+                            - img "🔥" [ref=e662]
+                            - img "🔥" [ref=e664]
+                            - img "🔥" [ref=e666]
+                        - button "隐藏或举报此项" [ref=e671] [cursor=pointer]
+                      - generic [ref=e675]:
+                        - generic [ref=e679]:
+                          - button "赞" [ref=e681] [cursor=pointer]:
+                            - img "赞" [ref=e683]
+                          - button "留下心情" [ref=e685] [cursor=pointer]
+                        - button "踩评论" [ref=e689] [cursor=pointer]
+                        - button "回复" [ref=e694] [cursor=pointer]
+                        - button "查看翻译" [ref=e697] [cursor=pointer]
+                  - generic [ref=e703]:
+                    - button "切换到其他个人主页或公共主页" [ref=e705] [cursor=pointer]
+                    - generic [ref=e719]:
+                      - generic [ref=e723]:
+                        - textbox "写评论…" [ref=e724]:
+                          - paragraph [ref=e725]
+                        - generic: 写评论…
+                      - list [ref=e727]:
+                        - listitem [ref=e728]:
+                          - button "用虚拟形象贴图评论" [ref=e730] [cursor=pointer]
+                        - listitem [ref=e732]:
+                          - button "插入表情" [ref=e734] [cursor=pointer]
+                        - listitem [ref=e738]:
+                          - button "附加照片或视频" [ref=e740] [cursor=pointer]
+                        - listitem [ref=e742]:
+                          - button "用动图评论" [ref=e744] [cursor=pointer]
+                        - listitem [ref=e746]:
+                          - button "用贴图评论" [ref=e748] [cursor=pointer]
+          - generic [ref=e751]:
+            - article [ref=e752]:
+              - status "正在加载..." [ref=e753]
+            - article [ref=e766]:
+              - status "正在加载..." [ref=e767]
+  - button "新消息" [ref=e782] [cursor=pointer]
+```

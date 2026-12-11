@@ -1,0 +1,1099 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "approx_char_count": 15415,
+    "has_more": false,
+    "ranges": [
+      {
+        "actual_range": "A1:G13",
+        "cells": [
+          [
+            {
+              "cell_styles": {
+                "background_color": "#DDEBF7",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "平台"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#DDEBF7",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "原标题／内容名称"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#DDEBF7",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "发布账号"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#DDEBF7",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "内容类型"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#DDEBF7",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "原始内容链接（点击打开）"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#DDEBF7",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "访问说明"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#DDEBF7",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "center",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "发布日期"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Meta广告资料库"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "品牌广告｜资料库编号1324156818652081"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "广告卡片"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.facebook.com/ads/library/?id=1324156818652081",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "本次浏览器已核对广告卡片；访问状态可能随地区、登录或广告状态变化。 素材原始发布日期未知；广告显示开始投放日期：2025-10-13。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Meta广告资料库"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "品牌广告｜资料库编号1547696619192601"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "广告卡片"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.facebook.com/ads/library/?id=1547696619192601",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已在广告资料库页面核对编号与账号；视频未完整播放。 素材原始发布日期未知；广告显示开始投放日期：2025-03-08。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Meta广告资料库"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "联名广告｜资料库编号1287937086852147"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "ArielYu.Fit和Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "广告卡片"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.facebook.com/ads/library/?id=1287937086852147",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "本次浏览器已核对联名账号与广告卡片；视频未完整播放。 素材原始发布日期未知；广告显示开始投放日期：2026-05-15。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "YouTube"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Welcome to Fitbod. Start you strength journey today."
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官方发布｜视频"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.youtube.com/watch?v=X4OP4REgJAE",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2025-01-24"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "YouTube"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Don''t Skip Glute Day #fitbodapp #aifitness #legday #aifitnessapp #bestfitnessapp #bestaifitnessapp"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官方发布｜短视频"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.youtube.com/shorts/bOiBNA2e15c",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2025-10-16"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "YouTube"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "How to stay FIT 101 with Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官方发布｜短视频"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.youtube.com/shorts/PBgiUXEXgJ0",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2025-09-04"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "YouTube"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Doing everything I can to stay active while healing from this broken thumb with the help of Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官方发布｜短视频"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.youtube.com/shorts/VlKgINYcJkI",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2025-09-03"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "YouTube"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Upgrade to smarter training with Fitbod and Brock Convington"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官方发布｜短视频"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.youtube.com/shorts/qpMwGMKt_hQ",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2025-09-02"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "YouTube"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Back to strength, one session at a time with Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官方发布｜短视频"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.youtube.com/shorts/vf2tVLyowX8",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2025-09-01"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "YouTube"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod customizes workouts that adjust to your location, gear, and goals."
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官方发布｜短视频"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://www.youtube.com/shorts/WhNKroYzyEo",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2025-08-28"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官网内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官方文章"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已打开原站文章。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2026-04-10"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "官网内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod 官网首页"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "Fitbod"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "产品宣传页面"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#1765C1",
+                "font_line": "underline",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "rich_text": [
+                {
+                  "link": "https://fitbod.me/",
+                  "text": "打开原始内容",
+                  "type": "link"
+                }
+              ],
+              "value": "打开原始内容"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "@",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已打开原站。 发布日期未查到准确日期。"
+            },
+            {
+              "cell_styles": {
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "number_format": "yyyy-mm-dd",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            }
+          ]
+        ],
+        "col_indices": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        "range": "A1:G13",
+        "row_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "truncated": false
+      }
+    ],
+    "returned_cell_count": 91,
+    "revision": 41,
+    "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

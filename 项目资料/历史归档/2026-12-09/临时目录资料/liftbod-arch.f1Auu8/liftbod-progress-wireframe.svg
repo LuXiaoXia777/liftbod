@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1082" viewBox="0 0 880 1082" role="img" aria-label="Liftbod 进展页线框图">
+<rect x="0" y="0" width="880" height="1082" rx="0" fill="#F2F7F3" stroke="none" stroke-width="1"/>
+<text x="30" y="41" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="29" font-weight="700" fill="#142923" text-anchor="start">进展页线框</text>
+<text x="30" y="68" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="400" fill="#4F645C" text-anchor="start">iPhone · 首发页面结构与目标记录状态</text>
+<rect x="30" y="87" width="400" height="960" rx="31" fill="#F5F8F6" stroke="#142923" stroke-width="2"/>
+<rect x="183" y="101" width="94" height="17" rx="9" fill="#142923" stroke="none" stroke-width="1"/>
+<text x="52" y="115" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#142923" text-anchor="start">9:41</text>
+<path d="M381 108h10 M381 112h14" fill="none" stroke="#142923" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="399" y="105" width="14" height="8" rx="2" fill="none" stroke="#142923" stroke-width="1"/>
+<text x="50" y="156" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#142923" text-anchor="start">进展</text>
+<rect x="50" y="174" width="360" height="160" rx="16" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="67" y="201" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#142923" text-anchor="start">目标进展</text>
+<rect x="315" y="184" width="77" height="25" rx="12.5" fill="#EDF5EF" stroke="none" stroke-width="1"/>
+<text x="353.5" y="201.5" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#142923" text-anchor="middle">增肌</text>
+<text x="67" y="224" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#4F645C" text-anchor="start">体重</text>
+<text x="154" y="224" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="start">起点 · 11月26日</text>
+<text x="281" y="224" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="start">最近 · 12月9日</text>
+<text x="156" y="249" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#142923" text-anchor="start">63.8 kg</text>
+<text x="283" y="249" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#142923" text-anchor="start">64.2 kg</text>
+<line x1="67" y1="260" x2="394" y2="260" stroke="#CAD7D0" stroke-width="1"/>
+<text x="67" y="282" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#4F645C" text-anchor="start">体脂率</text>
+<text x="156" y="282" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#4F645C" text-anchor="start">—</text>
+<text x="283" y="282" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#142923" text-anchor="start">22.1%</text>
+<rect x="67" y="295" width="110" height="27" rx="13.5" fill="#205542" stroke="none" stroke-width="1"/>
+<text x="122.0" y="313.5" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">添加新记录</text>
+<rect x="50" y="348" width="360" height="438" rx="16" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="67" y="376" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#142923" text-anchor="start">训练概览</text>
+<rect x="248" y="358" width="48" height="26" rx="13.0" fill="#205542" stroke="none" stroke-width="1"/>
+<text x="272.0" y="376.0" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">周</text>
+<rect x="301" y="358" width="43" height="26" rx="13.0" fill="#EDF5EF" stroke="none" stroke-width="1"/>
+<text x="322.5" y="376.0" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#142923" text-anchor="middle">月</text>
+<rect x="348" y="358" width="43" height="26" rx="13.0" fill="#EDF5EF" stroke="none" stroke-width="1"/>
+<text x="369.5" y="376.0" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#142923" text-anchor="middle">年</text>
+<text x="103" y="407" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#142923" text-anchor="middle">3 次</text>
+<text x="103" y="429" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="middle">训练次数</text>
+<text x="230" y="407" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#142923" text-anchor="middle">1 时 45 分</text>
+<text x="230" y="429" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="middle">训练总时长</text>
+<text x="354" y="407" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#142923" text-anchor="middle">28 组</text>
+<text x="354" y="429" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="middle">完成组数</text>
+<line x1="67" y1="441" x2="393" y2="441" stroke="#CAD7D0" stroke-width="1"/>
+<text x="67" y="459" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#4F645C" text-anchor="start">训练时长</text>
+<line x1="75" y1="520" x2="382" y2="520" stroke="#CAD7D0" stroke-width="1"/>
+<rect x="89" y="494" width="20" height="26" rx="2" fill="#83A694" stroke="none" stroke-width="1"/>
+<text x="99" y="540" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="middle">一</text>
+<rect x="132" y="477" width="20" height="43" rx="2" fill="#205542" stroke="none" stroke-width="1"/>
+<text x="142" y="540" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="middle">二</text>
+<rect x="175" y="489" width="20" height="31" rx="2" fill="#83A694" stroke="none" stroke-width="1"/>
+<text x="185" y="540" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="middle">三</text>
+<rect x="218" y="517" width="20" height="3" rx="2" fill="#DCE6DF" stroke="none" stroke-width="1"/>
+<text x="228" y="540" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="middle">四</text>
+<rect x="261" y="517" width="20" height="3" rx="2" fill="#DCE6DF" stroke="none" stroke-width="1"/>
+<text x="271" y="540" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="middle">五</text>
+<rect x="304" y="517" width="20" height="3" rx="2" fill="#DCE6DF" stroke="none" stroke-width="1"/>
+<text x="314" y="540" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="middle">六</text>
+<rect x="347" y="517" width="20" height="3" rx="2" fill="#DCE6DF" stroke="none" stroke-width="1"/>
+<text x="357" y="540" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="400" fill="#4F645C" text-anchor="middle">日</text>
+<rect x="66" y="553" width="328" height="217" rx="14" fill="#EDF5EF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="82" y="582" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#142923" text-anchor="start">周期回顾</text>
+<text x="82" y="611" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#142923" text-anchor="start">全身力量训练</text>
+<rect x="260" y="593" width="118" height="25" rx="13" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="319" y="611" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#205542" text-anchor="middle">8/8 场 · 已达标</text>
+<line x1="82" y1="625" x2="378" y2="625" stroke="#CAD7D0" stroke-width="1"/>
+<text x="82" y="648" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#4F645C" text-anchor="start">代表动作 · 杠铃卧推</text>
+<text x="82" y="673" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#142923" text-anchor="start">40 kg × 8 次 → 45 kg × 8 次</text>
+<text x="82" y="698" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="start">同期体重  63.8 → 64.2 kg</text>
+<rect x="82" y="720" width="130" height="32" rx="16.0" fill="#205542" stroke="none" stroke-width="1"/>
+<text x="147.0" y="741.0" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">继续这套计划</text>
+<rect x="50" y="801" width="360" height="174" rx="16" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="67" y="830" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#142923" text-anchor="start">动作进步</text>
+<rect x="285" y="811" width="107" height="28" rx="14" fill="#EDF5EF" stroke="none" stroke-width="1"/>
+<text x="332" y="830" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#142923" text-anchor="middle">杠铃卧推</text>
+<path d="M365 821l4 4 4-4" fill="none" stroke="#4F645C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="860" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#4F645C" text-anchor="start">12月7日</text>
+<text x="161" y="860" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#142923" text-anchor="start">45 kg × 8 次</text>
+<path d="M384 851l5 5-5 5" fill="none" stroke="#4F645C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="68" y1="873" x2="390" y2="873" stroke="#CAD7D0" stroke-width="1"/>
+<text x="68" y="898" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#4F645C" text-anchor="start">11月29日</text>
+<text x="161" y="898" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#142923" text-anchor="start">42.5 kg × 8 次</text>
+<path d="M384 889l5 5-5 5" fill="none" stroke="#4F645C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="68" y1="909" x2="390" y2="909" stroke="#CAD7D0" stroke-width="1"/>
+<text x="68" y="934" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#4F645C" text-anchor="start">11月26日</text>
+<text x="161" y="934" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#142923" text-anchor="start">40 kg × 8 次</text>
+<path d="M384 925l5 5-5 5" fill="none" stroke="#4F645C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="51" y1="988" x2="409" y2="988" stroke="#CAD7D0" stroke-width="1"/>
+<text x="105" y="1011" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#4F645C" text-anchor="middle">训练</text>
+<text x="229" y="1011" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#4F645C" text-anchor="middle">日历</text>
+<text x="355" y="1011" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#205542" text-anchor="middle">进展</text>
+<rect x="183" y="1030" width="94" height="4" rx="2" fill="#142923" stroke="none" stroke-width="1"/>
+<text x="498" y="117" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="22" font-weight="700" fill="#142923" text-anchor="start">目标进展的三种记录状态</text>
+<text x="498" y="143" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#4F645C" text-anchor="start">身体记录一直对照起点与最近一次。</text>
+<path d="M431 233H458V195H484" fill="none" stroke="#205542" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="458" cy="233" r="3" fill="#205542" stroke="none"/>
+<rect x="482" y="164" width="368" height="105" rx="14" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="499" y="193" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#142923" text-anchor="start">还没有记录</text>
+<text x="499" y="217" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="start">先记一次体重，可同时填写体脂率。</text>
+<rect x="499" y="231" width="107" height="25" rx="12.5" fill="#205542" stroke="none" stroke-width="1"/>
+<text x="552.5" y="248.5" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">记录起点</text>
+<rect x="482" y="284" width="368" height="105" rx="14" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="499" y="313" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#142923" text-anchor="start">只有起点</text>
+<text x="499" y="337" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="start">显示起点日期与已填写的数值。</text>
+<rect x="499" y="351" width="107" height="25" rx="12.5" fill="#205542" stroke="none" stroke-width="1"/>
+<text x="552.5" y="368.5" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">添加新记录</text>
+<text x="621" y="368" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#142923" text-anchor="start">63.8 kg  ·  11月26日</text>
+<rect x="482" y="404" width="368" height="105" rx="14" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="499" y="433" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#142923" text-anchor="start">已有可对照记录</text>
+<text x="499" y="457" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="start">并排显示起点与最近一次。</text>
+<rect x="499" y="471" width="107" height="25" rx="12.5" fill="#205542" stroke="none" stroke-width="1"/>
+<text x="552.5" y="488.5" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">添加新记录</text>
+<text x="621" y="488" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#142923" text-anchor="start">63.8 kg  →  64.2 kg</text>
+<rect x="482" y="529" width="368" height="119" rx="14" fill="#EDF5EF" stroke="#9CB5A6" stroke-width="1"/>
+<text x="499" y="557" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#142923" text-anchor="start">照片和围度对照 · 评审方案</text>
+<text x="499" y="582" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="start">后续可按目标选择同条件照片或同位置围度。</text>
+<rect x="500" y="598" width="143" height="33" rx="8" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<rect x="654" y="598" width="178" height="33" rx="8" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="571" y="620" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#142923" text-anchor="middle">照片 · 起点／最近</text>
+<text x="743" y="620" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#142923" text-anchor="middle">围度 · 起点／最近</text>
+<rect x="482" y="668" width="368" height="128" rx="14" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="499" y="696" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#142923" text-anchor="start">页面联动</text>
+<circle cx="506" cy="721" r="4" fill="#205542" stroke="none"/>
+<text x="519" y="725" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#142923" text-anchor="start">周／月／年只切换训练概览。</text>
+<circle cx="506" cy="747" r="4" fill="#205542" stroke="none"/>
+<text x="519" y="751" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#142923" text-anchor="start">点击柱子查看对应期间的训练时长。</text>
+<circle cx="506" cy="773" r="4" fill="#205542" stroke="none"/>
+<text x="519" y="777" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="400" fill="#142923" text-anchor="start">动作进步按所选动作回看已保存记录。</text>
+<rect x="482" y="816" width="368" height="213" rx="14" fill="#FFFFFF" stroke="#CAD7D0" stroke-width="1"/>
+<text x="499" y="847" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#142923" text-anchor="start">周期回顾 · 进行中</text>
+<text x="499" y="878" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#142923" text-anchor="start">全身力量训练</text>
+<rect x="738" y="859" width="91" height="25" rx="12.5" fill="#EDF5EF" stroke="none" stroke-width="1"/>
+<text x="783.5" y="876.5" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#142923" text-anchor="middle">5/8 场</text>
+<line x1="499" y1="891" x2="832" y2="891" stroke="#CAD7D0" stroke-width="1"/>
+<text x="499" y="917" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="start">还有待练场次</text>
+<rect x="499" y="933" width="117" height="30" rx="15.0" fill="#205542" stroke="none" stroke-width="1"/>
+<text x="557.5" y="953.0" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">调整训练日</text>
+<text x="499" y="994" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="400" fill="#4F645C" text-anchor="start">有同期身体记录时，展示已有数据。</text>
+</svg>

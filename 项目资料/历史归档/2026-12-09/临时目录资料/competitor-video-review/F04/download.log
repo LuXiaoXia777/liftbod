@@ -1,0 +1,9 @@
+[youtube] Extracting URL: https://www.youtube.com/shorts/hZBIFjbaaIw
+[youtube] hZBIFjbaaIw: Downloading webpage
+[youtube] hZBIFjbaaIw: Downloading android vr player API JSON
+[info] hZBIFjbaaIw: Downloading subtitles: en
+[info] hZBIFjbaaIw: Downloading 1 format(s): 695+251
+Deleting existing file /tmp/competitor-video-review/F04/source.en.vtt
+[info] Writing video subtitles to: /tmp/competitor-video-review/F04/source.en.vtt
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests

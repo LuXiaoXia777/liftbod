@@ -1,0 +1,10 @@
+{
+  "imagesPerLanguage": 92,
+  "passed": [
+    "embedded live language switch",
+    "birthdate retained",
+    "training weight retained",
+    "Chinese and English gallery images"
+  ],
+  "errors": []
+}

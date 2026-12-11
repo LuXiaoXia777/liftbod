@@ -1,0 +1,182 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldS2YwpSD",
+        "name": "展开说明",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "id": "fldObCWJyV",
+        "name": "最近编辑",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "updated_at"
+      },
+      {
+        "default_value": null,
+        "id": "fldPrRjH1i",
+        "name": "建议协作方",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldrUa38gr",
+        "multiple": false,
+        "name": "大标签",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "产品调研"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "运营投放"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "功能交互"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldaSOeeCu",
+        "name": "后续要确认什么",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldMf0OOfx",
+        "name": "依据链接",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldHdoQzjq",
+        "name": "一句话回答",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldf2gGXt4",
+        "name": "问题",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldArZHiit",
+        "name": "资料核对日期",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "文档已明确仅代表需求有依据，不代表已开发、上线或验证有效。",
+        "id": "fld2QhooB2",
+        "multiple": false,
+        "name": "信息状态",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "文档已明确"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "方案待验证"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "规则待确认"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "信息待补充"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "版本需对齐"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "id": "fldtKGw57q",
+        "name": "汇报重点",
+        "type": "checkbox"
+      },
+      {
+        "default_value": null,
+        "id": "fldzey8s3Z",
+        "name": "来源章节",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldHQg3095",
+        "name": "主题",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldVowZlio",
+        "name": "排序",
+        "style": {
+          "percentage": false,
+          "precision": 0,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      }
+    ],
+    "total": 14
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

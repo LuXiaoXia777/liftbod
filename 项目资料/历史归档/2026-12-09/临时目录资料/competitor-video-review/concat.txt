@@ -1,0 +1,7 @@
+file '/tmp/competitor-video-review/F01/audio.wav'
+file '/tmp/competitor-video-review/F02/audio.wav'
+file '/tmp/competitor-video-review/H03/audio.wav'
+file '/tmp/competitor-video-review/L01/audio.wav'
+file '/tmp/competitor-video-review/L02/audio.wav'
+file '/tmp/competitor-video-review/L03/audio.wav'
+file '/tmp/competitor-video-review/L04/audio.wav'

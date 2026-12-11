@@ -1,0 +1,2154 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+- 34: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=3)
+- 35: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 36: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 37: (current) [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=joinladder&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+### Page
+- Page URL: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=joinladder&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc
+- Page Title: 广告资料库
+### Snapshot
+```yaml
+- generic [ref=e12]:
+  - generic [ref=e15]:
+    - link "Meta 广告资料库" [ref=e18] [cursor=pointer]:
+      - /url: /ads/library/?source=fb-logo
+    - generic [ref=e21]: 广告资料库
+    - menuitem "广告资料库报告" [ref=e24] [cursor=pointer]
+    - menuitem "广告资料库 API" [ref=e27] [cursor=pointer]
+    - menuitem "品牌内容" [ref=e30] [cursor=pointer]
+    - menuitem "Open navigation panel" [ref=e33] [cursor=pointer]
+  - generic [ref=e41]:
+    - combobox "美国" [ref=e45] [cursor=pointer]
+    - combobox "所有广告" [ref=e59] [cursor=pointer]
+    - generic [ref=e73]:
+      - generic [ref=e80]:
+        - generic [ref=e81]: 按关键词或广告主搜索
+        - generic [ref=e92]:
+          - searchbox "按关键词或广告主搜索" [ref=e100]: joinladder
+          - button "清除" [ref=e102] [cursor=pointer]
+      - button "已保存的搜索条件" [ref=e108] [cursor=pointer]
+  - dialog [ref=e116]:
+    - generic [ref=e117]:
+      - link [ref=e122] [cursor=pointer]:
+        - /url: /61595608642153
+        - text: Lu Summer
+      - menuitem [ref=e123] [cursor=pointer]
+    - generic [ref=e127]:
+      - generic [ref=e128]:
+        - heading [level=4] [ref=e130]: 广告资料库
+        - menuitem [ref=e132] [cursor=pointer]:
+          - heading [level=4] [ref=e134]: 广告资料库报告
+        - menuitem [ref=e136] [cursor=pointer]:
+          - heading [level=4] [ref=e138]: 广告资料库 API
+        - menuitem [ref=e140] [cursor=pointer]:
+          - heading [level=4] [ref=e142]: 品牌内容
+      - separator [ref=e143]
+      - generic [ref=e144]:
+        - menuitem [ref=e146] [cursor=pointer]:
+          - heading [level=4] [ref=e148]: 系统状态
+        - menuitem [ref=e150] [cursor=pointer]:
+          - heading [level=4] [ref=e152]: 订阅邮件更新
+        - menuitem [ref=e154] [cursor=pointer]:
+          - heading [level=4] [ref=e156]: CSV 导出内容
+        - menuitem [ref=e158] [cursor=pointer]:
+          - heading [level=4] [ref=e160]: 常见问题
+        - menuitem [ref=e162] [cursor=pointer]:
+          - heading [level=4] [ref=e164]: 关于广告和数据使用
+        - menuitem [ref=e166] [cursor=pointer]:
+          - heading [level=4] [ref=e168]: 隐私
+        - menuitem [ref=e170] [cursor=pointer]:
+          - heading [level=4] [ref=e172]: 条款
+        - menuitem [ref=e174] [cursor=pointer]:
+          - heading [level=4] [ref=e176]: Cookie
+  - generic [ref=e177]:
+    - generic [ref=e214]:
+      - generic [ref=e220]:
+        - heading "约250条结果" [level=3] [ref=e222]
+        - generic [ref=e224]:
+          - text: 这些结果包含匹配你
+          - strong [ref=e225]: 搜索关键词
+          - text: 的广告。
+      - generic [ref=e226]:
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - button "筛选条件" [ref=e237] [cursor=pointer]
+            - generic [ref=e246]:
+              - generic [ref=e247]: 排序
+              - combobox "排序" [ref=e257] [cursor=pointer]:
+                - generic [ref=e258]: 排序方式
+            - button "保存搜索条件" [ref=e267] [cursor=pointer]
+          - generic [ref=e278]:
+            - generic [ref=e279]:
+              - strong [ref=e280]: 投放状态
+              - text: ：正在投放的广告
+            - button "移除" [ref=e281] [cursor=pointer]
+        - generic [ref=e290]:
+          - generic [ref=e292]:
+            - generic [ref=e294]:
+              - generic [ref=e295]:
+                - generic [ref=e296]: 投放中
+                - generic [ref=e306]: 资料库编号：1275280095069959
+                - generic [ref=e309]: 2026年8月17日开始投放
+                - generic [ref=e311]: 平台
+              - button "打开下拉菜单" [ref=e333] [cursor=pointer]
+            - button "查看广告详情" [ref=e340] [cursor=pointer]
+            - separator [ref=e345]
+            - generic [ref=e350]:
+              - generic [ref=e352]:
+                - img "Ladder" [ref=e353]
+                - generic [ref=e355]:
+                  - generic [ref=e356]:
+                    - link "Kelly Matthews" [ref=e357] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e358] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e362]:
+                    - strong [ref=e364]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e365]:
+                - button [ref=e368]:
+                  - generic [ref=e369]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e381]:
+                  - button "播放视频" [ref=e383] [cursor=pointer]
+                  - generic [ref=e385]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:30
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e387] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D081726-evergreen-km-evergreen-8.10-a-strength-plan-mg-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-8.10-a-strength-plan-mg-pp%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf5oEecerJlt9tw56ghsgetgMPohAvJNmGVCsTyr4McFVIiHfNWHa7x1ZPc0A_aem_gukm5s2Yi783Jr8P4rfxEg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e388]:
+                    - generic [ref=e389]:
+                      - button "WWW.JOINLADDER.COM" [ref=e391]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e394]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "查看详情" [ref=e397]
+          - generic [ref=e403]:
+            - generic [ref=e405]:
+              - generic [ref=e406]:
+                - generic [ref=e407]: 投放中
+                - generic [ref=e417]: 资料库编号：2258309931652807
+                - generic [ref=e420]: 2026年7月8日开始投放
+                - generic [ref=e422]: 平台
+                - generic [ref=e442]: 欧盟境内广告信息公示
+              - button "打开下拉菜单" [ref=e453] [cursor=pointer]
+            - button "查看广告详情" [ref=e460] [cursor=pointer]
+            - separator [ref=e465]
+            - generic [ref=e470]:
+              - generic [ref=e472]:
+                - img "Ladder" [ref=e473]
+                - generic [ref=e475]:
+                  - link "Ladder" [ref=e476] [cursor=pointer]:
+                    - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e480]:
+                    - strong [ref=e482]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e483]:
+                - button "\"I shifted to strength training, and everything changed for me - how I feel. How I move. How I perform in every area of my life.\" - Hilary Duff, Ladder member" [ref=e486]
+                - group "Video player" [ref=e498]:
+                  - button "播放视频" [ref=e500] [cursor=pointer]
+                  - generic [ref=e502]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:29
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e504] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D070626-evergreen-hd-evergreen-7.6-hduff-mel-b-said-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-7.6-hduff-mel-b-said%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfqT7ptLI9uf2KBEU1W2oJjsdVrMYZNnr-hXx1XsiK9g6HuKATakmEVhuSd1Y_aem_2xYkGI5NlQxD2SLFrpTCgA&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e505]:
+                    - generic [ref=e506]:
+                      - button "JOINLADDER.COM" [ref=e508]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e511]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即注册" [ref=e514]
+          - generic [ref=e520]:
+            - generic [ref=e522]:
+              - generic [ref=e523]:
+                - generic [ref=e524]: 投放中
+                - generic [ref=e534]: 资料库编号：1283409179875847
+                - generic [ref=e537]: 2026年4月22日开始投放
+                - generic [ref=e539]: 平台
+              - button "打开下拉菜单" [ref=e561] [cursor=pointer]
+            - button "查看广告详情" [ref=e568] [cursor=pointer]
+            - separator [ref=e573]
+            - generic [ref=e578]:
+              - generic [ref=e580]:
+                - img "Ladder" [ref=e581]
+                - generic [ref=e583]:
+                  - generic [ref=e584]:
+                    - link "Kelly Matthews" [ref=e585] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e586] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e590]:
+                    - strong [ref=e592]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e593]:
+                - button [ref=e596]:
+                  - generic [ref=e597]: Ladder keeps Hilary consistent. Strength training changed how she feels, moves, and performs.Start your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e609]:
+                  - button "播放视频" [ref=e611] [cursor=pointer]
+                  - generic [ref=e613]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:09
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e615] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D042126-evergreen-km-evergreen-hduffpulldown-pp-core-km-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-km-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-hduffpulldown-pp%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf1O7cygt1Z6iZoAbYpBa6hYEu_hc5M1dob2vYkLYW0PRrTQRgh1br0bMm2dQ_aem_vtS7NQVQ5IG7Trq5qGSAyg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e616]:
+                    - generic [ref=e617]:
+                      - button "JOINLADDER.COM" [ref=e619]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e622]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e625]
+          - generic [ref=e631]:
+            - generic [ref=e633]:
+              - generic [ref=e634]:
+                - generic [ref=e635]: 投放中
+                - generic [ref=e645]: 资料库编号：856624690180125
+                - generic [ref=e648]: 2026年5月17日开始投放
+                - generic [ref=e650]: 平台
+                - generic [ref=e670]: 欧盟境内广告信息公示
+              - button "打开下拉菜单" [ref=e681] [cursor=pointer]
+            - button "查看广告详情" [ref=e688] [cursor=pointer]
+            - separator [ref=e693]
+            - generic [ref=e698]:
+              - generic [ref=e700]:
+                - img "Ladder" [ref=e701]
+                - generic [ref=e703]:
+                  - generic [ref=e704]:
+                    - link "melissafromladder" [ref=e705] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Fmelissafromladder%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfMzjkYcnfexnaXyYSN6YWxIaNSKKRK5Z61vqwD-yFiEASCgPvqsT5Z1jsfvA_aem_8kj8hk0fRdBr2TPUAzBeeg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                    - text: 和
+                    - link "Ladder" [ref=e706] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e710]:
+                    - strong [ref=e712]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e713]:
+                - button [ref=e716]:
+                  - generic [ref=e717]: Strength training engineered to sculpt your curves into an hourglass physique with barbells, dumbbells and machines. This is the app for you!4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e729]:
+                  - button "播放视频" [ref=e731] [cursor=pointer]
+                  - generic [ref=e733]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:40
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e735] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D051426-evergreen-melissa-evergreen-5.11-hduff-sportsillustrated-3-core-melissa-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-melissa-demo-f-2645-exclfan%26utm_content%3Dmelissa-evergreen-5.11-hduff-sportsillustrated-3%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf1O7cygt1Z6iZoAbYpBa6hYEu_hc5M1dob2vYkLYW0PRrTQRgh1br0bMm2dQ_aem_vtS7NQVQ5IG7Trq5qGSAyg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e736]:
+                    - generic [ref=e737]:
+                      - button "JOINLADDER.COM" [ref=e739]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e742]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e745]
+          - generic [ref=e751]:
+            - generic [ref=e753]:
+              - generic [ref=e754]:
+                - generic [ref=e755]: 投放中
+                - generic [ref=e765]: 资料库编号：1508080024440687
+                - generic [ref=e768]: 2026年4月29日开始投放
+                - generic [ref=e770]: 平台
+              - button "打开下拉菜单" [ref=e800] [cursor=pointer]
+            - button "查看广告详情" [ref=e807] [cursor=pointer]
+            - separator [ref=e812]
+            - generic [ref=e817]:
+              - generic [ref=e819]:
+                - img "Ladder" [ref=e820]
+                - generic [ref=e822]:
+                  - generic [ref=e823]:
+                    - link "Nicole Winter" [ref=e824] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100064802689397/
+                    - text: 和
+                    - link "Ladder" [ref=e825] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e829]:
+                    - strong [ref=e831]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e832]:
+                - button [ref=e835]:
+                  - generic [ref=e836]: Strength training that helps you take the next step in your fitness journey. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e848]:
+                  - button "播放视频" [ref=e850] [cursor=pointer]
+                  - generic [ref=e852]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:14
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e854] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fmovewell%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D041326-evergreen-nw-evergreen-4.7-start-monday-jh-1-core-nicole-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-nicole-demo-f-2645-exclfan%26utm_content%3Dnw-evergreen-4.7-start-monday-jh-1-pp%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf1O7cygt1Z6iZoAbYpBa6hYEu_hc5M1dob2vYkLYW0PRrTQRgh1br0bMm2dQ_aem_vtS7NQVQ5IG7Trq5qGSAyg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e855]:
+                    - generic [ref=e856]:
+                      - button "JOINLADDER.COM" [ref=e858]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e861]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e864]
+          - generic [ref=e870]:
+            - generic [ref=e872]:
+              - generic [ref=e873]:
+                - generic [ref=e874]: 投放中
+                - generic [ref=e884]: 资料库编号：2064854347726648
+                - generic [ref=e887]: 2026年9月29日开始投放
+                - generic [ref=e889]: 平台
+              - button "打开下拉菜单" [ref=e911] [cursor=pointer]
+            - button "查看广告详情" [ref=e918] [cursor=pointer]
+            - separator [ref=e923]
+            - generic [ref=e928]:
+              - generic [ref=e930]:
+                - img "Ladder" [ref=e931]
+                - generic [ref=e933]:
+                  - generic [ref=e934]:
+                    - link "stevieanngriffin" [ref=e935] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Fstevieanngriffin%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzNx82kV5I5BGSJ35myyBty_yZpiKG_lalu9r-8sv5xstMY8CdtghQXhjWOM_aem_M904VqwHCMAykcCuqZd5UQ&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                    - text: 和
+                    - link "Ladder" [ref=e936] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e940]:
+                    - strong [ref=e942]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e943]:
+                - button [ref=e946]:
+                  - generic [ref=e947]: Strength training that helps you take the next step in your fitness journey. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e959]:
+                  - button "播放视频" [ref=e961] [cursor=pointer]
+                  - generic [ref=e963]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:24
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e965] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Fignite%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D092926-evergreen-sg-evergreen-9.21-one-week-free-mg_partner-core-stevie-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-stevie-demo-f-2645-exclfan%26utm_content%3Dsg-evergreen-9.21-one-week-free-mg_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfqT7ptLI9uf2KBEU1W2oJjsdVrMYZNnr-hXx1XsiK9g6HuKATakmEVhuSd1Y_aem_2xYkGI5NlQxD2SLFrpTCgA&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e966]:
+                    - generic [ref=e967]:
+                      - button "WWW.JOINLADDER.COM" [ref=e969]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e972]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e975]
+          - generic [ref=e981]:
+            - generic [ref=e983]:
+              - generic [ref=e984]:
+                - generic [ref=e985]: 投放中
+                - generic [ref=e995]: 资料库编号：2171449860390636
+                - generic [ref=e998]: 2026年10月13日开始投放
+                - generic [ref=e1000]: 平台
+              - button "打开下拉菜单" [ref=e1022] [cursor=pointer]
+            - button "查看广告详情" [ref=e1029] [cursor=pointer]
+            - separator [ref=e1034]
+            - generic [ref=e1039]:
+              - generic [ref=e1041]:
+                - img "Ladder" [ref=e1042]
+                - generic [ref=e1044]:
+                  - generic [ref=e1045]:
+                    - link "Kelly Matthews" [ref=e1046] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e1047] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e1051]:
+                    - strong [ref=e1053]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1054]:
+                - button [ref=e1057]:
+                  - generic [ref=e1058]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e1070]:
+                  - button "播放视频" [ref=e1072] [cursor=pointer]
+                  - generic [ref=e1074]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:22
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e1076] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D101226-evergreen-km-evergreen-9.28-can-you-survive-jh_partner-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-9.28-can-you-survive-jh_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfkTKmrItPBhTUBXlrhl_CO6GSEOG3qP-1kTUdx1VP9k-Y0wwFwtIbswpSic0_aem_ztUVvv1o2eLM8HyjQemvxw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e1077]:
+                    - generic [ref=e1078]:
+                      - button "WWW.JOINLADDER.COM" [ref=e1080]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e1083]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "查看详情" [ref=e1086]
+          - generic [ref=e1092]:
+            - generic [ref=e1094]:
+              - generic [ref=e1095]:
+                - generic [ref=e1096]: 投放中
+                - generic [ref=e1106]: 资料库编号：25578971691779625
+                - generic [ref=e1109]: 2026年9月15日开始投放
+                - generic [ref=e1111]: 平台
+              - button "打开下拉菜单" [ref=e1133] [cursor=pointer]
+            - button "查看广告详情" [ref=e1140] [cursor=pointer]
+            - separator [ref=e1145]
+            - generic [ref=e1150]:
+              - generic [ref=e1152]:
+                - img "Ladder" [ref=e1153]
+                - generic [ref=e1155]:
+                  - link "Ladder" [ref=e1156] [cursor=pointer]:
+                    - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e1160]:
+                    - strong [ref=e1162]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1163]:
+                - button "\"I shifted to strength training, and everything changed for me - how I feel. How I move. How I perform in every area of my life.\" - Hilary Duff, Ladder member" [ref=e1166]
+                - group "Video player" [ref=e1178]:
+                  - button "播放视频" [ref=e1180] [cursor=pointer]
+                  - generic [ref=e1182]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 1:01
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e1184] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D-evergreen-hd-evergreen-4.21-hero-campaign-core-hilary-demo-f-26-45-exclfan-lead-placement%26utm_term%3Dcore-hilary-demo-f-26-45-exclfan%26utm_content%3Dhd-evergreen-4.21-hero-campaign%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIowGt2LavOl3ghObmYjRWlqq57cu5AFYbOx_JSLsnmkBlsoJ1A4Zz5_c0N0_aem_z1GvTG7XMp13C-ZK84_Tog&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e1185]:
+                    - generic [ref=e1186]:
+                      - button "JOINLADDER.COM" [ref=e1188]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e1191]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即注册" [ref=e1194]
+          - generic [ref=e1200]:
+            - generic [ref=e1202]:
+              - generic [ref=e1203]:
+                - generic [ref=e1204]: 投放中
+                - generic [ref=e1214]: 资料库编号：1721318488970913
+                - generic [ref=e1217]: 2026年10月13日开始投放
+                - generic [ref=e1219]: 平台
+              - button "打开下拉菜单" [ref=e1241] [cursor=pointer]
+            - button "查看广告详情" [ref=e1248] [cursor=pointer]
+            - separator [ref=e1253]
+            - generic [ref=e1258]:
+              - generic [ref=e1260]:
+                - img "Ladder" [ref=e1261]
+                - generic [ref=e1263]:
+                  - generic [ref=e1264]:
+                    - link "Kelly Matthews" [ref=e1265] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e1266] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e1270]:
+                    - strong [ref=e1272]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1273]:
+                - button [ref=e1276]:
+                  - generic [ref=e1277]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e1289]:
+                  - button "播放视频" [ref=e1291] [cursor=pointer]
+                  - generic [ref=e1293]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:29
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e1295] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D101226-evergreen-km-evergreen-10.5-random-vs-sticking-to-a-plan-av_partner-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-10.5-random-vs-sticking-to-a-plan-av_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzNx82kV5I5BGSJ35myyBty_yZpiKG_lalu9r-8sv5xstMY8CdtghQXhjWOM_aem_M904VqwHCMAykcCuqZd5UQ&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e1296]:
+                    - generic [ref=e1297]:
+                      - button "WWW.JOINLADDER.COM" [ref=e1299]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e1302]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e1305]
+          - generic [ref=e1311]:
+            - generic [ref=e1313]:
+              - generic [ref=e1314]:
+                - generic [ref=e1315]: 投放中
+                - generic [ref=e1325]: 资料库编号：2442872329470151
+                - generic [ref=e1328]: 2026年4月29日开始投放
+                - generic [ref=e1330]: 平台
+              - button "打开下拉菜单" [ref=e1360] [cursor=pointer]
+            - button "查看广告详情" [ref=e1367] [cursor=pointer]
+            - separator [ref=e1372]
+            - generic [ref=e1377]:
+              - generic [ref=e1379]:
+                - img "Ladder" [ref=e1380]
+                - generic [ref=e1382]:
+                  - generic [ref=e1383]:
+                    - link "Nicole Winter" [ref=e1384] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100064802689397/
+                    - text: 和
+                    - link "Ladder" [ref=e1385] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e1389]:
+                    - strong [ref=e1391]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1392]:
+                - button [ref=e1395]:
+                  - generic [ref=e1396]: Strength training that helps you take the next step in your fitness journey. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e1408]:
+                  - button "播放视频" [ref=e1410] [cursor=pointer]
+                  - generic [ref=e1412]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:14
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e1414] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fmovewell%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D041326-evergreen-nw-evergreen-4.7-start-monday-jh-3-core-nicole-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-nicole-demo-f-2645-exclfan%26utm_content%3Dnw-evergreen-4.7-start-monday-jh-3-pp%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfMzjkYcnfexnaXyYSN6YWxIaNSKKRK5Z61vqwD-yFiEASCgPvqsT5Z1jsfvA_aem_8kj8hk0fRdBr2TPUAzBeeg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e1415]:
+                    - generic [ref=e1416]:
+                      - button "JOINLADDER.COM" [ref=e1418]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e1421]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e1424]
+          - generic [ref=e1430]:
+            - generic [ref=e1432]:
+              - generic [ref=e1433]:
+                - generic [ref=e1434]: 投放中
+                - generic [ref=e1444]: 资料库编号：1665917445220327
+                - generic [ref=e1447]: 2026年9月14日开始投放
+                - generic [ref=e1449]: 平台
+              - button "打开下拉菜单" [ref=e1471] [cursor=pointer]
+            - button "查看广告详情" [ref=e1478] [cursor=pointer]
+            - separator [ref=e1483]
+            - generic [ref=e1488]:
+              - generic [ref=e1490]:
+                - img "Ladder" [ref=e1491]
+                - generic [ref=e1493]:
+                  - generic [ref=e1494]:
+                    - link "maiahenryfit" [ref=e1495] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Fmaiahenryfit%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf5oEecerJlt9tw56ghsgetgMPohAvJNmGVCsTyr4McFVIiHfNWHa7x1ZPc0A_aem_gukm5s2Yi783Jr8P4rfxEg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                    - text: 和
+                    - link "Ladder" [ref=e1496] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e1500]:
+                    - strong [ref=e1502]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1503]:
+                - button [ref=e1506]:
+                  - generic [ref=e1507]: Solid, sweaty pilates workouts in a short amount of time that get real results. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e1519]:
+                  - button "播放视频" [ref=e1521] [cursor=pointer]
+                  - generic [ref=e1523]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:44
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e1525] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Fdefine%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D091426-evergreen-mh-evergreen-9.7-you-thought-jh_partner-core-mh-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-mh-demo-f-2645-exclfan%26utm_content%3Dmh-evergreen-9.7-you-thought-jh_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf1O7cygt1Z6iZoAbYpBa6hYEu_hc5M1dob2vYkLYW0PRrTQRgh1br0bMm2dQ_aem_vtS7NQVQ5IG7Trq5qGSAyg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e1526]:
+                    - generic [ref=e1527]:
+                      - button "WWW.JOINLADDER.COM" [ref=e1529]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e1532]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e1535]
+          - generic [ref=e1541]:
+            - generic [ref=e1543]:
+              - generic [ref=e1544]:
+                - generic [ref=e1545]: 投放中
+                - generic [ref=e1555]: 资料库编号：1730511428313271
+                - generic [ref=e1558]: 2026年4月29日开始投放
+                - generic [ref=e1560]: 平台
+                - generic [ref=e1580]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e1591] [cursor=pointer]
+            - button "查看广告详情" [ref=e1598] [cursor=pointer]
+            - separator [ref=e1603]
+            - generic [ref=e1608]:
+              - generic [ref=e1611]:
+                - img "Ladder" [ref=e1612]
+                - generic [ref=e1614]:
+                  - link "Ladder" [ref=e1615] [cursor=pointer]:
+                    - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e1619]:
+                    - strong [ref=e1621]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1623]:
+                - button "\"I shifted to strength training, and everything changed for me - how I feel. How I move. How I perform in every area of my life.\" - Hilary Duff, Ladder member" [ref=e1626]
+                - link [ref=e1629] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D042226-evergreen-hd-evergreen-4.21-hduff-weights-hands-on-hip-static-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-4.21-hduff-weights-hands-on-hip-static%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIowGt2LavOl3ghObmYjRWlqq57cu5AFYbOx_JSLsnmkBlsoJ1A4Zz5_c0N0_aem_z1GvTG7XMp13C-ZK84_Tog&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e1631]:
+                    - generic [ref=e1632]:
+                      - generic:
+                        - button
+                      - button "Start Your Free Trial, No Credit Card" [ref=e1634]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Sign Up" [ref=e1637]
+          - generic [ref=e1643]:
+            - generic [ref=e1645]:
+              - generic [ref=e1646]:
+                - generic [ref=e1647]: 投放中
+                - generic [ref=e1657]: 资料库编号：1411351110800069
+                - generic [ref=e1660]: 2026年4月27日开始投放
+                - generic [ref=e1662]: 平台
+              - button "打开下拉菜单" [ref=e1684] [cursor=pointer]
+            - button "查看广告详情" [ref=e1691] [cursor=pointer]
+            - separator [ref=e1696]
+            - generic [ref=e1701]:
+              - generic [ref=e1704]:
+                - img "Ladder" [ref=e1705]
+                - generic [ref=e1707]:
+                  - link "Ladder" [ref=e1708] [cursor=pointer]:
+                    - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e1712]:
+                    - strong [ref=e1714]: 赞助内容
+                    - generic:
+                      - strong
+              - button [ref=e1719]:
+                - generic [ref=e1720]: When Hilary shifted to strength training, everything changed for her — how she feels, how she moves, how she performs in every area of her life. “Being able to carry my kids and give my best on stage, all while feeling confident in my body, is everything. I’ve never felt so confident and so strong, and that confidence makes all the difference.”– Hilary DuffGet started today — and join Hilary Duff and 400,000 strong women on Ladder.
+              - generic [ref=e1724]:
+                - generic [aria-hidden]:
+                  - button [disabled]
+                - generic [ref=e1727]:
+                  - generic [ref=e1731]:
+                    - link [ref=e1732] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D042526-evergreen-hd-evergreen-4.25-static-quote-carousel-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-4.25-static-quote-carousel%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfp6fx_xfMNimdLTBbGGy2TJ-O8l8BWoMjEF28pCRGZdmArWUH_V4zyLxXqMk_aem_KBrfiJKSwL-3dg_F2yfbLA&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                      - generic [ref=e1734]:
+                        - generic [ref=e1735]:
+                          - button "JOINLADDER.COM" [ref=e1737]
+                          - button "Start Your Free Trial, No Credit Card" [ref=e1740]
+                          - generic:
+                            - button
+                          - generic:
+                            - button
+                        - button "Sign Up" [ref=e1743]
+                    - button [ref=e1750]
+                  - generic [ref=e1756]:
+                    - link [ref=e1757] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D042526-evergreen-hd-evergreen-4.25-static-quote-carousel-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-4.25-static-quote-carousel%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfMzjkYcnfexnaXyYSN6YWxIaNSKKRK5Z61vqwD-yFiEASCgPvqsT5Z1jsfvA_aem_8kj8hk0fRdBr2TPUAzBeeg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                      - generic [ref=e1759]:
+                        - generic [ref=e1760]:
+                          - button "JOINLADDER.COM" [ref=e1762]
+                          - button "Start Your Free Trial, No Credit Card" [ref=e1765]
+                          - generic:
+                            - button
+                          - generic:
+                            - button
+                        - button "Sign Up" [ref=e1768]
+                    - button [ref=e1775]
+                  - generic [ref=e1781]:
+                    - link [ref=e1782] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D042526-evergreen-hd-evergreen-4.25-static-quote-carousel-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-4.25-static-quote-carousel%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzNx82kV5I5BGSJ35myyBty_yZpiKG_lalu9r-8sv5xstMY8CdtghQXhjWOM_aem_M904VqwHCMAykcCuqZd5UQ&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                      - generic [ref=e1784]:
+                        - generic [ref=e1785]:
+                          - button [ref=e1787]:
+                            - generic [ref=e1788]: JOINLADDER.COM
+                          - button [ref=e1790]:
+                            - generic [ref=e1791]: Start Your Free Trial, No Credit Card
+                        - button [ref=e1793]:
+                          - generic [ref=e1794]: Sign Up
+                    - button [ref=e1800]
+                  - generic [ref=e1806]:
+                    - link [ref=e1807] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D042526-evergreen-hd-evergreen-4.25-static-quote-carousel-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-4.25-static-quote-carousel%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfMzjkYcnfexnaXyYSN6YWxIaNSKKRK5Z61vqwD-yFiEASCgPvqsT5Z1jsfvA_aem_8kj8hk0fRdBr2TPUAzBeeg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                      - generic [ref=e1809]:
+                        - generic [ref=e1810]:
+                          - button [ref=e1812]:
+                            - generic [ref=e1813]: JOINLADDER.COM
+                          - button [ref=e1815]:
+                            - generic [ref=e1816]: Start Your Free Trial, No Credit Card
+                        - button [ref=e1818]:
+                          - generic [ref=e1819]: Sign Up
+                    - button [ref=e1825]
+                  - generic [ref=e1831]:
+                    - link [ref=e1832] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D042526-evergreen-hd-evergreen-4.25-static-quote-carousel-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-4.25-static-quote-carousel%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf5oEecerJlt9tw56ghsgetgMPohAvJNmGVCsTyr4McFVIiHfNWHa7x1ZPc0A_aem_gukm5s2Yi783Jr8P4rfxEg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                      - generic [ref=e1834]:
+                        - generic [ref=e1835]:
+                          - button [ref=e1837]:
+                            - generic [ref=e1838]: JOINLADDER.COM
+                          - button [ref=e1840]:
+                            - generic [ref=e1841]: Start Your Free Trial, No Credit Card
+                        - button [ref=e1843]:
+                          - generic [ref=e1844]: Sign Up
+                    - button [ref=e1850]
+                - button "下一行" [ref=e1854] [cursor=pointer]
+          - generic [ref=e1858]:
+            - generic [ref=e1860]:
+              - generic [ref=e1861]:
+                - generic [ref=e1862]: 投放中
+                - generic [ref=e1872]: 资料库编号：1228695519327475
+                - generic [ref=e1875]: 2026年9月2日开始投放
+                - generic [ref=e1877]: 平台
+                - generic [ref=e1897]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e1908] [cursor=pointer]
+            - button "查看广告详情" [ref=e1915] [cursor=pointer]
+            - separator [ref=e1920]
+            - generic [ref=e1925]:
+              - generic [ref=e1928]:
+                - img "Ladder" [ref=e1929]
+                - generic [ref=e1931]:
+                  - link "Ladder" [ref=e1932] [cursor=pointer]:
+                    - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e1936]:
+                    - strong [ref=e1938]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1940]:
+                - button "I shifted to strength training, and everything changed for me - how I feel. How I move. How I perform in every area of my life." [ref=e1943]
+                - link [ref=e1946] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D042125-evergreen-hd-evergreen-hduff-wall-sit-static-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-hduff-wall-sit-static%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzNx82kV5I5BGSJ35myyBty_yZpiKG_lalu9r-8sv5xstMY8CdtghQXhjWOM_aem_M904VqwHCMAykcCuqZd5UQ&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e1948]:
+                    - generic [ref=e1949]:
+                      - generic:
+                        - button
+                      - button "Start Your Free Trial, No Credit Card" [ref=e1951]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Sign Up" [ref=e1954]
+          - generic [ref=e1960]:
+            - generic [ref=e1962]:
+              - generic [ref=e1963]:
+                - generic [ref=e1964]: 投放中
+                - generic [ref=e1974]: 资料库编号：1131004006566171
+                - generic [ref=e1977]: 2026年11月9日开始投放
+                - generic [ref=e1979]: 平台
+              - button "打开下拉菜单" [ref=e2001] [cursor=pointer]
+            - button "查看广告详情" [ref=e2008] [cursor=pointer]
+            - separator [ref=e2013]
+            - generic [ref=e2018]:
+              - generic [ref=e2020]:
+                - img "Ladder" [ref=e2021]
+                - generic [ref=e2023]:
+                  - generic [ref=e2024]:
+                    - link "Kelly Matthews" [ref=e2025] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e2026] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2030]:
+                    - strong [ref=e2032]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2033]:
+                - button [ref=e2036]:
+                  - generic [ref=e2037]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2049]:
+                  - button "播放视频" [ref=e2051] [cursor=pointer]
+                  - generic [ref=e2053]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:28
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2055] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D110926-evergreen-km-evergreen-11.2-kelly-matthews-plan-equals-results-mg_partner-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-11.2-kelly-matthews-plan-equals-results-mg_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfkTKmrItPBhTUBXlrhl_CO6GSEOG3qP-1kTUdx1VP9k-Y0wwFwtIbswpSic0_aem_ztUVvv1o2eLM8HyjQemvxw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2056]:
+                    - generic [ref=e2057]:
+                      - button "WWW.JOINLADDER.COM" [ref=e2059]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2062]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即注册" [ref=e2065]
+          - generic [ref=e2071]:
+            - generic [ref=e2073]:
+              - generic [ref=e2074]:
+                - generic [ref=e2075]: 投放中
+                - generic [ref=e2085]: 资料库编号：1472116344984755
+                - generic [ref=e2088]: 2026年9月21日开始投放
+                - generic [ref=e2090]: 平台
+              - button "打开下拉菜单" [ref=e2112] [cursor=pointer]
+            - button "查看广告详情" [ref=e2119] [cursor=pointer]
+            - separator [ref=e2124]
+            - generic [ref=e2129]:
+              - generic [ref=e2131]:
+                - img "Ladder" [ref=e2132]
+                - generic [ref=e2134]:
+                  - generic [ref=e2135]:
+                    - link "stevieanngriffin" [ref=e2136] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Fstevieanngriffin%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf1O7cygt1Z6iZoAbYpBa6hYEu_hc5M1dob2vYkLYW0PRrTQRgh1br0bMm2dQ_aem_vtS7NQVQ5IG7Trq5qGSAyg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                    - text: 和
+                    - link "Ladder" [ref=e2137] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2141]:
+                    - strong [ref=e2143]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2144]:
+                - button [ref=e2147]:
+                  - generic [ref=e2148]: Strength training that helps you take the next step in your fitness journey. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2160]:
+                  - button "播放视频" [ref=e2162] [cursor=pointer]
+                  - generic [ref=e2164]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2166] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Fignite%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D081026-evergreen-sg-evergreen-8.3-new-to-strength-training-mg-core-stevie-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-stevie-demo-f-2645-exclfan%26utm_content%3Dsg-evergreen-8.3-new-to-strength-training-mg-pp%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfoqHIr6ttMD7C3B7d8EXgMynQgRdqccd3lFFEasPDz2wIqEHMybUaHcTqXxw_aem_tu_hm_6sWe2uFW1AGZOypw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2167]:
+                    - generic [ref=e2168]:
+                      - button "WWW.JOINLADDER.COM" [ref=e2170]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2173]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e2176]
+          - generic [ref=e2182]:
+            - generic [ref=e2184]:
+              - generic [ref=e2185]:
+                - generic [ref=e2186]: 投放中
+                - generic [ref=e2196]: 资料库编号：1658770689002444
+                - generic [ref=e2199]: 2026年9月21日开始投放
+                - generic [ref=e2201]: 平台
+              - button "打开下拉菜单" [ref=e2223] [cursor=pointer]
+            - button "查看广告详情" [ref=e2230] [cursor=pointer]
+            - separator [ref=e2235]
+            - generic [ref=e2240]:
+              - generic [ref=e2242]:
+                - img "Ladder" [ref=e2243]
+                - generic [ref=e2245]:
+                  - generic [ref=e2246]:
+                    - link "morganfromladder" [ref=e2247] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Fmorganfromladder%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf1O7cygt1Z6iZoAbYpBa6hYEu_hc5M1dob2vYkLYW0PRrTQRgh1br0bMm2dQ_aem_vtS7NQVQ5IG7Trq5qGSAyg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                    - text: 和
+                    - link "Ladder" [ref=e2248] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2252]:
+                    - strong [ref=e2254]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2255]:
+                - button [ref=e2258]:
+                  - generic [ref=e2259]: Workouts designed to help you sculpt your dream physique and see real transformation. This is the app for you!4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2271]:
+                  - button "播放视频" [ref=e2273] [cursor=pointer]
+                  - generic [ref=e2275]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2277] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Ftransform%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D082426-spark-creator-morgan_8.24.26_jumpin_video_customwoplan_choosingladderteam_transform_7677973060699327758-core-morgan-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-morgan-demo-f-2645-exclfan-8.24%26utm_content%3Dmorgan_8.24.26_jumpin_video_customwoplan_choosingladderteam_transform_7677973060699327758%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfp6fx_xfMNimdLTBbGGy2TJ-O8l8BWoMjEF28pCRGZdmArWUH_V4zyLxXqMk_aem_KBrfiJKSwL-3dg_F2yfbLA&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2278]:
+                    - generic [ref=e2279]:
+                      - button "JOINLADDER.COM" [ref=e2281]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2284]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即注册" [ref=e2287]
+          - generic [ref=e2293]:
+            - generic [ref=e2295]:
+              - generic [ref=e2296]:
+                - generic [ref=e2297]: 投放中
+                - generic [ref=e2307]: 资料库编号：1138911135276889
+                - generic [ref=e2310]: 2026年11月2日开始投放
+                - generic [ref=e2312]: 平台
+              - button "打开下拉菜单" [ref=e2334] [cursor=pointer]
+            - button "查看广告详情" [ref=e2341] [cursor=pointer]
+            - separator [ref=e2346]
+            - generic [ref=e2351]:
+              - generic [ref=e2353]:
+                - img "Ladder" [ref=e2354]
+                - generic [ref=e2356]:
+                  - generic [ref=e2357]:
+                    - link "Kelly Matthews" [ref=e2358] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e2359] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2363]:
+                    - strong [ref=e2365]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2366]:
+                - button [ref=e2369]:
+                  - generic [ref=e2370]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2382]:
+                  - button "播放视频" [ref=e2384] [cursor=pointer]
+                  - generic [ref=e2386]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2388] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D110226-evergreen-km-evergreen-10.26-hilary-jh_partner-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-10.26-hilary-jh_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIowGt2LavOl3ghObmYjRWlqq57cu5AFYbOx_JSLsnmkBlsoJ1A4Zz5_c0N0_aem_z1GvTG7XMp13C-ZK84_Tog&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2389]:
+                    - generic [ref=e2390]:
+                      - button "WWW.JOINLADDER.COM" [ref=e2392]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2395]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e2398]
+          - generic [ref=e2404]:
+            - generic [ref=e2406]:
+              - generic [ref=e2407]:
+                - generic [ref=e2408]: 投放中
+                - generic [ref=e2418]: 资料库编号：1751020946196319
+                - generic [ref=e2421]: 2026年10月13日开始投放
+                - generic [ref=e2423]: 平台
+              - button "打开下拉菜单" [ref=e2445] [cursor=pointer]
+            - button "查看广告详情" [ref=e2452] [cursor=pointer]
+            - separator [ref=e2457]
+            - generic [ref=e2462]:
+              - generic [ref=e2464]:
+                - img "Ladder" [ref=e2465]
+                - generic [ref=e2467]:
+                  - generic [ref=e2468]:
+                    - link "maiahenryfit" [ref=e2469] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Fmaiahenryfit%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfqT7ptLI9uf2KBEU1W2oJjsdVrMYZNnr-hXx1XsiK9g6HuKATakmEVhuSd1Y_aem_2xYkGI5NlQxD2SLFrpTCgA&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                    - text: 和
+                    - link "Ladder" [ref=e2470] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2474]:
+                    - strong [ref=e2476]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2477]:
+                - button [ref=e2480]:
+                  - generic [ref=e2481]: Solid, sweaty pilates workouts in a short amount of time that get real results. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2493]:
+                  - button "播放视频" [ref=e2495] [cursor=pointer]
+                  - generic [ref=e2497]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2499] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Fdefine%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D100826-evergreen-mh-evergreen-9.28-hot-by-christmas-av_partner-core-mh-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-mh-demo-f-2645-exclfan%26utm_content%3Dmh-evergreen-9.28-hot-by-christmas-av_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzNx82kV5I5BGSJ35myyBty_yZpiKG_lalu9r-8sv5xstMY8CdtghQXhjWOM_aem_M904VqwHCMAykcCuqZd5UQ&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2500]:
+                    - generic [ref=e2501]:
+                      - button "WWW.JOINLADDER.COM" [ref=e2503]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2506]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e2509]
+          - generic [ref=e2515]:
+            - generic [ref=e2517]:
+              - generic [ref=e2518]:
+                - generic [ref=e2519]: 投放中
+                - generic [ref=e2529]: 资料库编号：1787219782557786
+                - generic [ref=e2532]: 2026年10月13日开始投放
+                - generic [ref=e2534]: 平台
+              - button "打开下拉菜单" [ref=e2556] [cursor=pointer]
+            - button "查看广告详情" [ref=e2563] [cursor=pointer]
+            - separator [ref=e2568]
+            - generic [ref=e2573]:
+              - generic [ref=e2575]:
+                - img "Ladder" [ref=e2576]
+                - generic [ref=e2578]:
+                  - generic [ref=e2579]:
+                    - link "Kelly Matthews" [ref=e2580] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e2581] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2585]:
+                    - strong [ref=e2587]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2588]:
+                - button [ref=e2591]:
+                  - generic [ref=e2592]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2604]:
+                  - button "播放视频" [ref=e2606] [cursor=pointer]
+                  - generic [ref=e2608]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2610] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D101226-evergreen-km-evergreen-9.28-stick-to-the-program-mg_partner-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-9.28-stick-to-the-program-mg_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfqT7ptLI9uf2KBEU1W2oJjsdVrMYZNnr-hXx1XsiK9g6HuKATakmEVhuSd1Y_aem_2xYkGI5NlQxD2SLFrpTCgA&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2611]:
+                    - generic [ref=e2612]:
+                      - button "WWW.JOINLADDER.COM" [ref=e2614]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2617]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "查看详情" [ref=e2620]
+          - generic [ref=e2626]:
+            - generic [ref=e2628]:
+              - generic [ref=e2629]:
+                - generic [ref=e2630]: 投放中
+                - generic [ref=e2640]: 资料库编号：946472014872479
+                - generic [ref=e2643]: 2026年4月29日开始投放
+                - generic [ref=e2645]: 平台
+              - button "打开下拉菜单" [ref=e2675] [cursor=pointer]
+            - button "查看广告详情" [ref=e2682] [cursor=pointer]
+            - separator [ref=e2687]
+            - generic [ref=e2692]:
+              - generic [ref=e2694]:
+                - img "Ladder" [ref=e2695]
+                - generic [ref=e2697]:
+                  - generic [ref=e2698]:
+                    - link "Nicole Winter" [ref=e2699] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100064802689397/
+                    - text: 和
+                    - link "Ladder" [ref=e2700] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2704]:
+                    - strong [ref=e2706]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2707]:
+                - button [ref=e2710]:
+                  - generic [ref=e2711]: Strength training that helps you take the next step in your fitness journey. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2723]:
+                  - button "播放视频" [ref=e2725] [cursor=pointer]
+                  - generic [ref=e2727]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2729] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fmovewell%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D041326-evergreen-nw-evergreen-4.7-start-monday-jh-5-core-nicole-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-nicole-demo-f-2645-exclfan%26utm_content%3Dnw-evergreen-4.7-start-monday-jh-5-pp%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfqT7ptLI9uf2KBEU1W2oJjsdVrMYZNnr-hXx1XsiK9g6HuKATakmEVhuSd1Y_aem_2xYkGI5NlQxD2SLFrpTCgA&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2730]:
+                    - generic [ref=e2731]:
+                      - button "JOINLADDER.COM" [ref=e2733]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2736]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e2739]
+          - generic [ref=e2745]:
+            - generic [ref=e2747]:
+              - generic [ref=e2748]:
+                - generic [ref=e2749]: 投放中
+                - generic [ref=e2759]: 资料库编号：2093313921552344
+                - generic [ref=e2762]: 2026年10月26日开始投放
+                - generic [ref=e2764]: 平台
+              - button "打开下拉菜单" [ref=e2786] [cursor=pointer]
+            - button "查看广告详情" [ref=e2793] [cursor=pointer]
+            - separator [ref=e2798]
+            - generic [ref=e2803]:
+              - generic [ref=e2805]:
+                - img "Ladder" [ref=e2806]
+                - generic [ref=e2808]:
+                  - generic [ref=e2809]:
+                    - link "Kelly Matthews" [ref=e2810] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e2811] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2815]:
+                    - strong [ref=e2817]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2818]:
+                - button [ref=e2821]:
+                  - generic [ref=e2822]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2834]:
+                  - button "播放视频" [ref=e2836] [cursor=pointer]
+                  - generic [ref=e2838]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2840] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D102626-evergreen-km-evergreen-10.19-training-hard-mo_partner-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-10.19-training-hard-mo_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfoqHIr6ttMD7C3B7d8EXgMynQgRdqccd3lFFEasPDz2wIqEHMybUaHcTqXxw_aem_tu_hm_6sWe2uFW1AGZOypw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2841]:
+                    - generic [ref=e2842]:
+                      - button "WWW.JOINLADDER.COM" [ref=e2844]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2847]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "查看详情" [ref=e2850]
+          - generic [ref=e2856]:
+            - generic [ref=e2858]:
+              - generic [ref=e2859]:
+                - generic [ref=e2860]: 投放中
+                - generic [ref=e2870]: 资料库编号：1782217833093024
+                - generic [ref=e2873]: 2026年9月8日开始投放
+                - generic [ref=e2875]: 平台
+              - button "打开下拉菜单" [ref=e2897] [cursor=pointer]
+            - button "查看广告详情" [ref=e2904] [cursor=pointer]
+            - separator [ref=e2909]
+            - generic [ref=e2914]:
+              - generic [ref=e2916]:
+                - img "Ladder" [ref=e2917]
+                - generic [ref=e2919]:
+                  - generic [ref=e2920]:
+                    - link "Kelly Matthews" [ref=e2921] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e2922] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e2926]:
+                    - strong [ref=e2928]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2929]:
+                - button [ref=e2932]:
+                  - generic [ref=e2933]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e2945]:
+                  - button "播放视频" [ref=e2947] [cursor=pointer]
+                  - generic [ref=e2949]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e2951] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D090726-evergreen-km-evergreen-8.31-get-real-results-mg_partner-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-8.31-get-real-results-mg_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzNx82kV5I5BGSJ35myyBty_yZpiKG_lalu9r-8sv5xstMY8CdtghQXhjWOM_aem_M904VqwHCMAykcCuqZd5UQ&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e2952]:
+                    - generic [ref=e2953]:
+                      - button "WWW.JOINLADDER.COM" [ref=e2955]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e2958]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "查看详情" [ref=e2961]
+          - generic [ref=e2967]:
+            - generic [ref=e2969]:
+              - generic [ref=e2970]:
+                - generic [ref=e2971]: 投放中
+                - generic [ref=e2981]: 资料库编号：957982653958427
+                - generic [ref=e2984]: 2026年7月8日开始投放
+                - generic [ref=e2986]: 平台
+                - generic [ref=e3006]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e3017] [cursor=pointer]
+            - button "查看广告详情" [ref=e3024] [cursor=pointer]
+            - separator [ref=e3029]
+            - generic [ref=e3034]:
+              - generic [ref=e3037]:
+                - img "Ladder" [ref=e3038]
+                - generic [ref=e3040]:
+                  - link "Ladder" [ref=e3041] [cursor=pointer]:
+                    - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e3045]:
+                    - strong [ref=e3047]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3049]:
+                - button "\"I shifted to strength training, and everything changed for me - how I feel. How I move. How I perform in every area of my life.\" - Hilary Duff, Ladder member" [ref=e3052]
+                - link [ref=e3055] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fhduff%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D070626-evergreen-hd-evergreen-7.6-hduff-full-body-white-background-static-core-hduff-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-hduff-demo-f-2645-exclfan%26utm_content%3Dhd-evergreen-7.6-hduff-full-body-white-background-static%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfoqHIr6ttMD7C3B7d8EXgMynQgRdqccd3lFFEasPDz2wIqEHMybUaHcTqXxw_aem_tu_hm_6sWe2uFW1AGZOypw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e3057]:
+                    - generic [ref=e3058]:
+                      - generic:
+                        - button
+                      - button "Start Your Free Trial, No Credit Card" [ref=e3060]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Sign Up" [ref=e3063]
+          - generic [ref=e3069]:
+            - generic [ref=e3071]:
+              - generic [ref=e3072]:
+                - generic [ref=e3073]: 投放中
+                - generic [ref=e3083]: 资料库编号：1377466570451886
+                - generic [ref=e3086]: 2026年8月17日开始投放
+                - generic [ref=e3088]: 平台
+              - button "打开下拉菜单" [ref=e3110] [cursor=pointer]
+            - button "查看广告详情" [ref=e3117] [cursor=pointer]
+            - separator [ref=e3122]
+            - generic [ref=e3127]:
+              - generic [ref=e3129]:
+                - img "Ladder" [ref=e3130]
+                - generic [ref=e3132]:
+                  - generic [ref=e3133]:
+                    - link "stevieanngriffin" [ref=e3134] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Fstevieanngriffin%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfoqHIr6ttMD7C3B7d8EXgMynQgRdqccd3lFFEasPDz2wIqEHMybUaHcTqXxw_aem_tu_hm_6sWe2uFW1AGZOypw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                    - text: 和
+                    - link "Ladder" [ref=e3135] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e3139]:
+                    - strong [ref=e3141]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3142]:
+                - button [ref=e3145]:
+                  - generic [ref=e3146]: Strength training that helps you take the next step in your fitness journey. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e3158]:
+                  - button "播放视频" [ref=e3160] [cursor=pointer]
+                  - generic [ref=e3162]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e3164] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Fignite%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D081726-evergreen-sg-evergreen-8.10-nothing-is-working-mg-core-stevie-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-stevie-demo-f-2645-exclfan%26utm_content%3Dsg-evergreen-8.10-nothing-is-working-mg-pp%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf5oEecerJlt9tw56ghsgetgMPohAvJNmGVCsTyr4McFVIiHfNWHa7x1ZPc0A_aem_gukm5s2Yi783Jr8P4rfxEg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e3165]:
+                    - generic [ref=e3166]:
+                      - button "WWW.JOINLADDER.COM" [ref=e3168]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e3171]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e3174]
+          - generic [ref=e3180]:
+            - generic [ref=e3182]:
+              - generic [ref=e3183]:
+                - generic [ref=e3184]: 投放中
+                - generic [ref=e3194]: 资料库编号：2417626582403592
+                - generic [ref=e3197]: 2026年11月9日开始投放
+                - generic [ref=e3199]: 平台
+              - button "打开下拉菜单" [ref=e3221] [cursor=pointer]
+            - button "查看广告详情" [ref=e3228] [cursor=pointer]
+            - separator [ref=e3233]
+            - generic [ref=e3238]:
+              - generic [ref=e3240]:
+                - img "Ladder" [ref=e3241]
+                - generic [ref=e3243]:
+                  - generic [ref=e3244]:
+                    - link "Nicole Winter" [ref=e3245] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100064802689397/
+                    - text: 和
+                    - link "Ladder" [ref=e3246] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e3250]:
+                    - strong [ref=e3252]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3253]:
+                - button [ref=e3256]:
+                  - generic [ref=e3257]: Strength training that helps you take the next step in your fitness journey. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e3269]:
+                  - button "播放视频" [ref=e3271] [cursor=pointer]
+                  - generic [ref=e3273]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e3275] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Fmovewell%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D110926-evergreen-nw-evergreen-11.2-6-weeks-training-with-a-plan-mg_partner-core-nicole-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-nicole-demo-f-2645-exclfan%26utm_content%3Dnw-evergreen-11.2-6-weeks-training-with-a-plan-mg_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfoqHIr6ttMD7C3B7d8EXgMynQgRdqccd3lFFEasPDz2wIqEHMybUaHcTqXxw_aem_tu_hm_6sWe2uFW1AGZOypw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e3276]:
+                    - generic [ref=e3277]:
+                      - button "WWW.JOINLADDER.COM" [ref=e3279]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e3282]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即注册" [ref=e3285]
+          - generic [ref=e3291]:
+            - generic [ref=e3293]:
+              - generic [ref=e3294]:
+                - generic [ref=e3295]: 投放中
+                - generic [ref=e3305]: 资料库编号：2461186364408214
+                - generic [ref=e3308]: 2026年10月9日开始投放
+                - generic [ref=e3310]: 平台
+              - button "打开下拉菜单" [ref=e3340] [cursor=pointer]
+            - button "查看广告详情" [ref=e3347] [cursor=pointer]
+            - separator [ref=e3352]
+            - generic [ref=e3357]:
+              - generic [ref=e3359]:
+                - img "Ladder" [ref=e3360]
+                - generic [ref=e3362]:
+                  - generic [ref=e3363]:
+                    - link "Maia Henry" [ref=e3364] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100069158146844/
+                    - text: 和
+                    - link "Ladder" [ref=e3365] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e3369]:
+                    - strong [ref=e3371]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3372]:
+                - button [ref=e3375]:
+                  - generic [ref=e3376]: Solid, sweaty pilates workouts in a short amount of time that get real results. This is the app for you!4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e3388]:
+                  - button "播放视频" [ref=e3390] [cursor=pointer]
+                  - generic [ref=e3392]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e3394] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fdefine%3Futm_source%3Dmeta%26utm_medium%3Dpaid%26utm_content%3Dmh-spark-partner-10.5-alwayson-12%26utm_term%3Dcore-maia-demo-f-2645-exclfan%26utm_campaign%3D100926-spark-coach-mh-spark-partner-10.5-alwayson-12-core-maia-demo-f-2645-exclfan-lead-placement%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf5oEecerJlt9tw56ghsgetgMPohAvJNmGVCsTyr4McFVIiHfNWHa7x1ZPc0A_aem_gukm5s2Yi783Jr8P4rfxEg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e3395]:
+                    - generic [ref=e3396]:
+                      - button "JOINLADDER.COM" [ref=e3398]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e3401]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即注册" [ref=e3404]
+          - generic [ref=e3410]:
+            - generic [ref=e3412]:
+              - generic [ref=e3413]:
+                - generic [ref=e3414]: 投放中
+                - generic [ref=e3424]: 资料库编号：1780204312994192
+                - generic [ref=e3427]: 2026年7月2日开始投放
+                - generic [ref=e3429]: 平台
+              - button "打开下拉菜单" [ref=e3451] [cursor=pointer]
+            - button "查看广告详情" [ref=e3458] [cursor=pointer]
+            - separator [ref=e3463]
+            - generic [ref=e3468]:
+              - generic [ref=e3470]:
+                - img "Ladder" [ref=e3471]
+                - generic [ref=e3473]:
+                  - generic [ref=e3474]:
+                    - link "Juliannafromladder" [ref=e3475] [cursor=pointer]:
+                      - /url: https://www.facebook.com/61582023982834/
+                    - text: 和
+                    - link "Ladder" [ref=e3476] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e3480]:
+                    - strong [ref=e3482]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3483]:
+                - button [ref=e3486]:
+                  - generic [ref=e3487]: Strength training engineered to sculpt your curves into an hourglass physique with barbells, dumbbells and machines. This is the app for you!4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e3499]:
+                  - button "播放视频" [ref=e3501] [cursor=pointer]
+                  - generic [ref=e3503]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e3505] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Fmeta%2Fdefine%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D070126-spark-creator-julianna_6.29.26_ydyydn_video_results_getridofcellulitebodyweightonly_define_7654595078219959582-core-julianna-demo-m-2645-exclfan-lead-placement%26utm_term%3Dcore-julianna-demo-m-2645-exclfan%26utm_content%3Djulianna_6.29.26_ydyydn_video_results_getridofcellulitebodyweightonly_define_7654595078219959582%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf5oEecerJlt9tw56ghsgetgMPohAvJNmGVCsTyr4McFVIiHfNWHa7x1ZPc0A_aem_gukm5s2Yi783Jr8P4rfxEg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e3506]:
+                    - generic [ref=e3507]:
+                      - button "JOINLADDER.COM" [ref=e3509]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e3512]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e3515]
+          - generic [ref=e3521]:
+            - generic [ref=e3523]:
+              - generic [ref=e3524]:
+                - generic [ref=e3525]: 投放中
+                - generic [ref=e3535]: 资料库编号：1389689603365169
+                - generic [ref=e3538]: 2026年9月14日开始投放
+                - generic [ref=e3540]: 平台
+              - button "打开下拉菜单" [ref=e3562] [cursor=pointer]
+            - button "查看广告详情" [ref=e3569] [cursor=pointer]
+            - separator [ref=e3574]
+            - generic [ref=e3579]:
+              - generic [ref=e3581]:
+                - img "Ladder" [ref=e3582]
+                - generic [ref=e3584]:
+                  - generic [ref=e3585]:
+                    - link "Kelly Matthews" [ref=e3586] [cursor=pointer]:
+                      - /url: https://www.facebook.com/100094426707683/
+                    - text: 和
+                    - link "Ladder" [ref=e3587] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e3591]:
+                    - strong [ref=e3593]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3594]:
+                - button [ref=e3597]:
+                  - generic [ref=e3598]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!🔥 2025 Apple App of the Year Finalist 4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e3610]:
+                  - button "播放视频" [ref=e3612] [cursor=pointer]
+                  - generic [ref=e3614]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e3616] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.joinladder.com%2Fmeta%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D091126-evergreen-km-evergreen-9.7-client-transformations-av_partner-core-kelly-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-kelly-demo-f-2645-exclfan%26utm_content%3Dkm-evergreen-9.7-client-transformations-av_partner%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf1O7cygt1Z6iZoAbYpBa6hYEu_hc5M1dob2vYkLYW0PRrTQRgh1br0bMm2dQ_aem_vtS7NQVQ5IG7Trq5qGSAyg&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e3617]:
+                    - generic [ref=e3618]:
+                      - button "WWW.JOINLADDER.COM" [ref=e3620]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e3623]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e3626]
+          - generic [ref=e3632]:
+            - generic [ref=e3634]:
+              - generic [ref=e3635]:
+                - generic [ref=e3636]: 投放中
+                - generic [ref=e3646]: 资料库编号：1893839191780399
+                - generic [ref=e3649]: 2026年10月4日开始投放
+                - generic [ref=e3651]: 平台
+              - button "打开下拉菜单" [ref=e3673] [cursor=pointer]
+            - button "查看广告详情" [ref=e3680] [cursor=pointer]
+            - separator [ref=e3685]
+            - generic [ref=e3690]:
+              - generic [ref=e3692]:
+                - img "Ladder" [ref=e3693]
+                - generic [ref=e3695]:
+                  - generic [ref=e3696]:
+                    - link "tiffanyfromladder" [ref=e3697] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Ftiffanyfromladder%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfkTKmrItPBhTUBXlrhl_CO6GSEOG3qP-1kTUdx1VP9k-Y0wwFwtIbswpSic0_aem_ztUVvv1o2eLM8HyjQemvxw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                    - text: 和
+                    - link "Ladder" [ref=e3698] [cursor=pointer]:
+                      - /url: https://www.facebook.com/joinladder/
+                  - generic [ref=e3702]:
+                    - strong [ref=e3704]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3705]:
+                - button [ref=e3708]:
+                  - generic [ref=e3709]: Solid, sweaty workouts that push your limits and build serious strength. This is the app for you!4.9⭐️ +100K reviewsStart your 7-day free trial today! No credit card required.
+                - group "Video player" [ref=e3721]:
+                  - button "播放视频" [ref=e3723] [cursor=pointer]
+                  - generic [ref=e3725]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:00
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e3727] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fjoinladder.com%2Flcp%2Flimitless%3Futm_medium%3Dpaid%26utm_source%3Dmeta%26utm_campaign%3D092826-spark-creator-tiffanyshepard_9.28.26_lockin_video_customwoplan_gymworkouttipforwomen_limitless_7691926329360452877-core-tiffanyshepard-demo-f-2645-exclfan-lead-placement%26utm_term%3Dcore-tiffanyshepard-demo-f-2645-exclfan-9.28%26utm_content%3Dtiffanyshepard_9.28.26_lockin_video_customwoplan_gymworkouttipforwomen_limitless_7691926329360452877%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfoqHIr6ttMD7C3B7d8EXgMynQgRdqccd3lFFEasPDz2wIqEHMybUaHcTqXxw_aem_tu_hm_6sWe2uFW1AGZOypw&h=AUBC8y9zqcs4CFdmWOrEP_dOeuf5ktsHQu0Ee_q70fNpE2RD3AQ-stQEcqye5mpXL8Frxgvm3SpdhQ1OAUb5ZeeNQ-wzSIw4yWdRUpe9IzYHCaya3T9-_yg1C0Q9KKONvGCs9QAwt5g
+                  - generic [ref=e3728]:
+                    - generic [ref=e3729]:
+                      - button "JOINLADDER.COM" [ref=e3731]
+                      - button "Start Your Free Trial, No Credit Card" [ref=e3734]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即注册" [ref=e3737]
+        - button "查看更多" [ref=e3742] [cursor=pointer]
+    - generic [ref=e179]:
+      - generic [ref=e180]: 系统状态
+      - generic [ref=e194]:
+        - list [ref=e195]:
+          - listitem [ref=e196]:
+            - heading [level=3] [ref=e197]:
+              - link "广告资料库 API" [ref=e198] [cursor=pointer]:
+                - /url: /ads/library/api/?source=archive-landing-page
+          - listitem [ref=e199]:
+            - heading [level=3] [ref=e200]:
+              - link "关于广告和数据使用" [ref=e201] [cursor=pointer]:
+                - /url: /ads/about/?entry_product=ad_library
+          - listitem [ref=e202]:
+            - heading [level=3] [ref=e203]:
+              - link "隐私政策" [ref=e204] [cursor=pointer]:
+                - /url: /privacy/center/?entry_point=privacy_basics_redirect
+          - listitem [ref=e205]:
+            - heading [level=3] [ref=e206]:
+              - link "条款" [ref=e207] [cursor=pointer]:
+                - /url: /policies/
+          - listitem [ref=e208]:
+            - heading [level=3] [ref=e209]:
+              - link "Cookie" [ref=e210] [cursor=pointer]:
+                - /url: /policies/cookies/
+        - heading [level=3] [ref=e212]:
+          - link "中文(简体)" [ref=e213] [cursor=pointer]:
+            - /url: /language/
+```

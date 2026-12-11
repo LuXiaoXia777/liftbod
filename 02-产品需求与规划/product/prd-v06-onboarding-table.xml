@@ -1,0 +1,7 @@
+<table><thead><tr><th>题目与题型</th><th>选项</th><th>作用</th><th>跳过后的处理</th></tr></thead><tbody>
+<tr><td>1/5 你目前最主要的训练目标是什么？<br/>What is your main training goal?<br/>单选</td><td>增加肌肉 Build muscle<br/>维持肌肉 Maintain muscle</td><td>同步首页“我的目标”；用于组合匹配排序，不换算颜色或肌肉增长。</td><td>首页显示“设置我的目标”，先展示通用组合。</td></tr>
+<tr><td>2/5 你目前的力量训练状态如何？<br/>What best describes your strength training experience?<br/>单选</td><td>刚开始 I'm just starting<br/>中断后重新开始 I'm returning after a break<br/>一直规律训练 I train regularly</td><td>与内容库已审核的经验标签匹配；恢复训练单独记录，不自动视为新手或直接沿用历史最大重量。</td><td>不声称已适配经验；组合详情明确经验要求供用户选择。</td></tr>
+<tr><td>3/5 你通常每次能练多久？<br/>How much time do you usually have?<br/>单选</td><td>约30分钟<br/>约45分钟<br/>约60分钟<br/>约90分钟</td><td>作为默认时长筛选。首页可调整本次时长，不改通常时长；不限制实际训练必须按时结束。</td><td>不按时长排除组合；卡片仍显示预计时长。</td></tr>
+<tr><td>4/5 你的健身房有哪些可用器械？<br/>What equipment is available at your gym?<br/>多选</td><td>哑铃 Dumbbells<br/>杠铃 Barbells<br/>绳索器械 Cable machines<br/>固定器械 Machines<br/>训练凳 Bench<br/>自重 Bodyweight<br/>暂不确定 Not sure yet（与具体选项互斥）</td><td>匹配组合器械需求，用户可随时修改。动作库仍全部开放。本题不产生训练中器材管理功能。</td><td>器械条件保持未知；展示需求并让用户确认适配，不默认所有器械可用。</td></tr>
+<tr><td>5/5 你习惯使用什么重量单位？<br/>Which weight unit do you prefer?<br/>单选</td><td>磅 lb<br/>公斤 kg</td><td>用于逐组重量输入及历史显示；单位变化不改真实重量。</td><td>美区原型明确默认lb，可在设置切换；已导入记录不改写数值含义。</td></tr>
+</tbody></table>

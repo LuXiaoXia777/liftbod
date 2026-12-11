@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-24",
+  "states": 76,
+  "rendered": 76,
+  "errors": [],
+  "galleries": [
+    {
+      "file": "查看 FORM 全部页面.html",
+      "cards": 76,
+      "bad": []
+    },
+    {
+      "file": "opendesign-export/index.html",
+      "cards": 76,
+      "bad": []
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "approx_char_count": 4525,
+  "has_more": false,
+  "ranges": [
+    {
+      "actual_range": "A1:G16",
+      "cells": [
+        [
+          {
+            "value": "平台"
+          },
+          {
+            "value": "原标题／内容名称"
+          },
+          {
+            "value": "发布账号"
+          },
+          {
+            "value": "内容类型"
+          },
+          {
+            "value": "原始内容链接（点击打开）"
+          },
+          {
+            "value": "访问说明"
+          },
+          {
+            "value": "采集日期"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Training Legs 3 Times a Week Be Like..."
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/duKCeZRF9Bs",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "BUILD Your Own Workout Program FREE"
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/LKaGdZaoWhM",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Waking Up For a Morning Workout Be Like..."
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/A5c55BakjL0",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Balancing Working Out, Work, and Fifa, Be Like..."
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/Eo31niFCqHM",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Why You Look WORSE When You Get Leaner The TRUTH!"
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/QsbgkH-96Ww",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "You HAVE To Check Out This FREE Workout App"
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜短视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/shorts/nbNIqUsYSgQ",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Arnold Classic 2026 Was INSANE… Craziest Booths, Fitness Fads, and Influencers"
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=rLdoc3mkPa8",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Muscle Building Wisdom - Fazlifts | Boostcamp Podcast #11"
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=KSq8AeAd2Wo",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "How to Become a Hybrid Athlete with Bryan Boorstein"
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=iUvcA0NHRpY",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "YouTube"
+          },
+          {
+            "value": "Effective Exercises and Strategies for Building Muscle"
+          },
+          {
+            "value": "Boostcamp"
+          },
+          {
+            "value": "官方发布｜视频"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.youtube.com/watch?v=J0VyRkkRIac",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已在官方频道页面核对标题与直达链接；未完整播放，不标记为付费广告。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "Reddit"
+          },
+          {
+            "value": "I made a free workout app with the Recommended Routine + Primer. Use it to kickstart your fitness journey!"
+          },
+          {
+            "value": "Boostcamp联合创作者（帖子自述）"
+          },
+          {
+            "value": "产品推广帖"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.reddit.com/r/bodyweightfitness/comments/stxlat/i_made_a_free_workout_app_with_the_recommended/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "历史内容；公开文本可检索，浏览器可能需要人机验证；文中优惠以原发布时点为准。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "Reddit"
+          },
+          {
+            "value": "10-week mobility program: Length & Strength"
+          },
+          {
+            "value": "Boostcamp社区发布者"
+          },
+          {
+            "value": "训练计划发布帖"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.reddit.com/r/Boostcamp/comments/ofplc6/10week_mobility_program_length_strength/",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "历史内容；公开文本可检索，当前计划及权益可能已变化。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "Apple Podcasts"
+          },
+          {
+            "value": "4. Workout Programs 101 with Eric Helms"
+          },
+          {
+            "value": "The Boostcamp Podcast"
+          },
+          {
+            "value": "播客节目"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://podcasts.apple.com/gb/podcast/4-workout-programs-101-with-eric-helms/id1543740378?i=1000590329575",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "原平台节目页可检索；未完整收听。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "官网内容"
+          },
+          {
+            "value": "Functional Strength 101"
+          },
+          {
+            "value": "Justina Ercole / Boostcamp"
+          },
+          {
+            "value": "教练计划介绍"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.boostcamp.app/programs/functional-strength-101",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已打开原站页面。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ],
+        [
+          {
+            "value": "官网内容"
+          },
+          {
+            "value": "SuperGains (Superset Program)"
+          },
+          {
+            "value": "Dr. Pak / Boostcamp"
+          },
+          {
+            "value": "教练计划介绍"
+          },
+          {
+            "rich_text": [
+              {
+                "link": "https://www.boostcamp.app/programs/supergains-superset-program",
+                "text": "打开原始内容",
+                "type": "link"
+              }
+            ],
+            "value": "打开原始内容"
+          },
+          {
+            "value": "已打开原站页面。"
+          },
+          {
+            "value": "2026-12-07"
+          }
+        ]
+      ],
+      "col_indices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "range": "A1:G16",
+      "row_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "truncated": false
+    }
+  ],
+  "returned_cell_count": 112,
+  "revision": 11,
+  "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+}

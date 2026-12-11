@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "weekly summary",
+    "no goal editor/date/title/library",
+    "uniform free and Pro cards",
+    "all categories visible",
+    "tab anchors and scroll highlight",
+    "empty week hides summary"
+  ],
+  "errors": []
+}

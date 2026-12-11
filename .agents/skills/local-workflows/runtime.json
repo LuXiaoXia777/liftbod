@@ -1,0 +1,12 @@
+{
+  "skills": "/Users/design/.codex/skills",
+  "video": "/Users/design/Documents/Apple Ads 投放实战与增长方法论知识库/.agents/skills/app-video-production",
+  "mcp": "/Users/design/Documents/Codex/2026-10-15/referenced-chatgpt-conversation-this-is-an/work/jianying-local-mcp",
+  "python": "/Users/design/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "node": "/Users/design/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "node_modules": "/Users/design/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules",
+  "ffmpeg": "/opt/homebrew/bin/ffmpeg",
+  "ffprobe": "/opt/homebrew/bin/ffprobe",
+  "sessions": "/Users/design/.codex/sessions",
+  "archive_sessions": "/Users/design/.codex/archived_sessions"
+}

@@ -1,0 +1,179 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: (current) [Ladder](https://blog.joinladder.com/)
+### Page
+- Page URL: https://blog.joinladder.com/
+- Page Title: Ladder
+### Snapshot
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e6]:
+          - link [ref=e7] [cursor=pointer]:
+            - /url: https://joinladder.com/?utm_medium=organic&utm_source=blog&utm_campaign=movement_mastery&utm_term=blog_home&utm_content=homepagesurvey
+            - img "Ladder" [ref=e8]
+          - generic [ref=e9]: STRENGTH TRAINING
+        - navigation [ref=e10]:
+          - list [ref=e11]:
+            - listitem [ref=e12]:
+              - link "BLOG" [ref=e13] [cursor=pointer]:
+                - /url: https://blog.joinladder.com/
+        - link "Subscribe" [ref=e15] [cursor=pointer]:
+          - /url: "#/portal/signup"
+    - main [ref=e22]:
+      - article [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Latest issue
+            - time [ref=e27]: Feb 16, 2022
+          - heading "How to Do a Kettlebell Swing? (with video demonstration)" [level=1] [ref=e28]
+        - figure [ref=e29]:
+          - img "How to Do a Kettlebell Swing? (with video demonstration)" [ref=e30]
+        - generic [ref=e31]:
+          - heading "Master the Kettlebell Swing Step-by-Step, and Avoid Common Mistakes and Injuries." [level=3] [ref=e32]
+          - generic [ref=e33]:
+            - img "img" [ref=e35]
+            - paragraph [ref=e37]:
+              - text: Lauren Kanski
+              - emphasis [ref=e38]: Ladder Senior Coach, CPT
+          - figure [ref=e39]
+          - heading [level=2] [ref=e40]:
+            - strong [ref=e41]: Kettlebell Swing Introduction
+          - paragraph [ref=e42]: The kettlebell swing is a full-body explosive movement that develops power in your hips, strengthens your entire posterior chain, boosts your metabolism, and improves your overall athleticism.
+          - paragraph [ref=e43]:
+            - strong [ref=e44]: In this article and in my video demonstration, I’ll show you how to properly perform the kettlebell swing and how to incorporate the swing into your workout routine and kettlebell training.
+          - paragraph [ref=e45]: I’ll also share the benefits of the swing and help you avoid injury by showing you some of the common mistakes people make when learning the exercise.
+          - heading [level=2] [ref=e46]:
+            - strong [ref=e47]: Kettlebell Swing Demonstration (audio & video)
+          - figure [ref=e48]:
+            - generic [ref=e49]: Your browser does not support the video tag. Click to download the video instead.
+          - heading [level=2] [ref=e50]:
+            - strong [ref=e51]: Step-by-Step Instructions for the Kettlebell Swing
+          - paragraph [ref=e52]:
+            - strong [ref=e53]: "Step 1: Create a Tripod"
+          - paragraph [ref=e54]: Take two foot length steps back from the kettlebell, bring your feet about shoulder-width distance a part. Reach both hands out in front of you, the horns of th kettlebell should be underneath your palms.
+          - paragraph [ref=e55]:
+            - strong [ref=e56]: "Step 2: The Hike Set-up"
+          - paragraph [ref=e57]: Hinge from your hips and bring your butt down towards the floor, keeping your shins vertical, and chest above your hips. Reach your arms out and grab the horns of the kettlebell, tilt it back towards you. Imagine you're pulling the horns apart and drag it towards you slightly, locking your lats in. Gaze is about 4 feet in front of you.
+          - paragraph [ref=e58]:
+            - strong [ref=e59]: "Step 3: The Hike Into First Swing"
+          - paragraph [ref=e60]: On an inhale, keep your butt down and throw the kettlebell back behind you like a football player hiking a football. With your arms gripping the bell, on an exhale, you’ll begin to thrust through your hips to swing the kettlebell forward. Follow the bell with your hips and come up to a standing plank position.
+          - paragraph [ref=e61]:
+            - strong [ref=e62]: "Step 4: Positioning at Top of the Swing"
+          - paragraph [ref=e63]: The kettlebell should swing up to about chest height. Keep your scapulas back, arms are straight out in front of you, elbows locked out, relax your shoulders and traps. Your gaze is straight ahead.
+          - paragraph [ref=e64]:
+            - strong [ref=e65]: "Step 5: Pause at the Top of the Swing"
+          - paragraph [ref=e66]: Stay as tall as possible while you let the kettlebell and your arms begin to fall back down towards your thighs. Inhaling as you pull the bell back behind your pelvis, do not bend in your hips and knees until right before the kettlebell makes contact with your thighs. Play “chicken” with the bell.
+          - paragraph [ref=e67]:
+            - strong [ref=e68]: "Step 6: Prepare for Another Swing"
+          - paragraph [ref=e69]: You’ll repeat all those steps again. The key with swings is to be explosive and then relax.
+          - heading [level=2] [ref=e70]:
+            - strong [ref=e71]: Kettlebell Swing Mistakes That Lead to Injury
+          - paragraph [ref=e72]: Let's take a look at the most common mistakes people make when performing the kettlebell swing and talk about how to avoid them so you can perform this exercise safely and effectively.
+          - paragraph [ref=e73]:
+            - strong [ref=e74]: "Mistake #1:"
+          - paragraph [ref=e75]: Using your arms instead of your hips to swing the kettlebell. The kettlebell swing is all about momentum and driving your hips. Your arms are just straps. Keep arms straight, elbows locked out and let your hips do the work.
+          - paragraph [ref=e76]:
+            - strong [ref=e77]: "Mistake #2:"
+          - paragraph [ref=e78]: Hyper extending at the top of the swing (leaning back). You want to hit a tall standing plank position. Try to get your spine as long as possible. Drive your legs through the floor, squeeze your glutes and imagine drawing your ribs down to brace your core (like someone is going to punch you in the stomach) at the top of the swing.
+          - paragraph [ref=e79]:
+            - strong [ref=e80]: "Mistake #3:"
+          - paragraph [ref=e81]: Not being patient in the hinge, which makes it too knee dominant and “squaty”. On the contrary, being too patient and making it too “hingey” which loads your lower back and not your hip complex. Practice makes perfect!
+          - paragraph [ref=e82]:
+            - strong [ref=e83]: "Mistake #4:"
+          - paragraph [ref=e84]: Using a kettlebell that is too light! I’m not saying use the heaviest bell you have but we need to have some decent load to get our hips to work so our arms dont take over the swing.
+          - paragraph [ref=e85]:
+            - strong [ref=e86]: "Mistake #5:"
+          - paragraph [ref=e87]: Not starting with the kettlebell out in front of you. The hike position is the most important part of a swing. Imagine wanting to shoot a rubber band across the floor. The farther you stretch it, the farther it will go. BUT if you stretch too far, the rubber band will snap. Really understanding the tripod setup, activating the lats and pelvis positioning, keeping your hips down in the hike to load the hips is crucial.
+          - heading [level=2] [ref=e88]:
+            - strong [ref=e89]: The Benefits of the Kettlebell Swing
+          - paragraph [ref=e90]: The kettlebell swing will help you increase your overall strength and endurance, enhance your ability to control your breathing under fatigue, build core strength and stabilize your body so that you can perform bigger and better lifts.
+          - paragraph [ref=e91]: The ballistic loading of the swing creates an alternating cycle of muscular tension and relaxation. Being able to explode through your hips with max power and then completely turn them off is a skill, and one that all the best athletes in the world have in common. When running, jumping, or throwing something at max force and capacity, there is a period of max tension followed by complete relaxation so the muscle can regain energy for another contraction.
+          - paragraph [ref=e92]: The swing is very low impact on the joints because there is no extreme loading or impact stress, which makes it extremely low risk for injuries when done with proper form.
+          - heading [level=2] [ref=e93]:
+            - strong [ref=e94]: How to Incorporate the Swing Into Your Workout Routine
+          - paragraph [ref=e95]: The kettlebell swing is great for beginners who are newer to kettlebell workouts, but it is also an excellent exercise for advanced lifters who want to add some oomph to their workouts.
+          - paragraph [ref=e96]: If you've just starting out with the kettlebell swing, it's important for you to take it slow. The best way to improve your form is to start with the basics and progress slowly.
+          - paragraph [ref=e97]: It doesn't matter if you're using a light weight or heavy weight—it's always good form over speed. If you're new to kettlebells, I recommend starting with a weight that is no more than one third of your body weight, and on the flip side, make sure you're using enough weight so that it's challenging to keep control of the kettlebell on both the upward and downward movements.
+          - paragraph [ref=e98]:
+            - text: Once mastered, the swing will serve as a great foundation for more complex kettlebell movements like the
+            - link "Turkish Get-up" [ref=e99] [cursor=pointer]:
+              - /url: https://blog.joinladder.com/kettlebell-turkish-getup-how-to/
+            - text: ", the"
+            - link "Windmill" [ref=e100] [cursor=pointer]:
+              - /url: https://blog.joinladder.com/kettlebell-windmill-how-to/
+            - text: ", and the"
+            - link "Kettlebell Snatch" [ref=e101] [cursor=pointer]:
+              - /url: https://blog.joinladder.com/kettlebell-snatch-how-to/
+            - text: .
+          - separator [ref=e102]
+          - generic [ref=e103]:
+            - img "img" [ref=e105]
+            - paragraph [ref=e107]:
+              - text: Lauren Kanski
+              - emphasis [ref=e108]: Ladder Senior Coach, CPT
+          - paragraph [ref=e109]:
+            - text: Lauren is a Senior Coach at
+            - link "Ladder" [ref=e110] [cursor=pointer]:
+              - /url: https://joinladder.com/?utm_medium=organic&utm_source=blog&utm_campaign=movement_mastery&utm_term=blog_article&utm_content=homepagesurvey
+            - text: ", a NASM-certified personal trainer, nutrition coach, Women’s Health Advisor, and published fitness writer based in New York City. Lauren’s online training program,"
+            - link "BODY & BELL" [ref=e111] [cursor=pointer]:
+              - /url: https://teams.joinladder.com/program/lauren?utm_medium=organic&utm_source=blog&utm_campaign=movement_mastery&utm_term=blog_article&utm_content=bodyandbell
+            - text: ", available exclusively on the Ladder app, features daily full body workouts with a focus on kettlebell skills development and progressions."
+          - link [ref=e112] [cursor=pointer]:
+            - /url: https://www.instagram.com/lauren_kanski/?hl=en&ref=blog.joinladder.com
+          - separator [ref=e114]
+        - navigation [ref=e116]:
+          - link "Previous issue" [ref=e118] [cursor=pointer]:
+            - /url: /kettlebell-windmill-how-to/
+            - text: Previous
+            - generic [ref=e125]: issue
+          - link "Browse all issues" [ref=e126] [cursor=pointer]:
+            - /url: /page/2
+    - generic [ref=e128]:
+      - heading "Subscribe for More Kettlebell Content" [level=3] [ref=e129]
+      - generic [ref=e130]: Get kettlebell movement how-tos and workoutsdelivered straight to your inbox, for free.
+      - link [ref=e131] [cursor=pointer]:
+        - /url: "#/portal/signup"
+        - text: Jamie Larson
+        - generic [ref=e132]: Subscribe
+    - contentinfo [ref=e140]:
+      - generic [ref=e141]:
+        - generic [ref=e142]: Ladder © 2026
+        - navigation
+  - iframe [ref=e143]:
+    - generic [ref=f1e1]: Subscribe
+```

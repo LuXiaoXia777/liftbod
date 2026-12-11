@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_more": false,
+    "nodes": [
+      {
+        "has_child": false,
+        "node_token": "MhVawGEvlim5mDkXiCecAk1Bnhd",
+        "node_type": "origin",
+        "obj_token": "JSrHdJKQfourzTxyfG5cFFDon1v",
+        "obj_type": "docx",
+        "parent_node_token": "CyphwyobyixymqkCdW1c9egSnuc",
+        "space_id": "7535744217981976579",
+        "title": "竞品投放调研方法论"
+      },
+      {
+        "has_child": false,
+        "node_token": "LqJPwwKToiDGTvkw4occmEIknJc",
+        "node_type": "origin",
+        "obj_token": "E0Dfdw7oOoSFhHx09DJcvZxXnoe",
+        "obj_type": "docx",
+        "parent_node_token": "CyphwyobyixymqkCdW1c9egSnuc",
+        "space_id": "7535744217981976579",
+        "title": "Fitbod首轮实证分析｜广告截图与Liftbod投放建议"
+      },
+      {
+        "has_child": false,
+        "node_token": "OiJrwhcbfim2G7kG2WVczA82nxh",
+        "node_type": "origin",
+        "obj_token": "WyvksYscuhqrPNtRW3OcXptXnQA",
+        "obj_type": "sheet",
+        "parent_node_token": "CyphwyobyixymqkCdW1c9egSnuc",
+        "space_id": "7535744217981976579",
+        "title": "Fitbod｜原始投放与运营素材"
+      },
+      {
+        "has_child": false,
+        "node_token": "VPMPwqKZVisSehkLhvVcL7mWnuc",
+        "node_type": "origin",
+        "obj_token": "Hx0EsdKM4hNzsYtWlgwcqxYGnHh",
+        "obj_type": "sheet",
+        "parent_node_token": "CyphwyobyixymqkCdW1c9egSnuc",
+        "space_id": "7535744217981976579",
+        "title": "Hevy｜原始投放与运营素材"
+      }
+    ],
+    "page_token": ""
+  },
+  "meta": {
+    "count": 4
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

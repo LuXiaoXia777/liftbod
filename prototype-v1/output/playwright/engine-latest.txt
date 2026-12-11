@@ -1,0 +1,110 @@
+
+> strength-prototype@1.0.0 test
+> node --test tests/engine.test.mjs
+
+TAP version 13
+# Subtest: A01 official requirements cannot be lowered by deletion or extra sets
+ok 1 - A01 official requirements cannot be lowered by deletion or extra sets
+  ---
+  duration_ms: 1.270375
+  type: 'test'
+  ...
+# Subtest: A03 Pro expiry keeps 20 plans, blocks copy until count is 11
+ok 2 - A03 Pro expiry keeps 20 plans, blocks copy until count is 11
+  ---
+  duration_ms: 0.241667
+  type: 'test'
+  ...
+# Subtest: A10 paid official expiry blocks starts, keeps actual completed sets savable
+ok 3 - A10 paid official expiry blocks starts, keeps actual completed sets savable
+  ---
+  duration_ms: 5.121375
+  type: 'test'
+  ...
+# Subtest: A11 save failure keeps draft; retry saves one record and no unchecked input
+ok 4 - A11 save failure keeps draft; retry saves one record and no unchecked input
+  ---
+  duration_ms: 0.083958
+  type: 'test'
+  ...
+# Subtest: A13 days differ from workout count and delete recalculates facts
+ok 5 - A13 days differ from workout count and delete recalculates facts
+  ---
+  duration_ms: 1.075292
+  type: 'test'
+  ...
+# Subtest: A15 conversion has no stored-value drift
+ok 6 - A15 conversion has no stored-value drift
+  ---
+  duration_ms: 0.108959
+  type: 'test'
+  ...
+# Subtest: A16 template mutation does not rewrite draft or saved history
+ok 7 - A16 template mutation does not rewrite draft or saved history
+  ---
+  duration_ms: 0.205084
+  type: 'test'
+  ...
+# Subtest: A22-25 latest completed sets are copied, not completion status; draft takes priority
+ok 8 - A22-25 latest completed sets are copied, not completion status; draft takes priority
+  ---
+  duration_ms: 0.110292
+  type: 'test'
+  ...
+# Subtest: A26 check-ins unique per program/day; days configured independently
+ok 9 - A26 check-ins unique per program/day; days configured independently
+  ---
+  duration_ms: 0.376709
+  type: 'test'
+  ...
+# Subtest: Guest save is gated and unknown body fat remains blank
+ok 10 - Guest save is gated and unknown body fat remains blank
+  ---
+  duration_ms: 0.285875
+  type: 'test'
+  ...
+# Subtest: Warm-up records are kept but excluded from formal stats and check-ins
+ok 11 - Warm-up records are kept but excluded from formal stats and check-ins
+  ---
+  duration_ms: 0.228709
+  type: 'test'
+  ...
+# Subtest: Birth dates validate leap days, complete values and the future boundary
+ok 12 - Birth dates validate leap days, complete values and the future boundary
+  ---
+  duration_ms: 0.100333
+  type: 'test'
+  ...
+# Subtest: Required onboarding identifies missing steps and accepts explicit unknown body fat
+ok 13 - Required onboarding identifies missing steps and accepts explicit unknown body fat
+  ---
+  duration_ms: 0.058875
+  type: 'test'
+  ...
+# Subtest: Weekly home summary counts saved sessions, unique trained muscles and elapsed seconds
+ok 14 - Weekly home summary counts saved sessions, unique trained muscles and elapsed seconds
+  ---
+  duration_ms: 0.091
+  type: 'test'
+  ...
+# Subtest: Cycle frequency schedules today first and shifts missed unfinished dates
+ok 15 - Cycle frequency schedules today first and shifts missed unfinished dates
+  ---
+  duration_ms: 0.129708
+  type: 'test'
+  ...
+# Subtest: Cycle completion is unique per date and regeneration preserves history without old progress
+ok 16 - Cycle completion is unique per date and regeneration preserves history without old progress
+  ---
+  duration_ms: 0.156667
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 46.040833

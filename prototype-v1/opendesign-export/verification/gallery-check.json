@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "file": "opendesign-export/index.html",
+      "images": 92,
+      "iframe": "PASS",
+      "links": 92
+    },
+    {
+      "file": "查看 FORM 全部页面.html",
+      "images": 92,
+      "iframe": "PASS",
+      "links": 92
+    }
+  ],
+  "errors": []
+}

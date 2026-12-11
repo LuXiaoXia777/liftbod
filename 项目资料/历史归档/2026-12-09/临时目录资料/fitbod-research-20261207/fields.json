@@ -1,0 +1,500 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldjF1xMFs",
+        "name": "付费取消等行为与证据",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldj8VZOah",
+        "name": "满意点/不满点/购买顾虑",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldhb0Xd0m",
+        "multiple": false,
+        "name": "平台",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "App Store"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "Reddit"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "Meta广告资料库"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "Instagram"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "TikTok"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "YouTube"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "官网与实际App"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "Google搜索与广告"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldKpWAi4f",
+        "name": "落地链接与逐步路径",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld6DbxoLz",
+        "name": "观察事实",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "复查时填写，新增一行保留历史，不覆盖原采集。",
+        "id": "fldSIcdxC6",
+        "name": "关联原样本ID/链接",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldA7cOrVl",
+        "name": "推广性质判断依据",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldSTl1EOa",
+        "name": "需要保留的证据",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldSDFt5P9",
+        "multiple": false,
+        "name": "记录性质",
+        "options": [
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "采集清单"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "实际样本"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "复查快照"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld509rZWw",
+        "name": "本次可见状态与变化",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldBiJ31nO",
+        "name": "发布日期",
+        "style": {
+          "format": "yyyy-MM-dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fldoWsuHVW",
+        "name": "采集或复查时间",
+        "style": {
+          "format": "yyyy-MM-dd HH:mm"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fld3niuiNP",
+        "name": "替代方案与去向",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldfnZ7kZc",
+        "name": "这次要收集什么",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldegVpUUJ",
+        "name": "搜索词/排序/筛选/采样窗口",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldNHT4eWW",
+        "name": "平台内容或广告ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld1EPpZf3",
+        "multiple": false,
+        "name": "进度",
+        "options": [
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "待采集"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "采集中"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "待核对"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "已核对"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "无法访问"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "需补充"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldan5Sv7j",
+        "name": "广告显示开始日期",
+        "style": {
+          "format": "yyyy-MM-dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fldJrzKEal",
+        "name": "原文短摘录/画面描述",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldvHAnkWh",
+        "name": "国家/语言/设备/版本",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldFJE1pCO",
+        "name": "标题",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldPbG5kMG",
+        "name": "中文摘要",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldqld1tBY",
+        "name": "账号/广告主/作者类型",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldQmnrAVu",
+        "name": "开头与核心卖点",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld9v8GHVH",
+        "name": "实际采集入口",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldeNGGbUS",
+        "name": "Liftbod可借鉴与能力核对",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldumbeh1D",
+        "name": "行动引导与优惠条件",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldTnVrdGT",
+        "multiple": false,
+        "name": "优先级",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "优先"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "补充"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld3E1Kq85",
+        "multiple": false,
+        "name": "内容性质",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "用户评价/讨论"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "官方普通内容"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "确认广告"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "确认商业合作"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "疑似推广"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "无法判断"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "商店/产品体验"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "搜索趋势"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "id": "fld6OdIkQX",
+        "name": "汇报重点",
+        "type": "checkbox"
+      },
+      {
+        "default_value": null,
+        "id": "fldIemwThL",
+        "name": "价格/币种/周期/试用条件",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "写明播放、点赞、评论等名称、数值及观察时间；平台区间和相对排名原样记录。未知写不可见，不填0。",
+        "id": "fldPzsbXvR",
+        "name": "公开指标原始值",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldylclnYr",
+        "name": "推测与待验证问题",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldU4kQIkn",
+        "name": "信任证明与素材形式",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldExAvl8m",
+        "name": "缺失信息与未访问环节",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldmH5jQ0Z",
+        "name": "原始链接",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flda23gW2c",
+        "name": "采集人",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "id": "fldR6PSuA6",
+        "name": "截图与录屏",
+        "style": {
+          "type": "plain"
+        },
+        "type": "attachment"
+      },
+      {
+        "default_value": null,
+        "id": "fldYknEEfR",
+        "name": "用户背景与需求场景",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 39
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

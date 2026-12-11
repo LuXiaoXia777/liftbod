@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "archived_files": 1219,
+  "archived_bytes": 558731327,
+  "hash_verification": "passed",
+  "document_snapshots": 4,
+  "sheet_snapshots": 5,
+  "feishu_links": 28,
+  "resolved_links": 20,
+  "excluded": [
+    {
+      "source": "/tmp/lift-open-art/hermes-reader/hbc-decompiler",
+      "reason": "symlink, not followed"
+    },
+    {
+      "source": "/tmp/lift-open-art/hermes-reader/hbc-disassembler",
+      "reason": "symlink, not followed"
+    },
+    {
+      "source": "/tmp/lift-open-art/hermes-reader/hbc-file-parser",
+      "reason": "symlink, not followed"
+    },
+    {
+      "source": "/tmp/lift-open-art/parser/node_modules/.bin/acorn",
+      "reason": "symlink, not followed"
+    },
+    {
+      "source": "/tmp/lift-open-art/venv/bin/python",
+      "reason": "symlink, not followed"
+    },
+    {
+      "source": "/tmp/lift-open-art/venv/bin/python3",
+      "reason": "symlink, not followed"
+    },
+    {
+      "source": "/tmp/lift-open-art/venv/bin/python3.11",
+      "reason": "symlink, not followed"
+    }
+  ],
+  "existing_project_files": "preserved; AGENTS.md updated to project-local entry points",
+  "credentials": "not copied",
+  "historical_scripts": "archived only; not executed during consolidation",
+  "subsequent_cleanup": "清理核查/清理记录.json",
+  "post_cleanup_verified": true
+}

@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "id": "P02-02",
+      "switches": 5,
+      "padding": 0
+    },
+    {
+      "id": "P02-03",
+      "switches": 5,
+      "padding": 0
+    },
+    {
+      "id": "P02-04",
+      "switches": 5,
+      "padding": 0
+    },
+    {
+      "id": "P02-06",
+      "switches": 5,
+      "padding": 0
+    }
+  ],
+  "unchangedScreens": [
+    "P01-04",
+    "P03-01",
+    "P04-01",
+    "P07-03",
+    "P11-02",
+    "P15-01"
+  ],
+  "errors": []
+}

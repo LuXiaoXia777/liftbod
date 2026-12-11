@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "has_child": false,
+    "node_token": "SCETweUtkin9ZukH8HncBaAWnco",
+    "node_type": "origin",
+    "obj_token": "OKQXbovnZafOGisOkMGcQWc0nJf",
+    "obj_type": "bitable",
+    "origin_node_token": "SCETweUtkin9ZukH8HncBaAWnco",
+    "parent_node_token": "MhVawGEvlim5mDkXiCecAk1Bnhd",
+    "resolved_by": "parent_node_token",
+    "resolved_space_id": "7535744217981976579",
+    "space_id": "7535744217981976579",
+    "title": "Liftbod 市场与投放调研｜证据采集与需求转化",
+    "url": "https://my.feishu.cn/wiki/SCETweUtkin9ZukH8HncBaAWnco"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

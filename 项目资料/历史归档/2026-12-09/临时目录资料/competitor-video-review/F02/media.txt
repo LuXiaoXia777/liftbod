@@ -1,0 +1,56 @@
+### Result
+"{\"url\":\"https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1287937086852147&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=343527148842178\",\"videos\":[{\"duration\":179.743991,\"time\":0,\"paused\":true,\"ready\":4,\"src\":\"https://video-phx1-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQO-zNMYUgUWUg4VDkjsT2FnQV78V7vNOY-gmzAVhY_gxMwg6Quo5kux3AfmmnyyV0sVu2AopTnVroBUnSwNnK3v6hCkwKewcy53Ut3jug.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-phx1-1.xx.fbcdn.net&_nc_ohc=P9WWv8P85mAQ7kNvwGRXzvX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjo4NjE2MDE1NzY5OTMwMDYsImFzc2V0X2FnZV9kYXlzIjoyMTgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoxNzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=c9F8UQswU0xhx_XnQWW__Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0MvvX1znBtktyK-bxOPH4Xw4WPDsSqj6dz-0QD9fGdm0NDzkzRwKQ_O9lYKw1-VRBQ7yQhs8lKpjzVayyo0KUtuP2cyOU8l1Avh3q8iCkC8UjPK1-BsZRJT5z4&oh=00_AQU-76RPTwnVOhel86Px6MYsXKmh2asxWrKUnqppKodlNg&oe=6B1D51D5\"}],\"text\":\"Meta 广告资料库\\n广告资料库\\n广告资料库报告\\n广告资料库 API\\n品牌内容\\n​\\n中国\\n​\\n​\\n​\\n​\\n所有广告\\n​\\n按关键词或广告主搜索\\n​\\n​\\n已保存的搜索条件\\nArielYu.Fit\\n广告\\n关于\\nLu Summer\\n广告资料库\\n广告资料库报告\\n广告资料库 API\\n品牌内容\\n系统状态\\n订阅邮件更新\\nCSV 导出内容\\n常见问题\\n关于广告和数据使用\\n隐私\\n条款\\nCookie\\n筛选条件\\n排序\\n​\\n排序方式\\n保存搜索条件\\n投放状态：正在投放的广告\\n移除\\n​\\n没有符合搜索条件的广告\\n移除或调整你应用的任何筛选条件，可获得不同的结果。\\n清除筛选条件\\n查看搜索提示。\\n\\n系统状态\\n广告资料库 API关于广告和数据使用隐私政策条款Cookie\\n中文(简体)\\n广告链接\\n关闭\\n​\\n这条广告来自一个网址链接\\n​\\n投放中\\n资料库编号：1287937086852147\\n2026年5月15日开始投放\\n平台\\n​\\n​\\n​\\n​\\n​\\n打开下拉菜单\\n​\\n查看广告详情\\nArielYu.Fit和Fitbod\\n赞助内容\\nGlute workout at home\\napp from @fitbodapp \\nNo gym? No problem.\\nJust one pair of dumbbells.\\n5 moves hitting your glutes from every angle.\\nMinimal space. Maximum burn.\\n\\n#fitbodapp #homeworkout #workoutathome #gluteworkout #legday\\n0:00 / 3:00\\nITUNES.APPLE.COM\\nArielYu.Fit\\n立即安装\\n关闭\"}"
+### Ran Playwright code
+```js
+await page.evaluate('() => (JSON.stringify({url:location.href,videos:Array.from(document.querySelectorAll("video")).map(v=>({duration:v.duration,time:v.currentTime,paused:v.paused,ready:v.readyState,src:v.currentSrc})),text:document.body.innerText.slice(-3000)}))');
+```
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+- 34: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=3)
+- 35: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 36: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 37: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=joinladder&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 38: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Boostcamp&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 39: [site:fitbod.me/blog/ - Google 搜索](https://www.google.com/search?q=site%3Afitbod.me%2Fblog%2F&sei=7ooWa_mCA_6ckPIP_IiLkQ8)
+- 40: [site:hevyapp.com workout - Google 搜索](https://www.google.com/search?q=site%3Ahevyapp.com+workout)
+- 41: [site:blog.joinladder.com - Google 搜索](https://www.google.com/search?q=site%3Ablog.joinladder.com)
+- 42: [site:boostcamp.app/blogs/ - Google 搜索](https://www.google.com/search?q=site%3Aboostcamp.app%2Fblogs%2F)
+- 43: [Stop copying someone else’s routine - start following your own with Fitbod - YouTube](https://www.youtube.com/shorts/hZBIFjbaaIw)
+- 44: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1324156818652081&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=1680675265485923)
+- 45: (current) [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1287937086852147&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=343527148842178)
+### Page
+- Page URL: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1287937086852147&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=343527148842178
+- Page Title: 广告资料库

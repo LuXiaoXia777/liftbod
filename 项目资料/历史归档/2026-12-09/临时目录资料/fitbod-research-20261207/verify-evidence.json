@@ -1,0 +1,122 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "data": [
+      [
+        "E01｜官网首屏：卖的是少规划、持续进步",
+        [
+          {
+            "file_token": "C2t1b0fvEofgubxuhifcG487nrb",
+            "name": "01-homepage.png",
+            "size": 409879
+          }
+        ],
+        "官网把减少训练规划负担作为首屏利益点，以训练界面和个性化说明支持。",
+        "https://fitbod.me/"
+      ],
+      [
+        "E02｜官网转化路径：主按钮进入年龄问卷",
+        [
+          {
+            "file_token": "AesAb36yaoi4zkxaGlqczyznnxd",
+            "name": "02-quiz-entry.png",
+            "size": 23731
+          }
+        ],
+        "点击官网主按钮后，第一步询问年龄，并提示将制定适合用户的训练计划。",
+        "https://join.fitbod.me/home"
+      ],
+      [
+        "E03｜内容营销：品牌撰写竞品比较，并连接目标选择",
+        [
+          {
+            "file_token": "Ok2fbnRmmoASa2xkLC0cZnDEnNc",
+            "name": "04-comparison-article.png",
+            "size": 412977
+          }
+        ],
+        "官网以Fitbod与Hevy的比较承接选购问题，文章上方提供训练目标选择入口。",
+        "https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/"
+      ],
+      [
+        "E04｜Meta品牌广告：算法安排训练，直接引导安装",
+        [
+          {
+            "file_token": "GNiDbHzEvobH21xSRL8cfwcNnwc",
+            "name": "05-meta-brand.png",
+            "size": 60885
+          }
+        ],
+        "Fitbod广告用突破训练纪录作为利益点，解释算法安排组数、次数和重量，并引导安装。",
+        "https://www.facebook.com/ads/library/?id=1324156818652081"
+      ],
+      [
+        "E05｜Meta联名广告：用居家臀部训练场景带出产品",
+        [
+          {
+            "file_token": "Dnt4b9nDyo1Y6axu5yKcpQZGney",
+            "name": "06-meta-creator.png",
+            "size": 60842
+          }
+        ],
+        "ArielYu.Fit与Fitbod联名的赞助内容，以居家、少器械、臀部训练这一具体场景介绍产品。",
+        "https://www.facebook.com/ads/library/?id=1287937086852147"
+      ],
+      [
+        "E06｜Reddit正反反馈：有人愿意为省去规划付费",
+        null,
+        "同一讨论中，有用户认可省去规划和记录的价值，也有人抱怨需要频繁手动调整；价值感并不一致。",
+        "https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/"
+      ],
+      [
+        "E07｜Reddit负反馈：自动推荐失配会损害信任",
+        null,
+        "部分用户自述重复安排下肢或频繁手改影响体验；有评论自述取消订阅并转向Hevy。",
+        "https://www.reddit.com/r/fitbod/comments/1xr9pfw/rant_cant_keep_using_this_app/"
+      ]
+    ],
+    "field_id_list": [
+      "fldFJE1pCO",
+      "fldR6PSuA6",
+      "fldPbG5kMG",
+      "fldmH5jQ0Z"
+    ],
+    "field_type_list": [
+      "text",
+      "attachment",
+      "text",
+      "text"
+    ],
+    "fields": [
+      "标题",
+      "截图与录屏",
+      "中文摘要",
+      "原始链接"
+    ],
+    "has_more": false,
+    "query_context": {
+      "field_scope": "selected_fields",
+      "record_scope": "view_filtered_records"
+    },
+    "record_id_list": [
+      "reczz28ibnump6eD",
+      "reczz28ibnumrOwQ",
+      "reczz28ibnumoKiR",
+      "reczz28ibnumo3YW",
+      "reczz28ibnumpXLE",
+      "reczz28ibnumo4e2",
+      "reczz28ibnumodwu"
+    ],
+    "rev": 39,
+    "timezone": "Asia/Shanghai"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

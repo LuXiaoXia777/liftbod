@@ -1,0 +1,21 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Mxtzpp5_A3I
+[youtube] Mxtzpp5_A3I: Downloading webpage
+[youtube] Mxtzpp5_A3I: Downloading android vr player API JSON
+[info] Mxtzpp5_A3I: Downloading subtitles: en
+[info] Mxtzpp5_A3I: Downloading 1 format(s): 18
+[info] Writing video subtitles to: /tmp/competitor-video-review/B02/source.en.vtt
+[download] Destination: /tmp/competitor-video-review/B02/source.en.vtt
+
+[download]    1.00KiB at  Unknown B/s (00:00:00)
+[download]    3.00KiB at  440.98KiB/s (00:00:00)
+[download]    7.00KiB at  677.78KiB/s (00:00:00)
+[download]   15.00KiB at  718.15KiB/s (00:00:00)
+[download]   31.00KiB at    1.11MiB/s (00:00:00)
+[download]   63.00KiB at    1.35MiB/s (00:00:00)
+[download]  127.00KiB at    1.31MiB/s (00:00:00)
+[download]  255.00KiB at    1.06MiB/s (00:00:00)
+[download]  511.00KiB at    1.38MiB/s (00:00:00)
+[download]  999.59KiB at    1.88MiB/s (00:00:00)
+[download] 100% of  999.59KiB in 00:00:00 at 1.10MiB/s
+WARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+ERROR: unable to download video data: HTTP Error 403: Forbidden

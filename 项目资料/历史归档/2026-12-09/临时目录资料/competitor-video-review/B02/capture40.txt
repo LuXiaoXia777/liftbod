@@ -1,0 +1,68 @@
+### Result
+[2400,2460,2520,2580,2640,2700,2760,2820,2880,2940,3000,3060,3120,3180,3240,3300,3360,3420,3480,3540]
+### Ran Playwright code
+```js
+await (async () => { const v=page.locator('video').first();await v.evaluate(v=>{v.pause();v.loop=false});for(const t of [2400, 2460, 2520, 2580, 2640, 2700, 2760, 2820, 2880, 2940, 3000, 3060, 3120, 3180, 3240, 3300, 3360, 3420, 3480, 3540]){await v.evaluate((v,t)=>new Promise(r=>{v.addEventListener('seeked',()=>r(),{once:true});v.currentTime=t+0.01}),t);await page.waitForTimeout(200);await v.screenshot({path:"/tmp/competitor-video-review/B02"+'/'+String(t).padStart(4,'0')+'.png'});}return [2400, 2460, 2520, 2580, 2640, 2700, 2760, 2820, 2880, 2940, 3000, 3060, 3120, 3180, 3240, 3300, 3360, 3420, 3480, 3540];})(page);
+```
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+- 34: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=3)
+- 35: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 36: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 37: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=joinladder&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 38: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Boostcamp&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 39: [site:fitbod.me/blog/ - Google 搜索](https://www.google.com/search?q=site%3Afitbod.me%2Fblog%2F&sei=7ooWa_mCA_6ckPIP_IiLkQ8)
+- 40: [site:hevyapp.com workout - Google 搜索](https://www.google.com/search?q=site%3Ahevyapp.com+workout)
+- 41: [site:blog.joinladder.com - Google 搜索](https://www.google.com/search?q=site%3Ablog.joinladder.com)
+- 42: [site:boostcamp.app/blogs/ - Google 搜索](https://www.google.com/search?q=site%3Aboostcamp.app%2Fblogs%2F)
+- 43: [Stop copying someone else’s routine - start following your own with Fitbod - YouTube](https://www.youtube.com/shorts/hZBIFjbaaIw)
+- 44: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1324156818652081&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=1680675265485923)
+- 45: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1287937086852147&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=343527148842178)
+- 46: [登录 | TikTok](https://www.tiktok.com/@fitbodapp/video/7638775088375958798)
+- 47: [登录 | TikTok](https://www.tiktok.com/@hevyapp/video/7439025855621385504)
+- 48: [(1) Facebook](https://www.facebook.com/reel/1464936928440997)
+- 49: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1275280095069959&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=117544788069750)
+- 50: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=2258309931652807&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=1622022488076753)
+- 51: [登录 | TikTok](https://www.tiktok.com/@joinladder/video/7631252299423173902)
+- 52: [登录 | TikTok](https://www.tiktok.com/@joinladder/video/7566632802796555550)
+- 53: [The Most Optimal Upper Lower Split: The Ultimate 4 Day Workout Plan - YouTube](https://www.youtube.com/watch?v=JExR3o_ITaA)
+- 54: (current) [Transition from Powerlifting to Bodybuilding - Dr. Eric Helms | Boostcamp Podcast #9 - YouTube](https://www.youtube.com/watch?v=Mxtzpp5_A3I)
+### Page
+- Page URL: https://www.youtube.com/watch?v=Mxtzpp5_A3I
+- Page Title: Transition from Powerlifting to Bodybuilding - Dr. Eric Helms | Boostcamp Podcast #9 - YouTube
+- Console: 15 errors, 49 warnings
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-08T03-06-37-472Z.log#L61-L66

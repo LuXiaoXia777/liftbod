@@ -1,0 +1,2641 @@
+[
+  {
+    "id": "library-776e7aa4db45",
+    "name": "上斜哑铃卧推",
+    "englishName": "Dumbbell Incline Bench Press",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1YosKR",
+      "exerciseId": "Dumbbell Incline Bench Press"
+    }
+  },
+  {
+    "id": "library-d8f9ee93377b",
+    "name": "哑铃平板卧推",
+    "englishName": "Dumbbell Bench Press",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1Yr1jW",
+      "exerciseId": "Dumbbell Bench Press"
+    }
+  },
+  {
+    "id": "library-33740f79599e",
+    "name": "哑铃罗马尼亚硬拉",
+    "englishName": "Dumbbell Romanian Deadlift",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Hamstrings",
+    "primaryGroups": [
+      "Hamstrings"
+    ],
+    "primaryMuscles": [
+      "腘绳肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1YrFnO",
+      "exerciseId": "Dumbbell Romanian Deadlift"
+    }
+  },
+  {
+    "id": "library-bc01ad982f42",
+    "name": "哑铃保加利亚分腿蹲",
+    "englishName": "Dumbbell Bulgarian Split Squat",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1Yp3C6",
+      "exerciseId": "Dumbbell Bulgarian Split Squat"
+    }
+  },
+  {
+    "id": "library-cd3e65efec98",
+    "name": "哑铃行走弓步蹲",
+    "englishName": "Dumbbell Walking Lunge",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1Yt3GZ",
+      "exerciseId": "Dumbbell Walking Lunge"
+    }
+  },
+  {
+    "id": "library-7c8f1c3cecc6",
+    "name": "哑铃锤式弯举",
+    "englishName": "Dumbbell Hammer Curl",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Biceps",
+    "primaryGroups": [
+      "Biceps"
+    ],
+    "primaryMuscles": [
+      "肱二头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1YuZvs",
+      "exerciseId": "Dumbbell Hammer Curl"
+    }
+  },
+  {
+    "id": "library-fcec7a51a193",
+    "name": "平板哑铃飞鸟",
+    "englishName": "Dumbbell Fly",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1Ytxez",
+      "exerciseId": "Dumbbell Fly"
+    }
+  },
+  {
+    "id": "library-b8788d77f03b",
+    "name": "哑铃杯式深蹲",
+    "englishName": "Dumbbell Goblet Squat",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1Yv8gj",
+      "exerciseId": "Dumbbell Goblet Squat"
+    }
+  },
+  {
+    "id": "library-6d79bbd2ab1a",
+    "name": "上斜哑铃弯举",
+    "englishName": "Dumbbell Incline Curl",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Biceps",
+    "primaryGroups": [
+      "Biceps"
+    ],
+    "primaryMuscles": [
+      "肱二头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1YvRIr",
+      "exerciseId": "Dumbbell Incline Curl"
+    }
+  },
+  {
+    "id": "library-ba0d0297400a",
+    "name": "哑铃仰卧臂屈伸",
+    "englishName": "Dumbbell Lying Triceps Extension",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Triceps",
+    "primaryGroups": [
+      "Triceps"
+    ],
+    "primaryMuscles": [
+      "肱三头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1YvmWF",
+      "exerciseId": "Dumbbell Lying Triceps Extension"
+    }
+  },
+  {
+    "id": "library-7b899333c3b2",
+    "name": "坐姿哑铃肩推",
+    "englishName": "Dumbbell Seated Shoulder Press",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1YriB5",
+      "exerciseId": "Dumbbell Seated Shoulder Press"
+    }
+  },
+  {
+    "id": "library-ca676a5dea4e",
+    "name": "站姿哑铃侧平举",
+    "englishName": "Dumbbell Standing Lateral Raise",
+    "equipment": "Dumbbell",
+    "equipmentTags": [
+      "Dumbbell"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌中束"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1YurTc",
+      "exerciseId": "Dumbbell Standing Lateral Raise"
+    }
+  },
+  {
+    "id": "library-cc800f893599",
+    "name": "俯身杠铃划船",
+    "englishName": "Barbell Bent Over Row",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "上背肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1Yuru5",
+      "exerciseId": "Barbell Bent Over Row"
+    }
+  },
+  {
+    "id": "library-4d35e9f98b98",
+    "name": "杠铃臀推",
+    "englishName": "Barbell Hip Thrust",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "臀肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1YsYK3",
+      "exerciseId": "Barbell Hip Thrust"
+    }
+  },
+  {
+    "id": "library-bd4dd1d23508",
+    "name": "杠铃耸肩",
+    "englishName": "Barbell Shrug",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "斜方肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1Ysils",
+      "exerciseId": "Barbell Shrug"
+    }
+  },
+  {
+    "id": "library-45d054cf039e",
+    "name": "杠铃高翻",
+    "englishName": "Power Clean",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes",
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌",
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP1Yrrz8",
+      "exerciseId": "Power Clean"
+    }
+  },
+  {
+    "id": "library-e9523f4c4b08",
+    "name": "杠铃硬拉",
+    "englishName": "Barbell Deadlift",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "臀肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3ziDy2",
+      "exerciseId": "Barbell Deadlift"
+    }
+  },
+  {
+    "id": "library-a2376d0f221c",
+    "name": "杠铃箱式深蹲",
+    "englishName": "Barbell Box Squat",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3ziJHz",
+      "exerciseId": "Barbell Box Squat"
+    }
+  },
+  {
+    "id": "library-25a9bfe0a25b",
+    "name": "潘德雷划船",
+    "englishName": "Barbell Pendlay Row",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "上背肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zgDwz",
+      "exerciseId": "Barbell Pendlay Row"
+    }
+  },
+  {
+    "id": "library-7b978ea58733",
+    "name": "杠铃前蹲",
+    "englishName": "Barbell Front Squat",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zedAf",
+      "exerciseId": "Barbell Front Squat"
+    }
+  },
+  {
+    "id": "library-9e7bf9b7adfc",
+    "name": "杠铃相扑硬拉",
+    "englishName": "Barbell Sumo Deadlift",
+    "equipment": "Barbell",
+    "equipmentTags": [
+      "Barbell"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "primaryMuscles": [
+      "臀大肌",
+      "腘绳肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zegDf",
+      "exerciseId": "Barbell Sumo Deadlift"
+    }
+  },
+  {
+    "id": "library-b483e9d9233d",
+    "name": "绳索帕洛夫抗旋转推举",
+    "englishName": "Cable horizontal Pallof Press",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹斜肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zjeKV",
+      "exerciseId": "Cable horizontal Pallof Press"
+    }
+  },
+  {
+    "id": "library-d46f30b51306",
+    "name": "跪姿绳索卷腹",
+    "englishName": "Cable Kneeling Crunch",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹直肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zjXbq",
+      "exerciseId": "Cable Kneeling Crunch"
+    }
+  },
+  {
+    "id": "library-e284fd74cce0",
+    "name": "绳索下压（绳把）",
+    "englishName": "Cable Pushdown (with rope attachment)",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Triceps",
+    "primaryGroups": [
+      "Triceps"
+    ],
+    "primaryMuscles": [
+      "肱三头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zlYhJ",
+      "exerciseId": "Cable Pushdown (with rope attachment)"
+    }
+  },
+  {
+    "id": "library-0919471bda20",
+    "name": "站姿绳索髋伸展",
+    "englishName": "Cable Standing Hip Extension",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zkqzr",
+      "exerciseId": "Cable Standing Hip Extension"
+    }
+  },
+  {
+    "id": "library-d0e301c03f1f",
+    "name": "站姿绳索交叉夹胸",
+    "englishName": "Cable Standing-Up Straight Crossovers",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zjr3K",
+      "exerciseId": "Cable Standing-Up Straight Crossovers"
+    }
+  },
+  {
+    "id": "library-815d30360fef",
+    "name": "绳索直臂下拉",
+    "englishName": "Cable Straight Arm Pulldown",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "背阔肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zlxCl",
+      "exerciseId": "Cable Straight Arm Pulldown"
+    }
+  },
+  {
+    "id": "library-2534dbccfc1a",
+    "name": "站姿绳索面拉",
+    "englishName": "Cable Standing Face Pull",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌后束"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zjL9Y",
+      "exerciseId": "Cable Standing Face Pull"
+    }
+  },
+  {
+    "id": "library-b57611e23fb8",
+    "name": "绳索侧平举",
+    "englishName": "Cable Lateral Raise",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zjYfd",
+      "exerciseId": "Cable Lateral Raise"
+    }
+  },
+  {
+    "id": "library-f3ba4c8ecd18",
+    "name": "绳索全程高位下拉",
+    "englishName": "Cable Lat Pulldown Full Range Of Motion",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "背阔肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zjbNR",
+      "exerciseId": "Cable Lat Pulldown Full Range Of Motion"
+    }
+  },
+  {
+    "id": "library-8c99de5f638c",
+    "name": "绳索前平举",
+    "englishName": "Cable Front Raise",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3ziaGn",
+      "exerciseId": "Cable Front Raise"
+    }
+  },
+  {
+    "id": "library-b9b148683ba5",
+    "name": "绳索髋外展",
+    "englishName": "Cable hip abduction",
+    "equipment": "Cable",
+    "equipmentTags": [
+      "Cable"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "髋外展肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP3zjlko",
+      "exerciseId": "Cable hip abduction"
+    }
+  },
+  {
+    "id": "library-8e687741f22e",
+    "name": "器械臀推",
+    "englishName": "Lever Hip Thrust",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "臀肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E1YRV",
+      "exerciseId": "Lever Hip Thrust"
+    }
+  },
+  {
+    "id": "library-eb369562587a",
+    "name": "器械腿屈伸",
+    "englishName": "Lever Leg Extension",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6DzqPM",
+      "exerciseId": "Lever Leg Extension"
+    }
+  },
+  {
+    "id": "library-0faecb2233f2",
+    "name": "俯卧器械腿弯举",
+    "englishName": "Lever Lying Leg Curl",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Hamstrings",
+    "primaryGroups": [
+      "Hamstrings"
+    ],
+    "primaryMuscles": [
+      "腘绳肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E1aQI",
+      "exerciseId": "Lever Lying Leg Curl"
+    }
+  },
+  {
+    "id": "library-4c147f44e85f",
+    "name": "坐姿器械腿弯举",
+    "englishName": "Lever Seated Leg Curl",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Hamstrings",
+    "primaryGroups": [
+      "Hamstrings"
+    ],
+    "primaryMuscles": [
+      "腘绳肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E0Jjv",
+      "exerciseId": "Lever Seated Leg Curl"
+    }
+  },
+  {
+    "id": "library-7abee8e65518",
+    "name": "坐姿器械划船",
+    "englishName": "Lever Seated Row",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "上背肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E2YxJ",
+      "exerciseId": "Lever Seated Row"
+    }
+  },
+  {
+    "id": "library-8f3021d8346c",
+    "name": "器械推胸",
+    "englishName": "Lever Chest Press",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E2KvI",
+      "exerciseId": "Lever Chest Press"
+    }
+  },
+  {
+    "id": "library-9932b42ad47e",
+    "name": "坐姿器械腿举",
+    "englishName": "Lever Seated Leg Press",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E1tnw",
+      "exerciseId": "Lever Seated Leg Press"
+    }
+  },
+  {
+    "id": "library-b925cd09424a",
+    "name": "45 度倒蹬",
+    "englishName": "Sled 45 degrees Leg Press",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E0Q8k",
+      "exerciseId": "Sled 45 degrees Leg Press"
+    }
+  },
+  {
+    "id": "library-5ee3c2aff913",
+    "name": "蝴蝶机夹胸",
+    "englishName": "Lever Pec Deck Fly",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6DzKdt",
+      "exerciseId": "Lever Pec Deck Fly"
+    }
+  },
+  {
+    "id": "library-78b83cbfbcc5",
+    "name": "挂片式钟摆深蹲",
+    "englishName": "Lever Pendulum Squat (plate loaded)",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E2TFJ",
+      "exerciseId": "Lever Pendulum Squat (plate loaded)"
+    }
+  },
+  {
+    "id": "library-5e039d9df54c",
+    "name": "坐姿器械髋外展",
+    "englishName": "Lever Seated Hip Abduction",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "髋外展肌群",
+      "臀中肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E1tuZ",
+      "exerciseId": "Lever Seated Hip Abduction"
+    }
+  },
+  {
+    "id": "library-31bfa4015707",
+    "name": "坐姿器械髋内收",
+    "englishName": "Lever Seated Hip Adduction",
+    "equipment": "Machine",
+    "equipmentTags": [
+      "Machine"
+    ],
+    "muscle": "Adductors",
+    "primaryGroups": [
+      "Adductors"
+    ],
+    "primaryMuscles": [
+      "髋内收肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6DzC7j",
+      "exerciseId": "Lever Seated Hip Adduction"
+    }
+  },
+  {
+    "id": "library-682c4be44ee4",
+    "name": "史密斯机平板卧推",
+    "englishName": "Smith Bench Press",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E2bJ1",
+      "exerciseId": "Smith Bench Press"
+    }
+  },
+  {
+    "id": "library-5a5f3501634b",
+    "name": "史密斯机耸肩",
+    "englishName": "Smith Shrug",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "斜方肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP6E142f",
+      "exerciseId": "Smith Shrug"
+    }
+  },
+  {
+    "id": "library-3effa4181d2f",
+    "name": "史密斯机深蹲",
+    "englishName": "Smith Squat",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VpiFV",
+      "exerciseId": "Smith Squat"
+    }
+  },
+  {
+    "id": "library-958dc7e53cb1",
+    "name": "史密斯机后撤弓步蹲",
+    "englishName": "Smith Rear Lunge",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VqrgN",
+      "exerciseId": "Smith Rear Lunge"
+    }
+  },
+  {
+    "id": "library-6ac31e66ea13",
+    "name": "史密斯机上斜臂屈伸",
+    "englishName": "Smith Incline Triceps Extension",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Triceps",
+    "primaryGroups": [
+      "Triceps"
+    ],
+    "primaryMuscles": [
+      "肱三头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vs1Cp",
+      "exerciseId": "Smith Incline Triceps Extension"
+    }
+  },
+  {
+    "id": "library-da68fb9aac18",
+    "name": "史密斯机坐姿提踵",
+    "englishName": "Smith Seated Calf Raise",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Calves",
+    "primaryGroups": [
+      "Calves"
+    ],
+    "primaryMuscles": [
+      "腓肠肌",
+      "比目鱼肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VrYb2",
+      "exerciseId": "Smith Seated Calf Raise"
+    }
+  },
+  {
+    "id": "library-c3bc688d2022",
+    "name": "史密斯机上斜卧推",
+    "englishName": "Smith Incline Bench Press",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vphag",
+      "exerciseId": "Smith Incline Bench Press"
+    }
+  },
+  {
+    "id": "library-6a4adfa2e38f",
+    "name": "史密斯机俯身划船",
+    "englishName": "Smith Bent Over Row",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "上背肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VqLWw",
+      "exerciseId": "Smith Bent Over Row"
+    }
+  },
+  {
+    "id": "library-d11974ad8edf",
+    "name": "史密斯机哈克深蹲",
+    "englishName": "Smith Hack Squat",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vt5xi",
+      "exerciseId": "Smith Hack Squat"
+    }
+  },
+  {
+    "id": "library-c276f211d529",
+    "name": "史密斯机下斜卧推",
+    "englishName": "Smith Decline Bench Press",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VsUQw",
+      "exerciseId": "Smith Decline Bench Press"
+    }
+  },
+  {
+    "id": "library-f930d28f2688",
+    "name": "史密斯机硬拉",
+    "englishName": "Smith Deadlift",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "臀肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VrJYW",
+      "exerciseId": "Smith Deadlift"
+    }
+  },
+  {
+    "id": "library-a879c8725afa",
+    "name": "史密斯机臀推",
+    "englishName": "Smith Hip Thrust",
+    "equipment": "Smith machine",
+    "equipmentTags": [
+      "Smith machine"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "臀肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VrrqN",
+      "exerciseId": "Smith Hip Thrust"
+    }
+  },
+  {
+    "id": "library-0f54f3e8b1ae",
+    "name": "反握引体向上",
+    "englishName": "Chin-Up",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "背阔肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VqCc7",
+      "exerciseId": "Chin-Up"
+    }
+  },
+  {
+    "id": "library-98ea76f41f91",
+    "name": "屈髋俯卧撑",
+    "englishName": "Pike Push-up",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VqjSb",
+      "exerciseId": "Pike Push-up"
+    }
+  },
+  {
+    "id": "library-e0a78c5efc6a",
+    "name": "俯卧撑",
+    "englishName": "Push-up",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vrijg",
+      "exerciseId": "Push-up"
+    }
+  },
+  {
+    "id": "library-088faa05b0b9",
+    "name": "鸟狗式",
+    "englishName": "Bird Dog",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "臀肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vq2i3",
+      "exerciseId": "Bird Dog"
+    }
+  },
+  {
+    "id": "library-8d0297567aeb",
+    "name": "双杠臂屈伸（胸部）",
+    "englishName": "Chest Dip",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vqqu6",
+      "exerciseId": "Chest Dip"
+    }
+  },
+  {
+    "id": "library-ed1deeed9629",
+    "name": "死虫式",
+    "englishName": "Dead Bug",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹直肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VsGpz",
+      "exerciseId": "Dead Bug"
+    }
+  },
+  {
+    "id": "library-9f78f29e3db3",
+    "name": "反向划船",
+    "englishName": "Inverted Row",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "上背肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vs3Qp",
+      "exerciseId": "Inverted Row"
+    }
+  },
+  {
+    "id": "library-46c2adbf375d",
+    "name": "正握引体向上",
+    "englishName": "Pull-up",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "背阔肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VqqNK",
+      "exerciseId": "Pull-up"
+    }
+  },
+  {
+    "id": "library-54d10c01361d",
+    "name": "侧平板支撑",
+    "englishName": "Side Plank",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹直肌"
+    ],
+    "assist": [],
+    "kind": "time",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VpzPt",
+      "exerciseId": "Side Plank"
+    }
+  },
+  {
+    "id": "library-b69a41586aff",
+    "name": "双杠臂屈伸（肱三头肌）",
+    "englishName": "Triceps Dip",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Triceps",
+    "primaryGroups": [
+      "Triceps"
+    ],
+    "primaryMuscles": [
+      "肱三头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VqYZP",
+      "exerciseId": "Triceps Dip"
+    }
+  },
+  {
+    "id": "library-be298651e543",
+    "name": "保加利亚分腿蹲",
+    "englishName": "Bulgarian Split Squat",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VpZLj",
+      "exerciseId": "Bulgarian Split Squat"
+    }
+  },
+  {
+    "id": "library-91740cf979ed",
+    "name": "自重深蹲",
+    "englishName": "Bodyweight Squat",
+    "equipment": "Bodyweight",
+    "equipmentTags": [
+      "Bodyweight"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VtFXG",
+      "exerciseId": "Bodyweight Squat"
+    }
+  },
+  {
+    "id": "library-d842c68bba60",
+    "name": "弹力带深蹲",
+    "englishName": "Band Squat",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VvaLe",
+      "exerciseId": "Band Squat"
+    }
+  },
+  {
+    "id": "library-79f43ad30f50",
+    "name": "弹力带辅助引体向上",
+    "englishName": "Band Assisted Pull-Up",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "背阔肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VwsAV",
+      "exerciseId": "Band Assisted Pull-Up"
+    }
+  },
+  {
+    "id": "library-fc386cbe7b99",
+    "name": "弹力带面拉",
+    "englishName": "Band Face Pull",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌后束"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VuhnE",
+      "exerciseId": "Band Face Pull"
+    }
+  },
+  {
+    "id": "library-b0bff776d3b1",
+    "name": "弹力带水平拉开",
+    "englishName": "Band Pull Apart",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders",
+      "Back"
+    ],
+    "primaryMuscles": [
+      "三角肌后束",
+      "菱形肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VwheQ",
+      "exerciseId": "Band Pull Apart"
+    }
+  },
+  {
+    "id": "library-9552b70cac7c",
+    "name": "弹力带帕洛夫抗旋转推举",
+    "englishName": "Resistance Band Horizontal Pallof Press",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹斜肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vv9JO",
+      "exerciseId": "Resistance Band Horizontal Pallof Press"
+    }
+  },
+  {
+    "id": "library-93ac3accfc8a",
+    "name": "俯身弹力带划船",
+    "englishName": "Band bent over row",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "上背肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vvbbw",
+      "exerciseId": "Band bent over row"
+    }
+  },
+  {
+    "id": "library-b1b8edc45637",
+    "name": "弹力带硬拉",
+    "englishName": "Band Deadlift",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "臀肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VuQII",
+      "exerciseId": "Band Deadlift"
+    }
+  },
+  {
+    "id": "library-fef639b10767",
+    "name": "弹力带侧平举",
+    "englishName": "Band Lateral Raise",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vtc9G",
+      "exerciseId": "Band Lateral Raise"
+    }
+  },
+  {
+    "id": "library-5a93407cc366",
+    "name": "弹力带夹胸",
+    "englishName": "Band Chest Fly",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vtl78",
+      "exerciseId": "Band Chest Fly"
+    }
+  },
+  {
+    "id": "library-e3541c48878b",
+    "name": "弹力带前平举",
+    "englishName": "Band front raise",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VtfSt",
+      "exerciseId": "Band front raise"
+    }
+  },
+  {
+    "id": "library-1ab7595fa446",
+    "name": "弹力带单臂肩推",
+    "englishName": "Band Single Arm Shoulder Press",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8Vw1vY",
+      "exerciseId": "Band Single Arm Shoulder Press"
+    }
+  },
+  {
+    "id": "library-339ac4e8aa10",
+    "name": "俯身弹力带高位下拉",
+    "englishName": "Band Bent Over Lat Pulldown",
+    "equipment": "Resistance band",
+    "equipmentTags": [
+      "Resistance band"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "背阔肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbP8VvZL8",
+      "exerciseId": "Band Bent Over Lat Pulldown"
+    }
+  },
+  {
+    "id": "library-ee71d691ca71",
+    "name": "壶铃杯式深蹲",
+    "englishName": "Kettlebell Goblet Squat",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATDofG",
+      "exerciseId": "Kettlebell Goblet Squat"
+    }
+  },
+  {
+    "id": "library-b2621c05a41c",
+    "name": "壶铃摇摆",
+    "englishName": "Kettlebell Swing",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "primaryMuscles": [
+      "臀大肌",
+      "腘绳肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATCA5C",
+      "exerciseId": "Kettlebell Swing"
+    }
+  },
+  {
+    "id": "library-3dacfb3deae6",
+    "name": "壶铃单臂摇摆",
+    "englishName": "Kettlebell One Arm Swing",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Glutes",
+    "primaryGroups": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "primaryMuscles": [
+      "臀大肌",
+      "腘绳肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATBxe1",
+      "exerciseId": "Kettlebell One Arm Swing"
+    }
+  },
+  {
+    "id": "library-166285bc95a0",
+    "name": "壶铃风车",
+    "englishName": "Kettlebell Windmill",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATB9va",
+      "exerciseId": "Kettlebell Windmill"
+    }
+  },
+  {
+    "id": "library-bf38339c8368",
+    "name": "壶铃交替俯身划船（大猩猩划船）",
+    "englishName": "Kettlebell Gorilla Row",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "上背肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATAY7Y",
+      "exerciseId": "Kettlebell Gorilla Row"
+    }
+  },
+  {
+    "id": "library-53ec8cd3761e",
+    "name": "壶铃前蹲",
+    "englishName": "Kettlebell Front Squat",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATAcfD",
+      "exerciseId": "Kettlebell Front Squat"
+    }
+  },
+  {
+    "id": "library-d7c29a4443d6",
+    "name": "壶铃罗马尼亚硬拉",
+    "englishName": "Kettlebell Romanian Deadlift",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Hamstrings",
+    "primaryGroups": [
+      "Hamstrings"
+    ],
+    "primaryMuscles": [
+      "腘绳肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATAtZ1",
+      "exerciseId": "Kettlebell Romanian Deadlift"
+    }
+  },
+  {
+    "id": "library-50abf5de0492",
+    "name": "壶铃弯举",
+    "englishName": "Kettlebell Biceps Curl",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Biceps",
+    "primaryGroups": [
+      "Biceps"
+    ],
+    "primaryMuscles": [
+      "肱二头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATBlqV",
+      "exerciseId": "Kettlebell Biceps Curl"
+    }
+  },
+  {
+    "id": "library-f3e6398f1a13",
+    "name": "壶铃单臂地板卧推",
+    "englishName": "Kettlebell One Arm Floor Press",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATDcS2",
+      "exerciseId": "Kettlebell One Arm Floor Press"
+    }
+  },
+  {
+    "id": "library-5247f5a04508",
+    "name": "壶铃单臂抓举",
+    "englishName": "Kettlebell One Arm Snatch",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes",
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌",
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATDLQh",
+      "exerciseId": "Kettlebell One Arm Snatch"
+    }
+  },
+  {
+    "id": "library-9b1f0b310e63",
+    "name": "壶铃后撤弓步蹲",
+    "englishName": "Kettlebell Backward Lunge",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads",
+      "Glutes"
+    ],
+    "primaryMuscles": [
+      "股四头肌",
+      "臀大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATCR9q",
+      "exerciseId": "Kettlebell Backward Lunge"
+    }
+  },
+  {
+    "id": "library-61253c53f7d7",
+    "name": "壶铃翻举接推举",
+    "englishName": "Kettlebell Clean and Press",
+    "equipment": "Kettlebell",
+    "equipmentTags": [
+      "Kettlebell"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATD1dq",
+      "exerciseId": "Kettlebell Clean and Press"
+    }
+  },
+  {
+    "id": "library-0340003affc8",
+    "name": "药球俯卧撑",
+    "englishName": "Push-Up Medicine Ball",
+    "equipment": "Other equipment",
+    "equipmentTags": [
+      "Other equipment"
+    ],
+    "muscle": "Chest",
+    "primaryGroups": [
+      "Chest"
+    ],
+    "primaryMuscles": [
+      "胸大肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATDoGC",
+      "exerciseId": "Push-Up Medicine Ball"
+    }
+  },
+  {
+    "id": "library-e9d1856c2aee",
+    "name": "负重卷腹",
+    "englishName": "Weighted Crunch",
+    "equipment": "Other equipment",
+    "equipmentTags": [
+      "Other equipment"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹直肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATAoFp",
+      "exerciseId": "Weighted Crunch"
+    }
+  },
+  {
+    "id": "library-d46e7e1df5f5",
+    "name": "负重俄罗斯转体",
+    "englishName": "Weighted Russian Twist",
+    "equipment": "Other equipment",
+    "equipmentTags": [
+      "Other equipment"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹直肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATAsAo",
+      "exerciseId": "Weighted Russian Twist"
+    }
+  },
+  {
+    "id": "library-0274104504d5",
+    "name": "悬挂带划船",
+    "englishName": "Suspender Row",
+    "equipment": "Other equipment",
+    "equipmentTags": [
+      "Other equipment"
+    ],
+    "muscle": "Back",
+    "primaryGroups": [
+      "Back"
+    ],
+    "primaryMuscles": [
+      "背阔肌",
+      "上背肌群"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATB2BD",
+      "exerciseId": "Suspender Row"
+    }
+  },
+  {
+    "id": "library-c1954d7e4894",
+    "name": "健腹轮滚动",
+    "englishName": "Wheel Rollout",
+    "equipment": "Other equipment",
+    "equipmentTags": [
+      "Other equipment"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹直肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATBjKt",
+      "exerciseId": "Wheel Rollout"
+    }
+  },
+  {
+    "id": "library-cf26690ac676",
+    "name": "悬挂带面拉",
+    "englishName": "Suspender Face Pull",
+    "equipment": "Other equipment",
+    "equipmentTags": [
+      "Other equipment"
+    ],
+    "muscle": "Shoulders",
+    "primaryGroups": [
+      "Shoulders"
+    ],
+    "primaryMuscles": [
+      "三角肌后束"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATCWT9",
+      "exerciseId": "Suspender Face Pull"
+    }
+  },
+  {
+    "id": "library-ac46395df02b",
+    "name": "负重下斜卷腹",
+    "englishName": "Weighted decline crunch",
+    "equipment": "Other equipment",
+    "equipmentTags": [
+      "Other equipment"
+    ],
+    "muscle": "Core",
+    "primaryGroups": [
+      "Core"
+    ],
+    "primaryMuscles": [
+      "腹直肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATC55j",
+      "exerciseId": "Weighted decline crunch"
+    }
+  },
+  {
+    "id": "library-07403fff3212",
+    "name": "负重西斯深蹲",
+    "englishName": "Weighted Sissy Squat",
+    "equipment": "Other equipment",
+    "equipmentTags": [
+      "Other equipment"
+    ],
+    "muscle": "Quads",
+    "primaryGroups": [
+      "Quads"
+    ],
+    "primaryMuscles": [
+      "股四头肌"
+    ],
+    "assist": [],
+    "kind": "weight",
+    "tip": "动作说明待补充；当前原型仅用于动作查找、选择与训练记录流程评审。",
+    "source": {
+      "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+      "table": "动作库",
+      "tableId": "tblYjDIU0VRNeF3k",
+      "recordId": "reczz28gbPATDyfq",
+      "exerciseId": "Weighted Sissy Squat"
+    }
+  }
+]

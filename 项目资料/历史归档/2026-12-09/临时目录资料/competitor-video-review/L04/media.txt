@@ -1,0 +1,66 @@
+### Result
+"{\"url\":\"https://www.tiktok.com/@joinladder/video/7566632802796555550\",\"videos\":[{\"duration\":70.94378684807256,\"time\":8.192713,\"paused\":false,\"ready\":4,\"src\":\"blob:https://www.tiktok.com/51dc9c93-cfa3-414d-9641-b77c955777a5\"},{\"duration\":60.92775510204082,\"time\":0.166833,\"paused\":true,\"ready\":4,\"src\":\"blob:https://www.tiktok.com/1987ccfa-ae24-4402-a17b-d63e31c0a78b\"}],\"text\":\"ile feeling confident in her body, is everything. She’s never felt so confident and so strong, and that confidence makes all the difference. Hilary Duff trains on Ladder. @hilaryduff #LadderPartner #hilaryduff #ladderapp\\nLadder | Fitness App\\n33.2K\\n·\\n4-22\\nProgressive overload is the secret sauce!\\nLadder | Fitness App\\n56\\n·\\n4 天前\\nAll you have to do is commit. Get your first week free!\\nLadder | Fitness App\\n42\\n·\\n11-26\\nThe best time to start is now! Get your first week free!\\nLadder | Fitness App\\n25\\n·\\n11-25\\nYou can do core work every day and still never see your abs. Core work builds them. What shows them is your body using a little more energy than it takes in, consistently, over time. That doesn't have to mean eating less. For me it looks like more movement in my day, cardio I actually enjoy, and enough protein to stay full and hold on to muscle. Ladder Flex has follow-along cardio training, so that part is already planned. First week free!🫶🏽 #cardio #abs #coreworkout #gymgirl\\nLadder | Fitness App\\n33\\n·\\n11-24\\nThis core burner from Coach Maia is just one of many you’ll find in Flex. Flex is Ladder’s on-demand workout library, made for the days you want to switch things up. Add some mobility or stretching, or try a session with a new coach for a fun change of pace. Save it for later 💪 and send it to your workout buddy 📲 - #coreworkout #abworkout #strengthtraining #pilates\\nLadder | Fitness App\\n45\\n·\\n11-21\\nLadder | Fitness App\\n54\\n·\\n11-20\\nThe gym is our happy place, can’t you tell?\\nLadder | Fitness App\\n192\\n·\\n11-19\\nIf you’re exhausted of guessing and want a proven plan that works, Ladder is for you. Your first week is free, try the link in our bio 🤍\\nLadder | Fitness App\\n22\\n·\\n11-17\\nAnd this is why we leave the programming to our expert coaches😅\\nLadder | Fitness App\\n47\\n·\\n11-13\\nLadder makes workouts fit your life and maximize your time in the gym. Try one week free, link in bio 🤍\\nLadder | Fitness App\\n46\\n·\\n11-12\\nWhy we chose Hilary Duff 🤍 Touring, acting, raising four kids, and still making strength training a priority. Try the Hilary Duff Tour Workout on Ladder, and get your first week free. Link in bio.\\nLadder | Fitness App\\n137\\n·\\n11-11\\nFull Body Workout, 8 exercises 20 min. All you need is dumbbells!\\nLadder | Fitness App\\n45\\n·\\n11-10\\n5 min beginner abs knee tucks dead bug alternating sit ups 30 sec each x 3 rounds, 30 sec rest between rounds ⠀ knee tucks target the lower rectus abdominis and hip flexors dead bugs train the transverse abdominis, the deep layer that stabilizes your spine alternating sit ups add rotation, which brings in the obliques 2 to 3 direct core sessions a week is enough. compound lifts like squats and deadlifts already load the core heavily ⠀ save this for your next gym day . . . #beginnerworkout #coreworkout #abworkout\\nLadder | Fitness App\\n27\\n·\\n11-6\\nGo to core finisher🌶️\\nLadder | Fitness App\\n59\\n·\\n11-6\\n跳过\\n登录 TikTok\\n使用二维码登录\\n使用手机号码或电子邮箱\\n使用 Facebook 登录\\n使用 Google 登录\\n使用 Apple 登录\\n\\n继续即表示你同意 TikTok 的《服务条款》，同时确认你已阅读 TikTok 的《隐私政策》。\\n\\n还没有账号？\\n注册\"}"
+### Ran Playwright code
+```js
+await page.evaluate('() => (JSON.stringify({url:location.href,videos:Array.from(document.querySelectorAll("video")).map(v=>({duration:v.duration,time:v.currentTime,paused:v.paused,ready:v.readyState,src:v.currentSrc})),text:document.body.innerText.slice(-3000)}))');
+```
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+- 34: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=3)
+- 35: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 36: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 37: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=joinladder&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 38: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Boostcamp&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 39: [site:fitbod.me/blog/ - Google 搜索](https://www.google.com/search?q=site%3Afitbod.me%2Fblog%2F&sei=7ooWa_mCA_6ckPIP_IiLkQ8)
+- 40: [site:hevyapp.com workout - Google 搜索](https://www.google.com/search?q=site%3Ahevyapp.com+workout)
+- 41: [site:blog.joinladder.com - Google 搜索](https://www.google.com/search?q=site%3Ablog.joinladder.com)
+- 42: [site:boostcamp.app/blogs/ - Google 搜索](https://www.google.com/search?q=site%3Aboostcamp.app%2Fblogs%2F)
+- 43: [Stop copying someone else’s routine - start following your own with Fitbod - YouTube](https://www.youtube.com/shorts/hZBIFjbaaIw)
+- 44: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1324156818652081&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=1680675265485923)
+- 45: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1287937086852147&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=343527148842178)
+- 46: [登录 | TikTok](https://www.tiktok.com/@fitbodapp/video/7638775088375958798)
+- 47: [登录 | TikTok](https://www.tiktok.com/@hevyapp/video/7439025855621385504)
+- 48: [(1) Facebook](https://www.facebook.com/reel/1464936928440997)
+- 49: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=1275280095069959&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=117544788069750)
+- 50: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CN&id=2258309931652807&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=1622022488076753)
+- 51: [登录 | TikTok](https://www.tiktok.com/@joinladder/video/7631252299423173902)
+- 52: (current) [登录 | TikTok](https://www.tiktok.com/@joinladder/video/7566632802796555550)
+### Page
+- Page URL: https://www.tiktok.com/@joinladder/video/7566632802796555550
+- Page Title: 登录 | TikTok
+- Console: 20 errors, 46 warnings
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-08T03-05-44-706Z.log#L105-L107

@@ -1,0 +1,611 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "approx_char_count": 9492,
+    "has_more": false,
+    "ranges": [
+      {
+        "actual_range": "A1:E10",
+        "cells": [
+          [
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "重点"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "发现的问题"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "简单理解"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF258",
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已补充的内容"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你补充（橙色）"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "1. 产品方向不明确"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "原来的9个竞品跨训练、健康数据和饮食，无法直接得出要做什么。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "先选一个人群的一件事，再比较直接对手。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ 原9表已补充各自定位和直接比较对象；力量训练优先看Hevy、Fitbod、Strong、Boostcamp与Gymverse。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你补充：确定目标市场、能投入的时间和预算，以及是否有教练合作。再从访谈结果选一个主要场景。"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "2. 重要竞品没看全"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "原表缺少力量训练的重要对手，也缺少拍照记餐对照。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "不能只挑看起来有趣的小App。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ 保留原5款重点对照；新增16款训练及系统参照，覆盖居家、女性力量、更年期、孕产和HYROX。已补功能、使用路径、收费、评论、Logo和点点速览；需要实测的内容标橙色。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你实测：先用同一训练目标体验Hevy、Fitbod和Gymverse。Strong、Boostcamp用于核对记录与课程差异，可第二轮体验。"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "3. 没研究用户从哪里来"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "公开页面能看到邀请、分享、教练和内容入口，但没有渠道占比与获客成本。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "有传播功能，不代表用户真的会传播，也不代表获客便宜。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ 9表已区分产品内传播入口与我们可测试的内容主题；对照表补了Hevy分享、Boostcamp教练计划、Cal AI拍照演示等入口。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你补充：用Apple Ads账号查看strength training、workout tracker、menopause workout、hyrox的搜索热度并截图。选一个方向发10条内容，统一记录曝光、访问和报名；热度与播放量都不能直接证明付费。"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "4. 调研停留在产品介绍"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "真实操作、免费范围和实际购买页仍缺证据。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "功能有介绍，不等于能顺畅用完。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ 原9表末行改为橙色“需你实测”，写明具体任务；第一轮优先Gymverse、LADDER、Hevy和Fitbod。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你实测：记录账号地区、版本、首次完成耗时、免费可用范围、购买页截图；练完一节后记录是否愿意第二天继续及原因。无需为了调研购买全部产品。"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "5. 没找到用户还缺什么"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "原反馈偏泛，缺少近期具体抱怨与可复现步骤。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "要找反复影响使用的麻烦，不能只抄好评。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ 已读取原9款及新增5款的美区近期公开评论，更新具体问题。包括计划不适配、记录丢失、免费内容减少、换动作后语音不一致。AbMaxx仅取得29条，其余各50条；不用于估算投诉比例。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你实测：优先复测计划与器械不匹配、动作替换、收费点和数据保存。记录“出现/未出现/无法验证”，并保留步骤；已修复的问题不当作新机会。"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "6. 不能只看别人赚多少钱"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "成熟产品的教练、食物库和历史数据不能低成本照搬。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "要找自己能交付、用户又愿意付钱的部分。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ 9表“可借鉴方向”已收缩为可先做的小范围功能，同时写出不宜一次复制的内容投入；收益没有换算成个人开发可行性。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你补充：列出开发能力、内容来源和月预算。找5–8名目标用户看一个简单方案，问当前怎么解决、花过多少钱、愿意尝试什么；用真实报名或付费测试继续验证。"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "7. 力量训练还要细分"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "通用记录和计划已有成熟选择，单纯加AI不够。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "应找某类用户在某个时刻做不到的事。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ 对照表已拆出记录、自动计划、教练课程三类竞争；原9表补了能借鉴的小范围场景，如漏练调整、短时训练、伙伴坚持。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你补充：访谈时围绕最近一次真实训练受阻经历，记录发生频率、现用替代办法和愿付成本；优先选最重复的问题，再决定是否针对更年期或Hyrox。"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "8. 更年期方向仍需验证"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "已有Menovation、StrongDay 40+、Vitalia等产品，搜索需求与收入证据仍不足。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "不是没有对手，也不能现在就认定值得开发。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#F5F6F7",
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ 已将这个方向保留为候选，未写成已证实机会。重点比较低体力时如何调整、动作替换和计划是否容易执行，而非只换女性年龄标签。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你实测：体验Menovation、StrongDay 40+、Vitalia的首次训练和调整入口；结合5–8名目标用户访谈与关键词结果判断。涉及训练安全与专业内容时找有资质的教练参与，不自行推断身体状况。"
+            }
+          ],
+          [
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "9. Gymverse收入值得核对"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "点点显示的是估算范围；当月收入可能来自老订阅和年付用户。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "收入除以当月下载量，不能直接当作每个新用户的价值。"
+            },
+            {
+              "cell_styles": {
+                "font_color": "#242424",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "✅ Gymverse表已补与Hevy、Fitbod的对比任务、近期收费反馈和计划调整问题；保留原估算数据，没有把区间下限算成精确指标。"
+            },
+            {
+              "cell_styles": {
+                "background_color": "#FFF7ED",
+                "font_color": "#B54708",
+                "font_size": 12,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "top",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "需你补充：导出同平台、同国家、同月份近6个月下载与收入，保留筛选截图；再结合购买页、年付价格和实际权益解释，无法取得转化或留存时保持未知。"
+            }
+          ]
+        ],
+        "col_indices": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "range": "A1:E10",
+        "row_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "truncated": false
+      }
+    ],
+    "returned_cell_count": 50,
+    "revision": 323,
+    "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

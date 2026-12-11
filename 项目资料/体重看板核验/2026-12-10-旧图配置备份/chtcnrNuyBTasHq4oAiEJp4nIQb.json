@@ -1,0 +1,119 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "block": {
+      "block_id": "chtcnrNuyBTasHq4oAiEJp4nIQb",
+      "data_config": {
+        "filter": {
+          "conditions": [
+            {
+              "field_name": "体重（斤）",
+              "operator": "isGreater",
+              "value": [
+                "0"
+              ]
+            },
+            {
+              "field_name": "日期",
+              "operator": "isNotEmpty"
+            },
+            {
+              "field_name": "成员",
+              "operator": "is",
+              "value": [
+                "雪"
+              ]
+            }
+          ],
+          "conjunction": "and"
+        },
+        "group_by": [
+          {
+            "field_name": "手机日期体重标签",
+            "mode": "integrated",
+            "sort": {
+              "order": "asc",
+              "type": "group"
+            }
+          }
+        ],
+        "name_style": {
+          "bold": false
+        },
+        "series": [
+          {
+            "field_name": "体重（斤）",
+            "rollup": "AVERAGE"
+          }
+        ],
+        "table_name": "体重记录",
+        "viewModel": {
+          "rules": {
+            "legend": {
+              "legend": {
+                "visible": false
+              }
+            },
+            "series": {
+              "rules": {
+                "dmk-fldFOEEC0CAVERAGE": {
+                  "dataLabel": {
+                    "position": "top",
+                    "visible": true
+                  },
+                  "spec": {
+                    "size": 5
+                  }
+                }
+              }
+            },
+            "xyAxes": {
+              "detail": {
+                "index0": {
+                  "reverse": false
+                },
+                "value0": {
+                  "range": {
+                    "max": 110,
+                    "min": 95
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "name": "雪（目标99斤）｜每日体重（斤）",
+      "position": {
+        "h": 3,
+        "w": 4,
+        "x": 8,
+        "y": 1
+      },
+      "series_descriptors": [
+        {
+          "key": "dmk-fldFOEEC0CAVERAGE",
+          "storage_paths": [
+            "viewModel.rules.series.rules"
+          ]
+        }
+      ],
+      "standard_position": {
+        "h": 312,
+        "w": 498,
+        "x": 996,
+        "y": 104
+      },
+      "type": "line"
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

@@ -1,0 +1,547 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: (current) [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+### Page
+- Page URL: https://www.youtube.com/@TrainWithBoostcamp/videos
+- Page Title: Boostcamp App - YouTube
+- Console: 6 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e23] [cursor=pointer]
+      - generic [ref=e26]:
+        - search [ref=e27]:
+          - generic [ref=e29]:
+            - combobox "搜索" [ref=e32]
+            - button "Search" [ref=e33] [cursor=pointer]
+        - generic [ref=e38]:
+          - button "通过语音搜索内容" [ref=e40] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e45]:
+        - button "设置" [ref=e50] [cursor=pointer]
+        - link "登录" [ref=e56] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540TrainWithBoostcamp%252Fvideos&hl=zh-CN&ec=65620
+  - navigation [ref=e60]:
+    - generic [ref=e61]:
+      - link "首页" [ref=e63] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e69] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e75] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e81] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e86]:
+    - main [ref=e87]:
+      - generic [ref=e94]:
+        - generic [ref=e108]:
+          - heading "Boostcamp App" [level=1] [ref=e110]
+          - generic [ref=e111]:
+            - group [ref=e112]:
+              - generic [ref=e113]: "@TrainWithBoostcamp"
+            - generic [aria-hidden] [ref=e114]: •
+            - group [ref=e115]:
+              - generic "1,430位订阅者" [ref=e116]: 1430位订阅者
+              - generic [aria-hidden] [ref=e117]: •
+              - generic [ref=e118]: 342 个视频
+          - generic [ref=e120] [cursor=pointer]:
+            - generic [ref=e121]: Boostcamp is the last weight training app you'll ever need. Follow progression-based workout programs made by evidence-based coaches, create your own custom workouts, and track your training analytics.
+            - button "说明。Boostcamp is the last weight training app you'll ever need. …点按即可了解详情。" [ref=e122]:
+              - generic [ref=e123]: …更多
+          - generic [ref=e124]:
+            - link "boostcamp.app" [ref=e129] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IYTh6VlpfZ3pQVXlxSG5oUXZRQ1Q3OHxBQnJ0NjluUWl1Z2paRW85WVhwZFdEbzhfN3ZNeU5QeXVZN3VhZ1NwbHFCeGM5QWgyQ1BmcWplVVlQcUVOYTc1ZENJTURPRW5vUW8tcUpONjBHTlZsWGZnQllZWHNNa3c3WmNT&q=https%3A%2F%2Fwww.boostcamp.app%2F
+            - button "和另外 1 个链接" [ref=e136] [cursor=pointer]
+          - button "订阅" [ref=e140] [cursor=pointer]
+        - tablist [ref=e146]:
+          - tablist [ref=e150]:
+            - tab "首页" [ref=e151] [cursor=pointer]
+            - tab "视频" [selected] [ref=e153] [cursor=pointer]
+            - tab "Shorts" [ref=e155] [cursor=pointer]
+            - tab "播客" [ref=e157] [cursor=pointer]
+            - tab "播放列表" [ref=e159] [cursor=pointer]
+            - tab "帖子" [ref=e161] [cursor=pointer]
+            - button "搜索" [ref=e166] [cursor=pointer]
+      - generic [ref=e174]:
+        - tablist [ref=e177]:
+          - tab "最新" [selected] [ref=e178] [cursor=pointer]
+          - tab "最热门" [ref=e181] [cursor=pointer]
+          - tab "最早" [ref=e184] [cursor=pointer]
+        - generic [ref=e187]:
+          - generic [ref=e191] [cursor=pointer]:
+            - link [aria-hidden] [ref=e192]:
+              - /url: /watch?v=rLdoc3mkPa8
+              - img [ref=e198]:
+                - generic [aria-hidden] [ref=e199]: 11:35
+            - generic [ref=e201]:
+              - generic [ref=e202]:
+                - heading [level=3] [ref=e203]:
+                  - link "Arnold Classic 2026 Was INSANE… Craziest Booths, Fitness Fads, and Influencers 11分钟35秒钟" [ref=e204]:
+                    - /url: /watch?v=rLdoc3mkPa8
+                    - text: Arnold Classic 2026 Was INSANE… Craziest Booths, Fitness Fads, and Influencers
+                - group [ref=e207]:
+                  - generic [ref=e208]: Boostcamp App
+                  - generic [ref=e209]: 和Bruce
+                  - generic "161次观看" [ref=e213]: "161"
+                  - generic "8个月前" [ref=e214]
+              - button "其他操作" [ref=e217]
+          - generic [ref=e224] [cursor=pointer]:
+            - link [aria-hidden] [ref=e225]:
+              - /url: /watch?v=KSq8AeAd2Wo
+              - img [ref=e231]:
+                - generic [aria-hidden] [ref=e232]: 1:13:26
+            - generic [ref=e234]:
+              - generic [ref=e235]:
+                - heading [level=3] [ref=e236]:
+                  - 'link "Muscle Building Wisdom - Fazlifts | Boostcamp Podcast #11 1小时13分钟" [ref=e237]':
+                    - /url: /watch?v=KSq8AeAd2Wo
+                    - text: "Muscle Building Wisdom - Fazlifts | Boostcamp Podcast #11"
+                - group [ref=e240]:
+                  - generic "1,456次观看" [ref=e244]: "1456"
+                  - generic "1年前" [ref=e245]
+              - button "其他操作" [ref=e248]
+          - generic [ref=e255] [cursor=pointer]:
+            - link [aria-hidden] [ref=e256]:
+              - /url: /watch?v=iUvcA0NHRpY
+              - img [ref=e262]:
+                - generic [aria-hidden] [ref=e263]: 56:36
+            - generic [ref=e265]:
+              - generic [ref=e266]:
+                - heading [level=3] [ref=e267]:
+                  - link "How to Become a Hybrid Athlete with Bryan Boorstein 56分钟" [ref=e268]:
+                    - /url: /watch?v=iUvcA0NHRpY
+                    - text: How to Become a Hybrid Athlete with Bryan Boorstein
+                - group [ref=e271]:
+                  - generic "707次观看" [ref=e275]: "707"
+                  - generic "2年前" [ref=e276]
+              - button "其他操作" [ref=e279]
+          - generic [ref=e286] [cursor=pointer]:
+            - link [aria-hidden] [ref=e287]:
+              - /url: /watch?v=J0VyRkkRIac
+              - img [ref=e293]:
+                - generic [aria-hidden] [ref=e294]: 2:09
+            - generic [ref=e296]:
+              - generic [ref=e297]:
+                - heading [level=3] [ref=e298]:
+                  - link "Effective Exercises and Strategies for Building Muscle 2分钟9秒钟" [ref=e299]:
+                    - /url: /watch?v=J0VyRkkRIac
+                    - text: Effective Exercises and Strategies for Building Muscle
+                - group [ref=e302]:
+                  - generic "87次观看" [ref=e306]: "87"
+                  - generic "2年前" [ref=e307]
+              - button "其他操作" [ref=e310]
+          - generic [ref=e317] [cursor=pointer]:
+            - link [aria-hidden] [ref=e318]:
+              - /url: /watch?v=LkIQYu0RRsQ
+              - img [ref=e324]:
+                - generic [aria-hidden] [ref=e325]: 2:32
+            - generic [ref=e327]:
+              - generic [ref=e328]:
+                - heading [level=3] [ref=e329]:
+                  - link "How to Choose the Right Squat Variation for Your Fitness Goals 2分钟32秒钟" [ref=e330]:
+                    - /url: /watch?v=LkIQYu0RRsQ
+                    - text: How to Choose the Right Squat Variation for Your Fitness Goals
+                - group [ref=e333]:
+                  - generic "161次观看" [ref=e337]: "161"
+                  - generic "2年前" [ref=e338]
+              - button "其他操作" [ref=e341]
+          - generic [ref=e348] [cursor=pointer]:
+            - link [aria-hidden] [ref=e349]:
+              - /url: /watch?v=ng15CRoZfzE
+              - img [ref=e355]:
+                - generic [aria-hidden] [ref=e356]: 1:05
+            - generic [ref=e358]:
+              - generic [ref=e359]:
+                - heading [level=3] [ref=e360]:
+                  - link "Transitioning From Bodybuilding to Strength Training 1分钟5秒钟" [ref=e361]:
+                    - /url: /watch?v=ng15CRoZfzE
+                    - text: Transitioning From Bodybuilding to Strength Training
+                - group [ref=e364]:
+                  - generic "89次观看" [ref=e368]: "89"
+                  - generic "2年前" [ref=e369]
+              - button "其他操作" [ref=e372]
+          - generic [ref=e379] [cursor=pointer]:
+            - link [aria-hidden] [ref=e380]:
+              - /url: /watch?v=Mxtzpp5_A3I
+              - img [ref=e386]:
+                - generic [aria-hidden] [ref=e387]: 1:44:38
+            - generic [ref=e389]:
+              - generic [ref=e390]:
+                - heading [level=3] [ref=e391]:
+                  - 'link "Transition from Powerlifting to Bodybuilding - Dr. Eric Helms | Boostcamp Podcast #9 1小时44分钟" [ref=e392]':
+                    - /url: /watch?v=Mxtzpp5_A3I
+                    - text: "Transition from Powerlifting to Bodybuilding - Dr. Eric Helms | Boostcamp Podcast #9"
+                - group [ref=e395]:
+                  - generic "2,099次观看" [ref=e399]: "2099"
+                  - generic "2年前" [ref=e400]
+              - button "其他操作" [ref=e403]
+          - generic [ref=e410] [cursor=pointer]:
+            - link [aria-hidden] [ref=e411]:
+              - /url: /watch?v=JExR3o_ITaA
+              - img [ref=e417]:
+                - generic [aria-hidden] [ref=e418]: 2:03
+            - generic [ref=e420]:
+              - generic [ref=e421]:
+                - heading [level=3] [ref=e422]:
+                  - 'link "The Most Optimal Upper Lower Split: The Ultimate 4 Day Workout Plan 2分钟3秒钟" [ref=e423]':
+                    - /url: /watch?v=JExR3o_ITaA
+                    - text: "The Most Optimal Upper Lower Split: The Ultimate 4 Day Workout Plan"
+                - group [ref=e426]:
+                  - generic "410次观看" [ref=e430]: "410"
+                  - generic "2年前" [ref=e431]
+              - button "其他操作" [ref=e434]
+          - generic [ref=e441] [cursor=pointer]:
+            - link [aria-hidden] [ref=e442]:
+              - /url: /watch?v=de_YD2Ymq-M
+              - img [ref=e448]:
+                - generic [aria-hidden] [ref=e449]: 1:16:22
+            - generic [ref=e451]:
+              - generic [ref=e452]:
+                - heading [level=3] [ref=e453]:
+                  - 'link "GZCL Method - Cody Lefever | Boostcamp Podcast #8 1小时16分钟" [ref=e454]':
+                    - /url: /watch?v=de_YD2Ymq-M
+                    - text: "GZCL Method - Cody Lefever | Boostcamp Podcast #8"
+                - group [ref=e457]:
+                  - generic "5,460次观看" [ref=e461]: "5460"
+                  - generic "2年前" [ref=e462]
+              - button "其他操作" [ref=e465]
+          - generic [ref=e472] [cursor=pointer]:
+            - link [aria-hidden] [ref=e473]:
+              - /url: /watch?v=MzM7MS2eyI8
+              - img [ref=e479]:
+                - generic [aria-hidden] [ref=e480]: 1:18
+            - generic [ref=e482]:
+              - generic [ref=e483]:
+                - heading [level=3] [ref=e484]:
+                  - link "Alex Bromley’s one year programming advice for a new lifter? 1分钟18秒钟" [ref=e485]:
+                    - /url: /watch?v=MzM7MS2eyI8
+                    - text: Alex Bromley’s one year programming advice for a new lifter?
+                - group [ref=e488]:
+                  - generic "402次观看" [ref=e492]: "402"
+                  - generic "3年前" [ref=e493]
+              - button "其他操作" [ref=e496]
+          - generic [ref=e503] [cursor=pointer]:
+            - link [aria-hidden] [ref=e504]:
+              - /url: /watch?v=dXk173Z8_Jk
+              - img [ref=e510]:
+                - generic [aria-hidden] [ref=e511]: 1:24:00
+            - generic [ref=e513]:
+              - generic [ref=e514]:
+                - heading [level=3] [ref=e515]:
+                  - 'link "Deadlift Masterclass - Bryce Lewis | Boostcamp Podcast #7 1小时24分钟" [ref=e516]':
+                    - /url: /watch?v=dXk173Z8_Jk
+                    - text: "Deadlift Masterclass - Bryce Lewis | Boostcamp Podcast #7"
+                - group [ref=e519]:
+                  - generic "360次观看" [ref=e523]: "360"
+                  - generic "3年前" [ref=e524]
+              - button "其他操作" [ref=e527]
+          - generic [ref=e534] [cursor=pointer]:
+            - link [aria-hidden] [ref=e535]:
+              - /url: /watch?v=diBacJBrYF8
+              - img [ref=e541]:
+                - generic [aria-hidden] [ref=e542]: 11:07
+            - generic [ref=e544]:
+              - generic [ref=e545]:
+                - heading [level=3] [ref=e546]:
+                  - link "Science or Fad? \"Functional\", Sauna and Ice Bath, Maingaining 11分钟7秒钟" [ref=e547]:
+                    - /url: /watch?v=diBacJBrYF8
+                    - text: Science or Fad? "Functional", Sauna and Ice Bath, Maingaining
+                - group [ref=e550]:
+                  - generic "109次观看" [ref=e554]: "109"
+                  - generic "3年前" [ref=e555]
+              - button "其他操作" [ref=e558]
+          - generic [ref=e565] [cursor=pointer]:
+            - link [aria-hidden] [ref=e566]:
+              - /url: /watch?v=ygAk3OSTFmY
+              - img [ref=e572]:
+                - generic [aria-hidden] [ref=e573]: 7:04
+            - generic [ref=e575]:
+              - generic [ref=e576]:
+                - heading [level=3] [ref=e577]:
+                  - link "Alex Bromley 1 year programming advice for new lifters (The Boostcamp Podcast) 7分钟4秒钟" [ref=e578]:
+                    - /url: /watch?v=ygAk3OSTFmY
+                    - text: Alex Bromley 1 year programming advice for new lifters (The Boostcamp Podcast)
+                - group [ref=e581]:
+                  - generic "880次观看" [ref=e585]: "880"
+                  - generic "3年前" [ref=e586]
+              - button "其他操作" [ref=e589]
+          - generic [ref=e596] [cursor=pointer]:
+            - link [aria-hidden] [ref=e597]:
+              - /url: /watch?v=WJaJL54TFe8
+              - img [ref=e603]:
+                - generic [aria-hidden] [ref=e604]: 1:29:54
+            - generic [ref=e606]:
+              - generic [ref=e607]:
+                - heading [level=3] [ref=e608]:
+                  - 'link "Alex Bromley - Strength Training 101 | Boostcamp Podcast #6 1小时29分钟" [ref=e609]':
+                    - /url: /watch?v=WJaJL54TFe8
+                    - text: "Alex Bromley - Strength Training 101 | Boostcamp Podcast #6"
+                - group [ref=e612]:
+                  - generic "778次观看" [ref=e616]: "778"
+                  - generic "3年前" [ref=e617]
+              - button "其他操作" [ref=e620]
+          - generic [ref=e627] [cursor=pointer]:
+            - link [aria-hidden] [ref=e628]:
+              - /url: /watch?v=VFunnba8skI
+              - img [ref=e634]:
+                - generic [aria-hidden] [ref=e635]: 10:06
+            - generic [ref=e637]:
+              - generic [ref=e638]:
+                - heading [level=3] [ref=e639]:
+                  - link "Are you BULKING or JUST GETTING FAT? 10分钟6秒钟" [ref=e640]:
+                    - /url: /watch?v=VFunnba8skI
+                    - text: Are you BULKING or JUST GETTING FAT?
+                - group [ref=e643]:
+                  - generic "643次观看" [ref=e647]: "643"
+                  - generic "3年前" [ref=e648]
+              - button "其他操作" [ref=e651]
+          - generic [ref=e658] [cursor=pointer]:
+            - link [aria-hidden] [ref=e659]:
+              - /url: /watch?v=wdf3zyGcC3Y
+              - img [ref=e665]:
+                - generic [aria-hidden] [ref=e666]: 5:18
+            - generic [ref=e668]:
+              - generic [ref=e669]:
+                - heading [level=3] [ref=e670]:
+                  - link "GVS on MorePlatesMoreDates, Low T, and Steroids (Geoff Verity Schofield on The Boostcamp Podcast) 5分钟18秒钟" [ref=e671]:
+                    - /url: /watch?v=wdf3zyGcC3Y
+                    - text: GVS on MorePlatesMoreDates, Low T, and Steroids (Geoff Verity Schofield on The Boostcamp Podcast)
+                - group [ref=e674]:
+                  - generic "870次观看" [ref=e678]: "870"
+                  - generic "3年前" [ref=e679]
+              - button "其他操作" [ref=e682]
+          - generic [ref=e689] [cursor=pointer]:
+            - link [aria-hidden] [ref=e690]:
+              - /url: /watch?v=c4VDYdzLm30
+              - img [ref=e696]:
+                - generic [aria-hidden] [ref=e697]: 7:48
+            - generic [ref=e699]:
+              - generic [ref=e700]:
+                - heading [level=3] [ref=e701]:
+                  - link "Going BEYOND FAILURE for Muscle Gains (Geoff Verity Schofield) 7分钟48秒钟" [ref=e702]:
+                    - /url: /watch?v=c4VDYdzLm30
+                    - text: Going BEYOND FAILURE for Muscle Gains (Geoff Verity Schofield)
+                - group [ref=e705]:
+                  - generic "777次观看" [ref=e709]: "777"
+                  - generic "3年前" [ref=e710]
+              - button "其他操作" [ref=e713]
+          - generic [ref=e720] [cursor=pointer]:
+            - link [aria-hidden] [ref=e721]:
+              - /url: /watch?v=zZM_h8Q6ysw
+              - img [ref=e727]:
+                - generic [aria-hidden] [ref=e728]: 9:21
+            - generic [ref=e730]:
+              - generic [ref=e731]:
+                - heading [level=3] [ref=e732]:
+                  - link "Advice for intermediate lifters (Geoff Verity Schofield on Boostcamp Podcast) 9分钟21秒钟" [ref=e733]:
+                    - /url: /watch?v=zZM_h8Q6ysw
+                    - text: Advice for intermediate lifters (Geoff Verity Schofield on Boostcamp Podcast)
+                - group [ref=e736]:
+                  - generic "705次观看" [ref=e740]: "705"
+                  - generic "3年前" [ref=e741]
+              - button "其他操作" [ref=e744]
+          - generic [ref=e751] [cursor=pointer]:
+            - link [aria-hidden] [ref=e752]:
+              - /url: /watch?v=6feQYlsKdJU
+              - img [ref=e758]:
+                - generic [aria-hidden] [ref=e759]: 9:09
+            - generic [ref=e761]:
+              - generic [ref=e762]:
+                - heading [level=3] [ref=e763]:
+                  - link "Life as a jacked white guy in China?! Geoff Verity Schofield 9分钟9秒钟" [ref=e764]:
+                    - /url: /watch?v=6feQYlsKdJU
+                    - text: Life as a jacked white guy in China?! Geoff Verity Schofield
+                - group [ref=e767]:
+                  - generic "8,932次观看" [ref=e771]: "8932"
+                  - generic "3年前" [ref=e772]
+              - button "其他操作" [ref=e775]
+          - generic [ref=e782] [cursor=pointer]:
+            - link [aria-hidden] [ref=e783]:
+              - /url: /watch?v=PljY-5FrkLE
+              - img [ref=e789]:
+                - generic [aria-hidden] [ref=e790]: 5:36
+            - generic [ref=e792]:
+              - generic [ref=e793]:
+                - heading [level=3] [ref=e794]:
+                  - link "Developing a healthier mindset for bodybuilding? 5分钟36秒钟" [ref=e795]:
+                    - /url: /watch?v=PljY-5FrkLE
+                    - text: Developing a healthier mindset for bodybuilding?
+                - group [ref=e798]:
+                  - generic "325次观看" [ref=e802]: "325"
+                  - generic "3年前" [ref=e803]
+              - button "其他操作" [ref=e806]
+          - generic [ref=e813] [cursor=pointer]:
+            - link [aria-hidden] [ref=e814]:
+              - /url: /watch?v=vN4upg0X0lQ
+              - img [ref=e820]:
+                - generic [aria-hidden] [ref=e821]: 1:14
+            - generic [ref=e823]:
+              - generic [ref=e824]:
+                - heading [level=3] [ref=e825]:
+                  - link "How to find Eric Helms (Boostcamp Podcast) 1分钟14秒钟" [ref=e826]:
+                    - /url: /watch?v=vN4upg0X0lQ
+                    - text: How to find Eric Helms (Boostcamp Podcast)
+                - group [ref=e829]:
+                  - generic "211次观看" [ref=e833]: "211"
+                  - generic "3年前" [ref=e834]
+              - button "其他操作" [ref=e837]
+          - generic [ref=e844] [cursor=pointer]:
+            - link [aria-hidden] [ref=e845]:
+              - /url: /watch?v=Bye5tz0ZANo
+              - img [ref=e851]:
+                - generic [aria-hidden] [ref=e852]: 6:42
+            - generic [ref=e854]:
+              - generic [ref=e855]:
+                - heading [level=3] [ref=e856]:
+                  - link "How to modify a workout program (Boostcamp Podcast ft. Eric Helms) 6分钟42秒钟" [ref=e857]:
+                    - /url: /watch?v=Bye5tz0ZANo
+                    - text: How to modify a workout program (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e860]:
+                  - generic "1,299次观看" [ref=e864]: "1299"
+                  - generic "3年前" [ref=e865]
+              - button "其他操作" [ref=e868]
+          - generic [ref=e875] [cursor=pointer]:
+            - link [aria-hidden] [ref=e876]:
+              - /url: /watch?v=_MXkvAoIOJ4
+              - img [ref=e882]:
+                - generic [aria-hidden] [ref=e883]: 3:14
+            - generic [ref=e885]:
+              - generic [ref=e886]:
+                - heading [level=3] [ref=e887]:
+                  - link "How to deload on a workout program (Boostcamp Podcast ft. Eric Helms) 3分钟14秒钟" [ref=e888]:
+                    - /url: /watch?v=_MXkvAoIOJ4
+                    - text: How to deload on a workout program (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e891]:
+                  - generic "1,234次观看" [ref=e895]: "1234"
+                  - generic "3年前" [ref=e896]
+              - button "其他操作" [ref=e899]
+          - generic [ref=e906] [cursor=pointer]:
+            - link [aria-hidden] [ref=e907]:
+              - /url: /watch?v=eBUaY0mH_hI
+              - img [ref=e913]:
+                - generic [aria-hidden] [ref=e914]: 7:04
+            - generic [ref=e916]:
+              - generic [ref=e917]:
+                - heading [level=3] [ref=e918]:
+                  - link "Program Hopping...Yes or No? (Boostcamp Podcast ft. Eric Helms) 7分钟4秒钟" [ref=e919]:
+                    - /url: /watch?v=eBUaY0mH_hI
+                    - text: Program Hopping...Yes or No? (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e922]:
+                  - generic "720次观看" [ref=e926]: "720"
+                  - generic "3年前" [ref=e927]
+              - button "其他操作" [ref=e930]
+          - generic [ref=e937] [cursor=pointer]:
+            - link [aria-hidden] [ref=e938]:
+              - /url: /watch?v=P31BifQHRPk
+              - img [ref=e944]:
+                - generic [aria-hidden] [ref=e945]: 4:57
+            - generic [ref=e947]:
+              - generic [ref=e948]:
+                - heading [level=3] [ref=e949]:
+                  - link "Does strength matter for muscle gain? (Boostcamp Podcast ft. Eric Helms) 4分钟57秒钟" [ref=e950]:
+                    - /url: /watch?v=P31BifQHRPk
+                    - text: Does strength matter for muscle gain? (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e953]:
+                  - generic "688次观看" [ref=e957]: "688"
+                  - generic "3年前" [ref=e958]
+              - button "其他操作" [ref=e961]
+          - generic [ref=e968] [cursor=pointer]:
+            - link [aria-hidden] [ref=e969]:
+              - /url: /watch?v=uOSm75aEd2U
+              - img [ref=e975]:
+                - generic [aria-hidden] [ref=e976]: 6:29
+            - generic [ref=e978]:
+              - generic [ref=e979]:
+                - heading [level=3] [ref=e980]:
+                  - link "Are you a beginner or intermediate lifter? (Boostcamp Podcast ft. Eric Helms) 6分钟29秒钟" [ref=e981]:
+                    - /url: /watch?v=uOSm75aEd2U
+                    - text: Are you a beginner or intermediate lifter? (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e984]:
+                  - generic "1,506次观看" [ref=e988]: "1506"
+                  - generic "3年前" [ref=e989]
+              - button "其他操作" [ref=e992]
+          - generic [ref=e999] [cursor=pointer]:
+            - link [aria-hidden] [ref=e1000]:
+              - /url: /watch?v=IL9ac07nJE4
+              - img [ref=e1006]:
+                - generic [aria-hidden] [ref=e1007]: 7:01
+            - generic [ref=e1009]:
+              - generic [ref=e1010]:
+                - heading [level=3] [ref=e1011]:
+                  - link "How should beginners measure progress? (Boostcamp Podcast ft. Eric Helms) 7分钟1秒钟" [ref=e1012]:
+                    - /url: /watch?v=IL9ac07nJE4
+                    - text: How should beginners measure progress? (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e1015]:
+                  - generic "935次观看" [ref=e1019]: "935"
+                  - generic "3年前" [ref=e1020]
+              - button "其他操作" [ref=e1023]
+          - generic [ref=e1030] [cursor=pointer]:
+            - link [aria-hidden] [ref=e1031]:
+              - /url: /watch?v=x2xshv6Q22s
+              - img [ref=e1037]:
+                - generic [aria-hidden] [ref=e1038]: 4:37
+            - generic [ref=e1040]:
+              - generic [ref=e1041]:
+                - heading [level=3] [ref=e1042]:
+                  - link "Beginner vs Advanced Programs (Boostcamp Podcast ft. Eric Helms) 4分钟37秒钟" [ref=e1043]:
+                    - /url: /watch?v=x2xshv6Q22s
+                    - text: Beginner vs Advanced Programs (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e1046]:
+                  - generic "1,288次观看" [ref=e1050]: "1288"
+                  - generic "3年前" [ref=e1051]
+              - button "其他操作" [ref=e1054]
+          - generic [ref=e1061] [cursor=pointer]:
+            - link [aria-hidden] [ref=e1062]:
+              - /url: /watch?v=p0lcyHovkN8
+              - img [ref=e1068]:
+                - generic [aria-hidden] [ref=e1069]: 6:24
+            - generic [ref=e1071]:
+              - generic [ref=e1072]:
+                - heading [level=3] [ref=e1073]:
+                  - link "What is progressive overload? (Boostcamp Podcast ft. Eric Helms) 6分钟24秒钟" [ref=e1074]:
+                    - /url: /watch?v=p0lcyHovkN8
+                    - text: What is progressive overload? (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e1077]:
+                  - generic "908次观看" [ref=e1081]: "908"
+                  - generic "3年前" [ref=e1082]
+              - button "其他操作" [ref=e1085]
+          - generic [ref=e1092] [cursor=pointer]:
+            - link [aria-hidden] [ref=e1093]:
+              - /url: /watch?v=1LgoOlmhgPE
+              - img [ref=e1099]:
+                - generic [aria-hidden] [ref=e1100]: 13:09
+            - generic [ref=e1102]:
+              - generic [ref=e1103]:
+                - heading [level=3] [ref=e1104]:
+                  - link "How to find the best program for you? (Boostcamp Podcast ft. Eric Helms) 13分钟9秒钟" [ref=e1105]:
+                    - /url: /watch?v=1LgoOlmhgPE
+                    - text: How to find the best program for you? (Boostcamp Podcast ft. Eric Helms)
+                - group [ref=e1108]:
+                  - generic "2,495次观看" [ref=e1112]: "2495"
+                  - generic "3年前" [ref=e1113]
+              - button "其他操作" [ref=e1116]
+    - text: •
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T10-22-57-198Z.log#L6-L9

@@ -1,0 +1,3959 @@
+{
+  "nodes": [
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 373,
+            "y": 821
+          }
+        },
+        "shape": "right_angled_polyline",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 365,
+            "y": 821
+          }
+        },
+        "turning_points": [
+          {
+            "x": 4,
+            "y": 4
+          }
+        ]
+      },
+      "height": 4,
+      "id": "c1:15",
+      "style": {
+        "border_color": "#4f645c",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 8,
+      "x": 365,
+      "y": 821,
+      "z_index": 70
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:96",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "五",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 13,
+      "x": 264.5,
+      "y": 524.7055053710938,
+      "z_index": 50
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:99",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "周期回顾",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 87,
+      "x": 82,
+      "y": 561.99951171875,
+      "z_index": 56
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:119",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "还没有记录",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 108,
+      "x": 499,
+      "y": 172.99949645996094,
+      "z_index": 92
+    },
+    {
+      "angle": 0,
+      "height": 40.54399871826172,
+      "id": "a1:69",
+      "text": {
+        "angle": 0,
+        "font_size": 28,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "进展",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 73,
+      "x": 50,
+      "y": 123.05799865722656,
+      "z_index": 8
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:84",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "年",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 14,
+      "x": 362.5,
+      "y": 359.52899169921875,
+      "z_index": 31
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:87",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "1 时 45 分",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 107,
+      "x": 176.5,
+      "y": 385.822998046875,
+      "z_index": 34
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:90",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "完成组数",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 56,
+      "x": 326,
+      "y": 412.52899169921875,
+      "z_index": 37
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:104",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "同期体重 63.8 → 64.2 kg",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 167,
+      "x": 82,
+      "y": 681.5289916992188,
+      "z_index": 63
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 174,
+      "id": "o1:46",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 16,
+          "bottom_right": 16,
+          "top_left": 16,
+          "top_right": 16
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 360,
+      "x": 50,
+      "y": 801,
+      "z_index": 66
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:139",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "全身力量训练",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 122,
+      "x": 499,
+      "y": 859.176025390625,
+      "z_index": 125
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:71",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "增肌",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 28,
+      "x": 339.5,
+      "y": 185.0290069580078,
+      "z_index": 12
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 26,
+      "id": "o1:41",
+      "style": {
+        "border_radius": {
+          "bottom_left": 2,
+          "bottom_right": 2,
+          "top_left": 2,
+          "top_right": 2
+        },
+        "border_style": "none",
+        "fill_color": "#83a694",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 20,
+      "x": 89,
+      "y": 494,
+      "z_index": 41
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 30,
+      "id": "o1:65",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 117,
+      "x": 499,
+      "y": 933,
+      "z_index": 130
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:116",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "进展",
+        "text_background_color_type": 0,
+        "text_color": "#205542",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 41,
+      "x": 334.5,
+      "y": 993.3524780273438,
+      "z_index": 85
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:131",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "后续可按目标选择同条件照片或同位置围度。",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 294,
+      "x": 499,
+      "y": 565.5289916992188,
+      "z_index": 110
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 8,
+      "id": "o1:33",
+      "style": {
+        "border_color": "#142923",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 2,
+          "bottom_right": 2,
+          "top_left": 2,
+          "top_right": 2
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color_type": 0,
+        "fill_opacity": 100,
+        "theme_fill_color_code": 0
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 14,
+      "x": 399,
+      "y": 105,
+      "z_index": 7
+    },
+    {
+      "angle": 0,
+      "height": 31.856000900268555,
+      "id": "a1:117",
+      "text": {
+        "angle": 0,
+        "font_size": 22,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "目标进展的三种记录状态",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 300,
+      "x": 498,
+      "y": 91.11699676513672,
+      "z_index": 87
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 378,
+            "y": 625
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 82,
+            "y": 625
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:14",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 296,
+      "x": 82,
+      "y": 625,
+      "z_index": 60
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:73",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "起点 · 11月26日",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 101,
+      "x": 154,
+      "y": 208.70550537109375,
+      "z_index": 14
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:75",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "63.8 kg",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 78,
+      "x": 156,
+      "y": 227.822998046875,
+      "z_index": 16
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:80",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "添加新记录",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 90,
+      "x": 77,
+      "y": 297.02899169921875,
+      "z_index": 23
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 31,
+      "id": "o1:43",
+      "style": {
+        "border_radius": {
+          "bottom_left": 2,
+          "bottom_right": 2,
+          "top_left": 2,
+          "top_right": 2
+        },
+        "border_style": "none",
+        "fill_color": "#83a694",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 20,
+      "x": 175,
+      "y": 489,
+      "z_index": 45
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 438,
+      "id": "o1:37",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 16,
+          "bottom_right": 16,
+          "top_left": 16,
+          "top_right": 16
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 360,
+      "x": 50,
+      "y": 348,
+      "z_index": 24
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:102",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "代表动作 · 杠铃卧推",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 159,
+      "x": 82,
+      "y": 631.5289916992188,
+      "z_index": 61
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:113",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "40 kg × 8 次",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 115,
+      "x": 161,
+      "y": 915.176025390625,
+      "z_index": 80
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 105,
+      "id": "o1:52",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 14,
+          "bottom_right": 14,
+          "top_left": 14,
+          "top_right": 14
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 368,
+      "x": 482,
+      "y": 284,
+      "z_index": 96
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:72",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "体重",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 39,
+      "x": 67,
+      "y": 207.5290069580078,
+      "z_index": 13
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:77",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "体脂率",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 56,
+      "x": 67,
+      "y": 265.52899169921875,
+      "z_index": 19
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:88",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "训练总时长",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 70,
+      "x": 195,
+      "y": 412.52899169921875,
+      "z_index": 35
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:89",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "28 组",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 58,
+      "x": 325,
+      "y": 385.822998046875,
+      "z_index": 36
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:142",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "调整训练日",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 90,
+      "x": 512.5,
+      "y": 936.5289916992188,
+      "z_index": 131
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:143",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "有同期身体记录时，展示已有数据。",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 235,
+      "x": 499,
+      "y": 977.5289916992188,
+      "z_index": 132
+    },
+    {
+      "angle": 0,
+      "height": 41.992000579833984,
+      "id": "a1:66",
+      "text": {
+        "angle": 0,
+        "font_size": 29,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "进展页线框",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 181,
+      "x": 30,
+      "y": 6.881499767303467,
+      "z_index": 1
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 26,
+      "id": "o1:40",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#edf5ef",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 43,
+      "x": 348,
+      "y": 358,
+      "z_index": 30
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 213,
+      "id": "o1:63",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 14,
+          "bottom_right": 14,
+          "top_left": 14,
+          "top_right": 14
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 368,
+      "x": 482,
+      "y": 816,
+      "z_index": 123
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:138",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "周期回顾 · 进行中",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 171,
+      "x": 499,
+      "y": 826.99951171875,
+      "z_index": 124
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:101",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "8/8 场 · 已达标",
+        "text_background_color_type": 0,
+        "text_color": "#205542",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 120,
+      "x": 259,
+      "y": 594.5289916992188,
+      "z_index": 59
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:136",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "点击柱子查看对应期间的训练时长。",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 252,
+      "x": 519,
+      "y": 733.3524780273438,
+      "z_index": 120
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 832,
+            "y": 891
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 499,
+            "y": 891
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:23",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 333,
+      "x": 499,
+      "y": 891,
+      "z_index": 128
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:124",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "添加新记录",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 84,
+      "x": 510.5,
+      "y": 353.20550537109375,
+      "z_index": 100
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:126",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "已有可对照记录",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 150,
+      "x": 499,
+      "y": 412.99951171875,
+      "z_index": 103
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 8,
+      "id": "o1:61",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 8,
+      "x": 502,
+      "y": 743,
+      "z_index": 119
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:141",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "还有待练场次",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 90,
+      "x": 499,
+      "y": 900.5289916992188,
+      "z_index": 129
+    },
+    {
+      "angle": 0,
+      "height": 17,
+      "id": "d1:7",
+      "image": {
+        "token": "\u003csvg viewBox=\"183 101 94 17\" width=\"94\" height=\"17\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003crect x=\"183\" y=\"101\" width=\"94\" height=\"17\" rx=\"9\" fill=\"#142923\" stroke=\"none\" stroke-width=\"0\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 94,
+      "x": 183,
+      "y": 101,
+      "z_index": 4
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 382,
+            "y": 520
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 75,
+            "y": 520
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:13",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 307,
+      "x": 75,
+      "y": 520,
+      "z_index": 40
+    },
+    {
+      "angle": 0,
+      "height": 3,
+      "id": "d1:10",
+      "image": {
+        "token": "\u003csvg viewBox=\"261 517 20 3\" width=\"20\" height=\"3\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003crect x=\"261\" y=\"517\" width=\"20\" height=\"3\" rx=\"2\" fill=\"#DCE6DF\" stroke=\"none\" stroke-width=\"0\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 20,
+      "x": 261,
+      "y": 517,
+      "z_index": 49
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:97",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "六",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 13,
+      "x": 307.5,
+      "y": 524.7055053710938,
+      "z_index": 52
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 960,
+      "id": "o1:32",
+      "style": {
+        "border_color": "#142923",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 31,
+          "bottom_right": 31,
+          "top_left": 31,
+          "top_right": 31
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#f5f8f6",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 400,
+      "x": 30,
+      "y": 87,
+      "z_index": 3
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 393,
+            "y": 441
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 67,
+            "y": 441
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:12",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 326,
+      "x": 67,
+      "y": 441,
+      "z_index": 38
+    },
+    {
+      "angle": 0,
+      "height": 3,
+      "id": "d1:9",
+      "image": {
+        "token": "\u003csvg viewBox=\"218 517 20 3\" width=\"20\" height=\"3\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003crect x=\"218\" y=\"517\" width=\"20\" height=\"3\" rx=\"2\" fill=\"#DCE6DF\" stroke=\"none\" stroke-width=\"0\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 20,
+      "x": 218,
+      "y": 517,
+      "z_index": 47
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:103",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "40 kg × 8 次 → 45 kg × 8 次",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 258,
+      "x": 82,
+      "y": 654.176025390625,
+      "z_index": 62
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 390,
+            "y": 873
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 68,
+            "y": 873
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:17",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 322,
+      "x": 68,
+      "y": 873,
+      "z_index": 74
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 105,
+      "id": "o1:50",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 14,
+          "bottom_right": 14,
+          "top_left": 14,
+          "top_right": 14
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 368,
+      "x": 482,
+      "y": 164,
+      "z_index": 91
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:123",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "显示起点日期与已填写的数值。",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 206,
+      "x": 499,
+      "y": 320.52899169921875,
+      "z_index": 98
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "rect"
+      },
+      "height": 1082,
+      "id": "o1:31",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#f2f7f3",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 880,
+      "x": 0,
+      "y": 0,
+      "z_index": 0
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 160,
+      "id": "o1:34",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 16,
+          "bottom_right": 16,
+          "top_left": 16,
+          "top_right": 16
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 360,
+      "x": 50,
+      "y": 174,
+      "z_index": 9
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 409,
+            "y": 988
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 51,
+            "y": 988
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:21",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 358,
+      "x": 51,
+      "y": 988,
+      "z_index": 82
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 4,
+      "id": "o1:48",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#142923",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 94,
+      "x": 183,
+      "y": 1030,
+      "z_index": 86
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:100",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "全身力量训练",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 122,
+      "x": 82,
+      "y": 592.176025390625,
+      "z_index": 57
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 33,
+      "id": "o1:57",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 143,
+      "x": 500,
+      "y": 598,
+      "z_index": 111
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:118",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "身体记录一直对照起点与最近一次。",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 252,
+      "x": 498,
+      "y": 125.35250091552734,
+      "z_index": 88
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:68",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "9:41",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 35,
+      "x": 52,
+      "y": 99.70549774169922,
+      "z_index": 5
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:107",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "杠铃卧推",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 56,
+      "x": 304,
+      "y": 813.5289916992188,
+      "z_index": 69
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:122",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "只有起点",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 87,
+      "x": 499,
+      "y": 292.99951171875,
+      "z_index": 97
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:109",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "45 kg × 8 次",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 115,
+      "x": 161,
+      "y": 841.176025390625,
+      "z_index": 72
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:120",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "先记一次体重，可同时填写体脂率。",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 235,
+      "x": 499,
+      "y": 200.5290069580078,
+      "z_index": 93
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:137",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "动作进步按所选动作回看已保存记录。",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 268,
+      "x": 519,
+      "y": 759.3524780273438,
+      "z_index": 122
+    },
+    {
+      "angle": 0,
+      "height": 28.959999084472656,
+      "id": "a1:70",
+      "text": {
+        "angle": 0,
+        "font_size": 20,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "目标进展",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 102,
+      "x": 67,
+      "y": 177.47000122070312,
+      "z_index": 10
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 394,
+            "y": 260
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 67,
+            "y": 260
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:11",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 327,
+      "x": 67,
+      "y": 260,
+      "z_index": 18
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 26,
+      "id": "o1:39",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#edf5ef",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 43,
+      "x": 301,
+      "y": 358,
+      "z_index": 28
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 43,
+      "id": "o1:42",
+      "style": {
+        "border_radius": {
+          "bottom_left": 2,
+          "bottom_right": 2,
+          "top_left": 2,
+          "top_right": 2
+        },
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 20,
+      "x": 132,
+      "y": 477,
+      "z_index": 43
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 27,
+      "id": "o1:36",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 110,
+      "x": 67,
+      "y": 295,
+      "z_index": 22
+    },
+    {
+      "angle": 0,
+      "height": 3,
+      "id": "d1:12",
+      "image": {
+        "token": "\u003csvg viewBox=\"347 517 20 3\" width=\"20\" height=\"3\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003crect x=\"347\" y=\"517\" width=\"20\" height=\"3\" rx=\"2\" fill=\"#DCE6DF\" stroke=\"none\" stroke-width=\"0\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 20,
+      "x": 347,
+      "y": 517,
+      "z_index": 53
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 384,
+            "y": 899
+          }
+        },
+        "shape": "right_angled_polyline",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 384,
+            "y": 889
+          }
+        },
+        "turning_points": [
+          {
+            "x": 5,
+            "y": 5
+          }
+        ]
+      },
+      "height": 10,
+      "id": "c1:18",
+      "style": {
+        "border_color": "#4f645c",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "narrow"
+      },
+      "type": "connector",
+      "width": 5,
+      "x": 384,
+      "y": 889,
+      "z_index": 77
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:135",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "周／月／年只切换训练概览。",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 205,
+      "x": 519,
+      "y": 707.3524780273438,
+      "z_index": 118
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 25,
+      "id": "o1:51",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 107,
+      "x": 499,
+      "y": 231,
+      "z_index": 94
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:125",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "63.8 kg · 11月26日",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 151,
+      "x": 621,
+      "y": 351.52899169921875,
+      "z_index": 101
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:130",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "照片和围度对照 · 评审方案",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 254,
+      "x": 499,
+      "y": 536.99951171875,
+      "z_index": 109
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:79",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "22.1%",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 60,
+      "x": 283,
+      "y": 263.1759948730469,
+      "z_index": 21
+    },
+    {
+      "angle": 0,
+      "height": 28.959999084472656,
+      "id": "a1:81",
+      "text": {
+        "angle": 0,
+        "font_size": 20,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "训练概览",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 102,
+      "x": 67,
+      "y": 352.4700012207031,
+      "z_index": 25
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:91",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "训练时长",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 68,
+      "x": 67,
+      "y": 443.70550537109375,
+      "z_index": 39
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 384,
+            "y": 861
+          }
+        },
+        "shape": "right_angled_polyline",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 384,
+            "y": 851
+          }
+        },
+        "turning_points": [
+          {
+            "x": 5,
+            "y": 5
+          }
+        ]
+      },
+      "height": 10,
+      "id": "c1:16",
+      "style": {
+        "border_color": "#4f645c",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "narrow"
+      },
+      "type": "connector",
+      "width": 5,
+      "x": 384,
+      "y": 851,
+      "z_index": 73
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:127",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "并排显示起点与最近一次。",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 177,
+      "x": 499,
+      "y": 440.52899169921875,
+      "z_index": 104
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:133",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "围度 · 起点／最近",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 113,
+      "x": 686.5,
+      "y": 603.5289916992188,
+      "z_index": 114
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 25,
+      "id": "o1:64",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#edf5ef",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 91,
+      "x": 738,
+      "y": 859,
+      "z_index": 126
+    },
+    {
+      "angle": 0,
+      "height": 7,
+      "id": "d1:8",
+      "image": {
+        "token": "\u003csvg viewBox=\"379.5 106.5 17 7\" width=\"17\" height=\"7\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003cpath d=\"M381 108h10 M381 112h14\" fill=\"none\" stroke=\"#142923\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 17,
+      "x": 379.5,
+      "y": 106.5,
+      "z_index": 6
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:111",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "42.5 kg × 8 次",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 131,
+      "x": 161,
+      "y": 879.176025390625,
+      "z_index": 76
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 6,
+      "id": "o1:49",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 6,
+      "x": 455,
+      "y": 230,
+      "z_index": 90
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:121",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "记录起点",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 68,
+      "x": 518.5,
+      "y": 233.20550537109375,
+      "z_index": 95
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:98",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "日",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 13,
+      "x": 350.5,
+      "y": 524.7055053710938,
+      "z_index": 54
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:140",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "5/8 场",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 39,
+      "x": 764,
+      "y": 860.0289916992188,
+      "z_index": 127
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:76",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "64.2 kg",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 78,
+      "x": 283,
+      "y": 227.822998046875,
+      "z_index": 17
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:92",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "一",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 13,
+      "x": 92.5,
+      "y": 524.7055053710938,
+      "z_index": 42
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:110",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "11月29日",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 68,
+      "x": 68,
+      "y": 880.3524780273438,
+      "z_index": 75
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 33,
+      "id": "o1:58",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 178,
+      "x": 654,
+      "y": 598,
+      "z_index": 112
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:74",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "最近 · 12月9日",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 93,
+      "x": 281,
+      "y": 208.70550537109375,
+      "z_index": 15
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:112",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "11月26日",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 68,
+      "x": 68,
+      "y": 916.3524780273438,
+      "z_index": 79
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:132",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "照片 · 起点／最近",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 113,
+      "x": 514.5,
+      "y": 603.5289916992188,
+      "z_index": 113
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 25,
+      "id": "o1:35",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#edf5ef",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 77,
+      "x": 315,
+      "y": 184,
+      "z_index": 11
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:83",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "月",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 14,
+      "x": 315.5,
+      "y": 359.52899169921875,
+      "z_index": 29
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 384,
+            "y": 935
+          }
+        },
+        "shape": "right_angled_polyline",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 384,
+            "y": 925
+          }
+        },
+        "turning_points": [
+          {
+            "x": 5,
+            "y": 5
+          }
+        ]
+      },
+      "height": 10,
+      "id": "c1:20",
+      "style": {
+        "border_color": "#4f645c",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "narrow"
+      },
+      "type": "connector",
+      "width": 5,
+      "x": 384,
+      "y": 925,
+      "z_index": 81
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 26,
+      "id": "o1:38",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 48,
+      "x": 248,
+      "y": 358,
+      "z_index": 26
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:94",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "三",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 13,
+      "x": 178.5,
+      "y": 524.7055053710938,
+      "z_index": 46
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:95",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "四",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 13,
+      "x": 221.5,
+      "y": 524.7055053710938,
+      "z_index": 48
+    },
+    {
+      "angle": 0,
+      "height": 3,
+      "id": "d1:11",
+      "image": {
+        "token": "\u003csvg viewBox=\"304 517 20 3\" width=\"20\" height=\"3\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003crect x=\"304\" y=\"517\" width=\"20\" height=\"3\" rx=\"2\" fill=\"#DCE6DF\" stroke=\"none\" stroke-width=\"0\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 20,
+      "x": 304,
+      "y": 517,
+      "z_index": 51
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 25,
+      "id": "o1:55",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 107,
+      "x": 499,
+      "y": 471,
+      "z_index": 105
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:134",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "页面联动",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 87,
+      "x": 499,
+      "y": 675.99951171875,
+      "z_index": 116
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:85",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "3 次",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 46,
+      "x": 80,
+      "y": 385.822998046875,
+      "z_index": 32
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 217,
+      "id": "o1:44",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 14,
+          "bottom_right": 14,
+          "top_left": 14,
+          "top_right": 14
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#edf5ef",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 328,
+      "x": 66,
+      "y": 553,
+      "z_index": 55
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:115",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "日历",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 30,
+      "x": 214,
+      "y": 993.3524780273438,
+      "z_index": 84
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 25,
+      "id": "o1:53",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 107,
+      "x": 499,
+      "y": 351,
+      "z_index": 99
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 28,
+      "id": "o1:47",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#edf5ef",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 107,
+      "x": 285,
+      "y": 811,
+      "z_index": 68
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:128",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "添加新记录",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 84,
+      "x": 510.5,
+      "y": 473.20550537109375,
+      "z_index": 106
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 128,
+      "id": "o1:59",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 14,
+          "bottom_right": 14,
+          "top_left": 14,
+          "top_right": 14
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 368,
+      "x": 482,
+      "y": 668,
+      "z_index": 115
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 8,
+      "id": "o1:60",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 8,
+      "x": 502,
+      "y": 717,
+      "z_index": 117
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:78",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "—",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 17,
+      "x": 156,
+      "y": 264.3525085449219,
+      "z_index": 20
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 32,
+      "id": "o1:45",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 130,
+      "x": 82,
+      "y": 720,
+      "z_index": 64
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:105",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "继续这套计划",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 107,
+      "x": 93.5,
+      "y": 724.5289916992188,
+      "z_index": 65
+    },
+    {
+      "angle": 0,
+      "height": 28.959999084472656,
+      "id": "a1:106",
+      "text": {
+        "angle": 0,
+        "font_size": 20,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "动作进步",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 102,
+      "x": 67,
+      "y": 806.469970703125,
+      "z_index": 67
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 390,
+            "y": 909
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 68,
+            "y": 909
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:19",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 322,
+      "x": 68,
+      "y": 909,
+      "z_index": 78
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:114",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "训练",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 30,
+      "x": 90,
+      "y": 993.3524780273438,
+      "z_index": 83
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 484,
+            "y": 195
+          }
+        },
+        "shape": "right_angled_polyline",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 431,
+            "y": 233
+          }
+        },
+        "turning_points": [
+          {
+            "x": 27,
+            "y": 38
+          },
+          {
+            "x": 27,
+            "y": 0
+          }
+        ]
+      },
+      "height": 38,
+      "id": "c1:22",
+      "style": {
+        "border_color": "#205542",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "extra_narrow"
+      },
+      "type": "connector",
+      "width": 53,
+      "x": 431,
+      "y": 195,
+      "z_index": 89
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 119,
+      "id": "o1:56",
+      "style": {
+        "border_color": "#9cb5a6",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 14,
+          "bottom_right": 14,
+          "top_left": 14,
+          "top_right": 14
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#edf5ef",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 368,
+      "x": 482,
+      "y": 529,
+      "z_index": 108
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:67",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "iPhone · 首发页面结构与目标记录状态",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 288,
+      "x": 30,
+      "y": 49.17599868774414,
+      "z_index": 2
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:86",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "训练次数",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 56,
+      "x": 75,
+      "y": 412.52899169921875,
+      "z_index": 33
+    },
+    {
+      "angle": 0,
+      "height": 26,
+      "id": "d1:13",
+      "image": {
+        "token": "\u003csvg viewBox=\"259.5 592.5 119 26\" width=\"119\" height=\"26\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003crect x=\"260\" y=\"593\" width=\"118\" height=\"25\" rx=\"13\" fill=\"#FFFFFF\" stroke=\"#CAD7D0\" stroke-width=\"1\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 119,
+      "x": 259.5,
+      "y": 592.5,
+      "z_index": 58
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:108",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "12月7日",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 60,
+      "x": 68,
+      "y": 842.3524780273438,
+      "z_index": 71
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 8,
+      "id": "o1:62",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#205542",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 8,
+      "x": 502,
+      "y": 769,
+      "z_index": 121
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:82",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "周",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 22,
+      "x": 261,
+      "y": 359.52899169921875,
+      "z_index": 27
+    },
+    {
+      "angle": 0,
+      "height": 18.823999404907227,
+      "id": "a1:93",
+      "text": {
+        "angle": 0,
+        "font_size": 13,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "二",
+        "text_background_color_type": 0,
+        "text_color": "#4f645c",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 13,
+      "x": 135.5,
+      "y": 524.7055053710938,
+      "z_index": 44
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 105,
+      "id": "o1:54",
+      "style": {
+        "border_color": "#cad7d0",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 14,
+          "bottom_right": 14,
+          "top_left": 14,
+          "top_right": 14
+        },
+        "border_style": "solid",
+        "border_width": "extra_narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 368,
+      "x": 482,
+      "y": 404,
+      "z_index": 102
+    },
+    {
+      "angle": 0,
+      "height": 20.27199935913086,
+      "id": "a1:129",
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "63.8 kg → 64.2 kg",
+        "text_background_color_type": 0,
+        "text_color": "#142923",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "text_shape",
+      "width": 147,
+      "x": 621,
+      "y": 471.52899169921875,
+      "z_index": 107
+    }
+  ]
+}

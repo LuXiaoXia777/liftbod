@@ -1,0 +1,123 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: (current) [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+### Page
+- Page URL: https://www.youtube.com/@fitbodapp/videos
+- Page Title: Fitbod - YouTube
+- Console: 7 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e23] [cursor=pointer]
+      - generic [ref=e26]:
+        - search [ref=e27]:
+          - generic [ref=e29]:
+            - combobox "搜索" [ref=e32]
+            - button "Search" [ref=e33] [cursor=pointer]
+        - generic [ref=e38]:
+          - button "通过语音搜索内容" [ref=e40] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e45]:
+        - button "设置" [ref=e50] [cursor=pointer]
+        - link "登录" [ref=e56] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540fitbodapp%252Fvideos&hl=zh-CN&ec=65620
+  - navigation [ref=e60]:
+    - generic [ref=e61]:
+      - link "首页" [ref=e63] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e69] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e75] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e81] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e86]:
+    - main [ref=e87]:
+      - generic [ref=e94]:
+        - generic [ref=e111]:
+          - heading "Fitbod" [level=1] [ref=e113]
+          - generic [ref=e114]:
+            - group [ref=e115]:
+              - generic [ref=e116]: "@fitbodapp"
+            - generic [aria-hidden] [ref=e117]: •
+            - group [ref=e118]:
+              - generic "1,530位订阅者" [ref=e119]: 1530位订阅者
+              - generic [aria-hidden] [ref=e120]: •
+              - generic [ref=e121]: 13 个视频
+          - generic [ref=e123] [cursor=pointer]:
+            - generic [ref=e124]: 🏋️ Welcome to Fitbod 🏋️
+            - button "说明。🏋️ Welcome to Fitbod 🏋️…点按即可了解详情。" [ref=e125]:
+              - generic [ref=e126]: …更多
+          - generic [ref=e127]:
+            - link "app.fitbod.me/onboarding" [ref=e132] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWkxUU2xuN0FqYmQxOVdMRFVCMnhkZHxBQnJ0NjltekxWd0tzeFJWeGpucU5NaENsQnBZbDRaQjZoSUVieGx0YjRBbXpJaFl0UUNPSzB1NUhWTjdoMlZVTmExQ0tOOGFqR1lRWU12TGszUG1lRjN5dWZHYzk0dG03ZTBy&q=https%3A%2F%2Fapp.fitbod.me%2Fonboarding%3Fpayment%3D1%26code%3D7_DAYS_FREE%26utm_source%3Dhomepage%26utm_source_platform%3Ddesktop%26utm_content%3Dnav_bar%26utm_creative_format%3Dtry_fitbod_now
+            - button "和另外 1 个链接" [ref=e139] [cursor=pointer]
+          - button "订阅" [ref=e143] [cursor=pointer]
+        - tablist [ref=e149]:
+          - tablist [ref=e153]:
+            - tab "首页" [ref=e154] [cursor=pointer]
+            - tab "视频" [selected] [ref=e156] [cursor=pointer]
+            - tab "Shorts" [ref=e158] [cursor=pointer]
+            - button "搜索" [ref=e163] [cursor=pointer]
+      - generic [ref=e172]:
+        - generic [ref=e176] [cursor=pointer]:
+          - link [aria-hidden] [ref=e177]:
+            - /url: /watch?v=CA_E0rR316g
+            - img [ref=e183]:
+              - generic [aria-hidden] [ref=e184]: 0:37
+          - generic [ref=e186]:
+            - generic [ref=e187]:
+              - heading [level=3] [ref=e188]:
+                - link "For athletes who do it all, Fitbod keeps strength work dialed in. 37秒钟" [ref=e189]:
+                  - /url: /watch?v=CA_E0rR316g
+                  - text: For athletes who do it all, Fitbod keeps strength work dialed in.
+              - group [ref=e192]:
+                - generic "339次观看" [ref=e196]: "339"
+                - generic "1年前" [ref=e197]
+            - button "其他操作" [ref=e200]
+        - generic [ref=e207] [cursor=pointer]:
+          - link [aria-hidden] [ref=e208]:
+            - /url: /watch?v=X4OP4REgJAE
+            - img [ref=e214]:
+              - generic [aria-hidden] [ref=e215]: 0:31
+          - generic [ref=e232]:
+            - generic [ref=e233]:
+              - heading [level=3] [ref=e234]:
+                - link "Welcome to Fitbod. Start you strength journey today. 31秒钟" [ref=e235]:
+                  - /url: /watch?v=X4OP4REgJAE
+                  - text: Welcome to Fitbod. Start you strength journey today.
+              - group [ref=e238]:
+                - generic "1256万次观看" [ref=e242]: 1256万
+                - generic "1年前" [ref=e243]
+            - button "其他操作" [ref=e246]
+        - generic [ref=e253] [cursor=pointer]:
+          - link [aria-hidden] [ref=e254]:
+            - /url: /watch?v=qzv8A5YxDm8
+            - img [ref=e260]:
+              - generic [aria-hidden] [ref=e261]: 26:20
+          - generic [ref=e263]:
+            - generic [ref=e264]:
+              - heading [level=3] [ref=e265]:
+                - link "How to build features that move your metrics 26分钟" [ref=e266]:
+                  - /url: /watch?v=qzv8A5YxDm8
+                  - text: How to build features that move your metrics
+              - group [ref=e269]:
+                - generic "1,308次观看" [ref=e273]: "1308"
+                - generic "3年前" [ref=e274]
+            - button "其他操作" [ref=e277]
+    - text: •
+```

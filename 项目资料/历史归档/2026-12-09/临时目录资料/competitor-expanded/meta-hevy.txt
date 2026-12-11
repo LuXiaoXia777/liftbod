@@ -1,0 +1,1158 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: [Blog – Fitbod](https://fitbod.me/blog/)
+- 19: [请稍候…](https://www.hevyapp.com/articles/)
+- 20: [Ladder | Your Daily Workout Plan](https://www.joinladder.com/)
+- 21: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs)
+- 22: [Fitbod (@fitbodapp) · Instagram 照片和视频](https://www.instagram.com/fitbodapp/)
+- 23: [Hevy (@hevyapp) · Instagram 照片和视频](https://www.instagram.com/hevyapp/)
+- 24: [Ladder (@joinladder) · Instagram 照片和视频](https://www.instagram.com/joinladder/)
+- 25: [Fitbod App (@fitbodapp) | TikTok](https://www.tiktok.com/@fitbodapp)
+- 26: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 27: [Ladder | Fitness App (@joinladder) | TikTok](https://www.tiktok.com/@joinladder)
+- 28: [Fitbod | Facebook](https://www.facebook.com/fitbodapp/)
+- 29: [(1) Facebook](https://www.facebook.com/hevyapp/)
+- 30: [Boostcamp (@trainwithboostcamp) · Instagram 照片和视频](https://www.instagram.com/trainwithboostcamp/)
+- 31: [(1) Facebook](https://www.facebook.com/joinladder/)
+- 32: [Ladder](https://blog.joinladder.com/)
+- 33: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=2)
+- 34: [All Blogs | Boostcamp App](https://www.boostcamp.app/blogs?page=3)
+- 35: [Hevy (@hevyapp) | TikTok](https://www.tiktok.com/@hevyapp)
+- 36: (current) [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+### Page
+- Page URL: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Hevy&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc
+- Page Title: 广告资料库
+### Snapshot
+```yaml
+- generic [ref=e12]:
+  - generic [ref=e15]:
+    - link "Meta 广告资料库" [ref=e18] [cursor=pointer]:
+      - /url: /ads/library/?source=fb-logo
+    - generic [ref=e21]: 广告资料库
+    - menuitem "广告资料库报告" [ref=e24] [cursor=pointer]
+    - menuitem "广告资料库 API" [ref=e27] [cursor=pointer]
+    - menuitem "品牌内容" [ref=e30] [cursor=pointer]
+    - menuitem "Open navigation panel" [ref=e33] [cursor=pointer]
+  - generic [ref=e41]:
+    - combobox "美国" [ref=e45] [cursor=pointer]
+    - combobox "所有广告" [ref=e59] [cursor=pointer]
+    - generic [ref=e73]:
+      - generic [ref=e80]:
+        - generic [ref=e81]: 按关键词或广告主搜索
+        - generic [ref=e92]:
+          - searchbox "按关键词或广告主搜索" [ref=e100]: Hevy
+          - button "清除" [ref=e102] [cursor=pointer]
+      - button "已保存的搜索条件" [ref=e108] [cursor=pointer]
+  - dialog [ref=e116]:
+    - generic [ref=e117]:
+      - link [ref=e122] [cursor=pointer]:
+        - /url: /61595608642153
+        - text: Lu Summer
+      - menuitem [ref=e123] [cursor=pointer]
+    - generic [ref=e127]:
+      - generic [ref=e128]:
+        - heading [level=4] [ref=e130]: 广告资料库
+        - menuitem [ref=e132] [cursor=pointer]:
+          - heading [level=4] [ref=e134]: 广告资料库报告
+        - menuitem [ref=e136] [cursor=pointer]:
+          - heading [level=4] [ref=e138]: 广告资料库 API
+        - menuitem [ref=e140] [cursor=pointer]:
+          - heading [level=4] [ref=e142]: 品牌内容
+      - separator [ref=e143]
+      - generic [ref=e144]:
+        - menuitem [ref=e146] [cursor=pointer]:
+          - heading [level=4] [ref=e148]: 系统状态
+        - menuitem [ref=e150] [cursor=pointer]:
+          - heading [level=4] [ref=e152]: 订阅邮件更新
+        - menuitem [ref=e154] [cursor=pointer]:
+          - heading [level=4] [ref=e156]: CSV 导出内容
+        - menuitem [ref=e158] [cursor=pointer]:
+          - heading [level=4] [ref=e160]: 常见问题
+        - menuitem [ref=e162] [cursor=pointer]:
+          - heading [level=4] [ref=e164]: 关于广告和数据使用
+        - menuitem [ref=e166] [cursor=pointer]:
+          - heading [level=4] [ref=e168]: 隐私
+        - menuitem [ref=e170] [cursor=pointer]:
+          - heading [level=4] [ref=e172]: 条款
+        - menuitem [ref=e174] [cursor=pointer]:
+          - heading [level=4] [ref=e176]: Cookie
+  - generic [ref=e177]:
+    - generic [ref=e214]:
+      - generic [ref=e220]:
+        - heading "约54条结果" [level=3] [ref=e222]
+        - generic [ref=e224]:
+          - text: 这些结果包含匹配你
+          - strong [ref=e225]: 搜索关键词
+          - text: 的广告。
+      - generic [ref=e226]:
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - button "筛选条件" [ref=e237] [cursor=pointer]
+            - generic [ref=e246]:
+              - generic [ref=e247]: 排序
+              - combobox "排序" [ref=e257] [cursor=pointer]:
+                - generic [ref=e258]: 排序方式
+            - button "保存搜索条件" [ref=e267] [cursor=pointer]
+          - generic [ref=e278]:
+            - generic [ref=e279]:
+              - strong [ref=e280]: 投放状态
+              - text: ：正在投放的广告
+            - button "移除" [ref=e281] [cursor=pointer]
+        - generic [ref=e290]:
+          - generic [ref=e292]:
+            - generic [ref=e294]:
+              - generic [ref=e295]:
+                - generic [ref=e296]: 投放中
+                - generic [ref=e306]: 资料库编号：1949589766308958
+                - generic [ref=e309]: 2026年8月19日开始投放
+                - generic [ref=e311]: 平台
+                - generic [ref=e339]: 类别
+                - generic [ref=e346]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e357] [cursor=pointer]
+            - button "查看广告详情" [ref=e364] [cursor=pointer]
+            - separator [ref=e369]
+            - generic [ref=e374]:
+              - generic [ref=e377]:
+                - img "Cole Chevrolet, GMC" [ref=e378]
+                - generic [ref=e380]:
+                  - link "Cole Chevrolet, GMC" [ref=e381] [cursor=pointer]:
+                    - /url: https://www.facebook.com/ColeChevroletGMC/
+                  - generic [ref=e385]:
+                    - strong [ref=e387]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e389]:
+                - button "Looking for a pre-owned vehicle? Cole Chevrolet has your back! We work with 23 banks to help you get approved and our Cole Certified program has you covered for 10 years or up to 100,000 miles. Don’t miss out- Contact us today!" [ref=e392]
+                - link [ref=e395] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.colechevy.com%2Fused-Bluefield-2026-Ford-Expedition-Platinum-1FMJU1M85TEA40821%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfmF2_NfX0LQAxi_yPiajUDWNFxqNMH8zRd-Vy1lbwdWFtqwx5IGvwM-wuFtw_aem_oxb95rOrsVQxYDrtkNOF7g&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e397]:
+                    - generic [ref=e398]:
+                      - button "FB.ME" [ref=e400]
+                      - button "$74,463" [ref=e403]
+                      - button "Used 2026 Ford Expedition Platinum" [ref=e406]
+                      - generic:
+                        - button
+                    - button "Sign Up" [ref=e409]
+          - generic [ref=e415]:
+            - generic [ref=e417]:
+              - generic [ref=e418]:
+                - generic [ref=e419]: 投放中
+                - generic [ref=e429]: 资料库编号：1323822599657063
+                - generic [ref=e432]: 2026年9月15日开始投放
+                - generic [ref=e434]: 平台
+              - button "打开下拉菜单" [ref=e472] [cursor=pointer]
+            - button "查看广告详情" [ref=e479] [cursor=pointer]
+            - separator [ref=e484]
+            - generic [ref=e489]:
+              - generic [ref=e491]:
+                - img "Lyfta - Gym Workout Tracker" [ref=e492]
+                - generic [ref=e494]:
+                  - link "Lyfta - Gym Workout Tracker" [ref=e495] [cursor=pointer]:
+                    - /url: https://www.facebook.com/LyftaApp/
+                  - generic [ref=e499]:
+                    - strong [ref=e501]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e502]:
+                - button [ref=e505]:
+                  - generic [ref=e506]: "What a life saver! Try this free gym app#gym #weightlifting #lyfta #hevy #strong"
+                - group "Video player" [ref=e518]:
+                  - button "播放视频" [ref=e520] [cursor=pointer]
+                  - generic [ref=e522]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "播放"
+                      - generic: 0:00 / 0:09
+                    - generic:
+                      - generic:
+                        - slider "Change Position"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "设置"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "进入全屏"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - slider "调整音量"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - button "取消静音"
+                - link [ref=e524] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=http%3A%2F%2Fitunes.apple.com%2Fapp%2Fid6443740936&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e525]:
+                    - generic [ref=e526]:
+                      - button "ITUNES.APPLE.COM" [ref=e528]
+                      - button "Lyfta - Gym Workout Tracker" [ref=e531]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "立即安装" [ref=e534]
+          - generic [ref=e540]:
+            - generic [ref=e542]:
+              - generic [ref=e543]:
+                - generic [ref=e544]: 投放中
+                - generic [ref=e554]: 资料库编号：2295420897896311
+                - generic [ref=e557]: 2026年8月13日开始投放
+                - generic [ref=e559]: 平台
+                - generic [ref=e579]: 类别
+                - generic [ref=e586]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e597] [cursor=pointer]
+            - button "查看广告详情" [ref=e604] [cursor=pointer]
+            - separator [ref=e609]
+            - generic [ref=e614]:
+              - generic [ref=e617]:
+                - img "Cole Chevrolet, GMC" [ref=e618]
+                - generic [ref=e620]:
+                  - link "Cole Chevrolet, GMC" [ref=e621] [cursor=pointer]:
+                    - /url: https://www.facebook.com/ColeChevroletGMC/
+                  - generic [ref=e625]:
+                    - strong [ref=e627]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e629]:
+                - button "There’s never a better time to buy a new vehicle than now! Even with low credit, Cole Chevrolet GMC has your back. Stop by your West Virginia truck headquarters today!" [ref=e632]
+                - link [ref=e635] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.colechevy.com%2Fnew-Bluefield-2026-GMC-Yukon-Denali-1GKS2DKL0TR420976%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIAcP1QMokj3susufHzEAZlCHSK1KAagqom24zyOd5oNVs-dbbiWebByLawc_aem_lo53hhKEMxJScmBu9ZfWeA&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e637]:
+                    - generic [ref=e638]:
+                      - button "FB.ME" [ref=e640]
+                      - button "New 2026 GMC Yukon Denali" [ref=e643]
+                      - button "$93,135" [ref=e646]
+                      - generic:
+                        - button
+                    - button "Learn More" [ref=e649]
+          - generic [ref=e655]:
+            - generic [ref=e657]:
+              - generic [ref=e658]:
+                - generic [ref=e659]: 投放中
+                - generic [ref=e669]: 资料库编号：2083213452258795
+                - generic [ref=e672]: 2026年6月17日开始投放
+                - generic [ref=e674]: 平台
+                - generic [ref=e684]: 类别
+                - generic [ref=e691]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e702] [cursor=pointer]
+            - button "查看广告详情" [ref=e709] [cursor=pointer]
+            - separator [ref=e714]
+            - generic [ref=e719]:
+              - generic [ref=e722]:
+                - img "CarGurus" [ref=e723]
+                - generic [ref=e725]:
+                  - link "CarGurus" [ref=e726] [cursor=pointer]:
+                    - /url: https://www.facebook.com/cargurus/
+                  - generic [ref=e730]:
+                    - strong [ref=e732]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e734]:
+                - button "Visit York Chevrolet Buick to find your next vehicle today!" [ref=e737]
+                - link [ref=e740] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.yorkchevy.com%2Finventory%2F-2GNAXKEV7K6101554%3Fcgd%3D449223227-2GNAXKEV7K6101554%26cga%3Dt79055%26_cgvci%3D2GNAXKEV7K6101554%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEflvp6Z9ojyjbExuPu3N23WxpN6sruR1kGNfmgSDQHnB8lEqDR7vB2jyViIu8_aem_8Hk828jBxuHlT2LSK6SF9Q&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e742]:
+                    - generic [ref=e743]:
+                      - button "YORKCHEVY.COM" [ref=e745]
+                      - button "19 Chevrolet Equinox $14,599" [ref=e748]
+                      - button "1.5T LT FWD trim, 6-Speed Automatic Overdrive, 103,827 miles. Sunroof/Moonroof, Driver Confidence Package, Navigation System, Alloy Wheels." [ref=e751]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e754]
+          - generic [ref=e760]:
+            - generic [ref=e762]:
+              - generic [ref=e763]:
+                - generic [ref=e764]: 投放中
+                - generic [ref=e774]: 资料库编号：24491700633834470
+                - generic [ref=e777]: 2025年10月2日开始投放
+                - generic [ref=e779]: 平台
+                - generic [ref=e815]: 类别
+                - generic [ref=e822]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e833] [cursor=pointer]
+            - button "查看广告详情" [ref=e840] [cursor=pointer]
+            - separator [ref=e845]
+            - generic [ref=e850]:
+              - generic [ref=e853]:
+                - img "Red River Chevrolet" [ref=e854]
+                - generic [ref=e856]:
+                  - link "Red River Chevrolet" [ref=e857] [cursor=pointer]:
+                    - /url: https://www.facebook.com/RedRiverChevy/
+                  - generic [ref=e861]:
+                    - strong [ref=e863]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e865]:
+                - button "Check out our pre-owned inventory below and click \"Shop Now\" to get vehicle details!" [ref=e868]
+                - link [ref=e871] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.redriverchevy.com%2Finventory%2Fused-2022-chevrolet-silverado-1500-ltd-custom-rear-wheel-drive-crew-cab-1gcpwbek5nz225987%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIG9wiFNEJ_hDhN-j_NFH75yZEErl3A7LlZjwppWSRJcPCERXMmfeGu3AKCw_aem_f560kl9B3rrJZ-Uq742FAQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e873]:
+                    - generic [ref=e874]:
+                      - button "REDRIVERCHEVY.COM" [ref=e876]
+                      - button "2022 Chevrolet Silverado 1500 Limited Custom" [ref=e879]
+                      - button "$25,643" [ref=e882]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e885]
+          - generic [ref=e891]:
+            - generic [ref=e893]:
+              - generic [ref=e894]:
+                - generic [ref=e895]: 投放中
+                - generic [ref=e905]: 资料库编号：1720646102486721
+                - generic [ref=e908]: 2026年8月13日开始投放
+                - generic [ref=e910]: 平台
+                - generic [ref=e930]: 类别
+                - generic [ref=e937]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e948] [cursor=pointer]
+            - button "查看广告详情" [ref=e955] [cursor=pointer]
+            - separator [ref=e960]
+            - generic [ref=e965]:
+              - generic [ref=e968]:
+                - img "Cole Chevrolet, GMC" [ref=e969]
+                - generic [ref=e971]:
+                  - link "Cole Chevrolet, GMC" [ref=e972] [cursor=pointer]:
+                    - /url: https://www.facebook.com/ColeChevroletGMC/
+                  - generic [ref=e976]:
+                    - strong [ref=e978]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e980]:
+                - button "There’s never a better time to buy a new vehicle than now! Even with low credit, Cole Chevrolet GMC has your back. Stop by your West Virginia truck headquarters today!" [ref=e983]
+                - link [ref=e986] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.colechevy.com%2Fnew-Bluefield-2026-Chevrolet-Colorado-ZR2-1GCPTFEK2T1290937%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfSOL-RuY6vMjuSdis6bZM8ove1w2HKSeKbDhZFKfJyVv1A6GeVZtNVmQ13y8_aem_g7EgCLQOYiHnwHJtFtp1Eg&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e988]:
+                    - generic [ref=e989]:
+                      - button "FB.ME" [ref=e991]
+                      - button "New 2026 Chevrolet Colorado ZR2" [ref=e994]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Sign Up" [ref=e997]
+          - generic [ref=e1003]:
+            - generic [ref=e1005]:
+              - generic [ref=e1006]:
+                - generic [ref=e1007]: 投放中
+                - generic [ref=e1017]: 资料库编号：4563747150568163
+                - generic [ref=e1020]: 2026年10月1日开始投放
+                - generic [ref=e1022]: 平台
+                - generic [ref=e1050]: 类别
+                - generic [ref=e1057]: 这条广告有多种版本
+                - generic [ref=e1067]:
+                  - strong [ref=e1068]: 3条广告
+                  - text: 使用这个创意和文字
+              - button "打开下拉菜单" [ref=e1071] [cursor=pointer]
+            - button "查看摘要详情" [ref=e1078] [cursor=pointer]
+            - separator [ref=e1083]
+            - generic [ref=e1088]:
+              - generic [ref=e1091]:
+                - img "Chevrolet" [ref=e1092]
+                - generic [ref=e1094]:
+                  - link "Chevrolet" [ref=e1095] [cursor=pointer]:
+                    - /url: https://www.facebook.com/chevrolet/
+                  - generic [ref=e1099]:
+                    - strong [ref=e1101]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1103]:
+                - button "Guess what will take you to your next adventure?" [ref=e1106]
+                - link [ref=e1109] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fad.doubleclick.net%2Fddm%2Ftrackclk%2FN8334.152606.FACEBOOK.COM%2FB37009302.458224833%3Bdc_trk_aid%3D652359184%3Bdc_trk_cid%3D265122097%3Bdc_lat%3D%3Bdc_rdid%3D%3Btag_for_child_directed_treatment%3D%3Btfua%3D%3Bgdpr%3D%24%257BGDPR%257D%3Bgdpr_consent%3D%24%257BGDPR_CONSENT_755%257D%3Bltd%3D%3Bdc_tdv%3D1&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e1111]:
+                    - generic [ref=e1112]:
+                      - button "WWW.CHEVROLET.COM" [ref=e1114]
+                      - button "Chevy Equinox" [ref=e1117]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e1120]
+          - generic [ref=e1126]:
+            - generic [ref=e1128]:
+              - generic [ref=e1129]:
+                - generic [ref=e1130]: 投放中
+                - generic [ref=e1140]: 资料库编号：2598863603961506
+                - generic [ref=e1143]: 2026年11月9日开始投放
+                - generic [ref=e1145]: 平台
+                - generic [ref=e1181]: 类别
+                - generic [ref=e1188]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e1199] [cursor=pointer]
+            - button "查看广告详情" [ref=e1206] [cursor=pointer]
+            - separator [ref=e1211]
+            - generic [ref=e1216]:
+              - generic [ref=e1219]:
+                - img "York Chevrolet Buick GMC Truck, Inc." [ref=e1220]
+                - generic [ref=e1222]:
+                  - link "York Chevrolet Buick GMC Truck, Inc." [ref=e1223] [cursor=pointer]:
+                    - /url: https://www.facebook.com/yorkchevroletbuickgmc/
+                  - generic [ref=e1227]:
+                    - strong [ref=e1229]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1231]:
+                - button "Locally owned and operated for 39 years." [ref=e1234]
+                - link [ref=e1237] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.yorkgm.com%2Finventory%2Fnew-2026-chevrolet-silverado-3500-hd-chassis-cab-work-truck-four-wheel-drive-crew-cab-1gb4ksey1tf337529%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfSOL-RuY6vMjuSdis6bZM8ove1w2HKSeKbDhZFKfJyVv1A6GeVZtNVmQ13y8_aem_g7EgCLQOYiHnwHJtFtp1Eg&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e1239]:
+                    - generic [ref=e1240]:
+                      - button "YORKGM.COM" [ref=e1242]
+                      - button "New 2026 Chevrolet Silverado 3500 HD Chassis Cab Work Truck" [ref=e1245]
+                      - button "1GB4KSEY1TF337529" [ref=e1248]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e1251]
+          - generic [ref=e1257]:
+            - generic [ref=e1259]:
+              - generic [ref=e1260]:
+                - generic [ref=e1261]: 投放中
+                - generic [ref=e1271]: 资料库编号：1450017190378717
+                - generic [ref=e1274]: 2026年9月14日开始投放
+                - generic [ref=e1276]: 平台
+                - generic [ref=e1296]: 类别
+                - generic [ref=e1303]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e1314] [cursor=pointer]
+            - button "查看广告详情" [ref=e1321] [cursor=pointer]
+            - separator [ref=e1326]
+            - generic [ref=e1331]:
+              - generic [ref=e1334]:
+                - img "York Chevrolet" [ref=e1335]
+                - generic [ref=e1337]:
+                  - link "York Chevrolet" [ref=e1338] [cursor=pointer]:
+                    - /url: https://www.facebook.com/YorkChevrolet/
+                  - generic [ref=e1342]:
+                    - strong [ref=e1344]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1346]:
+                - button [ref=e1349]:
+                  - generic [ref=e1350]: ✨ Start Saving with a quality new-to-you vehicle from York Chevrolet in Brazil!✅ YES to more Inventory!✅ YES to more Savings!✅ YES to more for your Trade!✅ YES to a York Deal!📍 2456 US-40 Brazil, IN 47834🌐 yorkchevy.com📞 812-420-1498
+                - link [ref=e1354] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.yorkchevy.com%2Finventory%2Fused-2021-ford-expedition-max-limited-4wd-4d-sport-utility-1fmjk2at2mea27739%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf9R1n9RAeNV0zYagXtHYm0dqXtqYL15jZEKgLnO-_GecbzsseXnm-gwUPezI_aem_ebY0hnl466HXo0369D2HUQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e1356]:
+                    - generic [ref=e1357]:
+                      - button "FB.ME" [ref=e1359]
+                      - button "2021 Ford Expedition Max" [ref=e1362]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Get Quote" [ref=e1365]
+          - generic [ref=e1371]:
+            - generic [ref=e1373]:
+              - generic [ref=e1374]:
+                - generic [ref=e1375]: 投放中
+                - generic [ref=e1385]: 资料库编号：2044406902937115
+                - generic [ref=e1388]: 2026年11月9日开始投放
+                - generic [ref=e1390]: 平台
+                - generic [ref=e1426]: 类别
+                - generic [ref=e1433]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e1444] [cursor=pointer]
+            - button "查看广告详情" [ref=e1451] [cursor=pointer]
+            - separator [ref=e1456]
+            - generic [ref=e1461]:
+              - generic [ref=e1464]:
+                - img "York Chevrolet Buick GMC Truck, Inc." [ref=e1465]
+                - generic [ref=e1467]:
+                  - link "York Chevrolet Buick GMC Truck, Inc." [ref=e1468] [cursor=pointer]:
+                    - /url: https://www.facebook.com/yorkchevroletbuickgmc/
+                  - generic [ref=e1472]:
+                    - strong [ref=e1474]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1476]:
+                - button "Locally owned and operated for 39 years." [ref=e1479]
+                - link [ref=e1482] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.yorkgm.com%2Finventory%2Fnew-2027-chevrolet-traverse-lt-front-wheel-drive-suv-1gnergks8vj132564%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf2ed_gBJcC0hI5PNX9GTa-i4hnpMUuYRkrF8cr_BWk3hKX9S9cPFEKZhlkCk_aem_e71F1vRLPwFgJlIyH7W9zg&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e1484]:
+                    - generic [ref=e1485]:
+                      - button "YORKGM.COM" [ref=e1487]
+                      - button "New 2027 Chevrolet Traverse LT" [ref=e1490]
+                      - button "1GNERGKS8VJ132564" [ref=e1493]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e1496]
+          - generic [ref=e1502]:
+            - generic [ref=e1504]:
+              - generic [ref=e1505]:
+                - generic [ref=e1506]: 投放中
+                - generic [ref=e1516]: 资料库编号：1717534419322496
+                - generic [ref=e1519]: 2026年9月22日开始投放
+                - generic [ref=e1521]: 平台
+                - generic [ref=e1531]: 类别
+                - generic [ref=e1538]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e1549] [cursor=pointer]
+            - button "查看广告详情" [ref=e1556] [cursor=pointer]
+            - separator [ref=e1561]
+            - generic [ref=e1566]:
+              - generic [ref=e1569]:
+                - img "CarGurus" [ref=e1570]
+                - generic [ref=e1572]:
+                  - link "CarGurus" [ref=e1573] [cursor=pointer]:
+                    - /url: https://www.facebook.com/cargurus/
+                  - generic [ref=e1577]:
+                    - strong [ref=e1579]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1581]:
+                - button "Visit York Chevrolet Buick to find your next vehicle today!" [ref=e1584]
+                - link [ref=e1587] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.cargurus.com%2Fdetails%2F442045139%3Fcgd%3D442045139-3GCUKCED2SG118140%26cga%3Dt111483%26_cgvci%3D3GCUKCED2SG118140%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzGYzdmr5QphBKhjHm-ltdKj2AAVmWWp8NnAiBw0YEWkiMVJBVs0eN-PYfWQ_aem_6OEpvWh6rKt_qHhoxhZ0QQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e1589]:
+                    - generic [ref=e1590]:
+                      - button "YORKCHEVY.COM" [ref=e1592]
+                      - button "25 Chevrolet Silverado 1500 $44,818" [ref=e1595]
+                      - button "White, Custom Trail Boss trim, Automatic, 19,670 miles. Navigation System, Suspension Package, Alloy Wheels, Preferred Package, Bluetooth." [ref=e1598]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e1601]
+          - generic [ref=e1607]:
+            - generic [ref=e1609]:
+              - generic [ref=e1610]:
+                - generic [ref=e1611]: 投放中
+                - generic [ref=e1621]: 资料库编号：1508661808037719
+                - generic [ref=e1624]: 2026年11月30日开始投放
+                - generic [ref=e1626]: 平台
+                - generic [ref=e1646]: 类别
+                - generic [ref=e1653]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e1664] [cursor=pointer]
+            - button "查看广告详情" [ref=e1671] [cursor=pointer]
+            - separator [ref=e1676]
+            - generic [ref=e1681]:
+              - generic [ref=e1684]:
+                - img "Sawyers Chevrolet Superstore" [ref=e1685]
+                - generic [ref=e1687]:
+                  - link "Sawyers Chevrolet Superstore" [ref=e1688] [cursor=pointer]:
+                    - /url: https://www.facebook.com/sawyerschevy/
+                  - generic [ref=e1692]:
+                    - strong [ref=e1694]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1696]:
+                - button "These quality pre-owned vehicles are available now at Sawyers Chevrolet. Don't miss out." [ref=e1699]
+                - link [ref=e1702] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.sawyerschevy.com%2Fused-Dewitt%2B-2023-Chevrolet-Blazer-LT-3GNKBHR43PS229449%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIAcP1QMokj3susufHzEAZlCHSK1KAagqom24zyOd5oNVs-dbbiWebByLawc_aem_lo53hhKEMxJScmBu9ZfWeA&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e1704]:
+                    - generic [ref=e1705]:
+                      - button "SAWYERSCHEVY.COM" [ref=e1707]
+                      - button "2023 Chevrolet Blazer" [ref=e1710]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e1713]
+          - generic [ref=e1719]:
+            - generic [ref=e1721]:
+              - generic [ref=e1722]:
+                - generic [ref=e1723]: 投放中
+                - generic [ref=e1733]: 资料库编号：1436763408626189
+                - generic [ref=e1736]: 2026年11月9日开始投放
+                - generic [ref=e1738]: 平台
+                - generic [ref=e1774]: 类别
+                - generic [ref=e1781]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e1792] [cursor=pointer]
+            - button "查看广告详情" [ref=e1799] [cursor=pointer]
+            - separator [ref=e1804]
+            - generic [ref=e1809]:
+              - generic [ref=e1812]:
+                - img "I.g. Burton Chevrolet of Berlin" [ref=e1813]
+                - generic [ref=e1815]:
+                  - link "I.g. Burton Chevrolet of Berlin" [ref=e1816] [cursor=pointer]:
+                    - /url: https://www.facebook.com/igBurtonChevroletBerlin/
+                  - generic [ref=e1820]:
+                    - strong [ref=e1822]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1824]:
+                - button "Want to make sure you get the best deal? Check out these offers and more from i.g. Burton Chevrolet of Berlin!" [ref=e1827]
+                - link [ref=e1830] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.igburtonchevyberlin.com%2Fused-Berlin-2025-Chevrolet-Trax-LT-KL77LHEP2SC248856%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfSOL-RuY6vMjuSdis6bZM8ove1w2HKSeKbDhZFKfJyVv1A6GeVZtNVmQ13y8_aem_g7EgCLQOYiHnwHJtFtp1Eg&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e1832]:
+                    - generic [ref=e1833]:
+                      - button "IGBURTONCHEVYBERLIN.COM" [ref=e1835]
+                      - button "2025 Chevrolet Trax $22,794.00" [ref=e1838]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Learn More" [ref=e1841]
+          - generic [ref=e1847]:
+            - generic [ref=e1849]:
+              - generic [ref=e1850]:
+                - generic [ref=e1851]: 投放中
+                - generic [ref=e1861]: 资料库编号：2238935900338024
+                - generic [ref=e1864]: 2026年11月10日开始投放
+                - generic [ref=e1866]: 平台
+                - generic [ref=e1910]: 类别
+                - generic [ref=e1917]: 这条广告有多种版本
+                - generic [ref=e1927]:
+                  - strong [ref=e1928]: 2条广告
+                  - text: 使用这个创意和文字
+              - button "打开下拉菜单" [ref=e1931] [cursor=pointer]
+            - button "查看摘要详情" [ref=e1938] [cursor=pointer]
+            - separator [ref=e1943]
+            - generic [ref=e1948]:
+              - generic [ref=e1951]:
+                - img "Vaden Chevrolet Hinesville" [ref=e1952]
+                - generic [ref=e1954]:
+                  - link "Vaden Chevrolet Hinesville" [ref=e1955] [cursor=pointer]:
+                    - /url: https://www.facebook.com/vadenchevrolethinesville/
+                  - generic [ref=e1959]:
+                    - strong [ref=e1961]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e1963]:
+                - button "🔥 Looking for more without stretching your budget? The 2026 Chevrolet Trax brings standout style, smart features, and everyday capability together in one great-value SUV." [ref=e1966]
+                - link [ref=e1969] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.vadenchevrolethinesville.com%2Fsearchnew.aspx%3Fq%3Dtrax%26yearrange%3D2026-2026%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfmF2_NfX0LQAxi_yPiajUDWNFxqNMH8zRd-Vy1lbwdWFtqwx5IGvwM-wuFtw_aem_oxb95rOrsVQxYDrtkNOF7g&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e1971]:
+                    - generic [ref=e1972]:
+                      - generic:
+                        - button
+                      - button "More Value. More Trax." [ref=e1974]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Learn More" [ref=e1977]
+          - generic [ref=e1983]:
+            - generic [ref=e1985]:
+              - generic [ref=e1986]:
+                - generic [ref=e1987]: 投放中
+                - generic [ref=e1997]: 资料库编号：1649952159958413
+                - generic [ref=e2000]: 2026年11月30日开始投放
+                - generic [ref=e2002]: 平台
+                - generic [ref=e2022]: 类别
+                - generic [ref=e2029]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e2040] [cursor=pointer]
+            - button "查看广告详情" [ref=e2047] [cursor=pointer]
+            - separator [ref=e2052]
+            - generic [ref=e2057]:
+              - generic [ref=e2060]:
+                - img "Sawyers Chevrolet Superstore" [ref=e2061]
+                - generic [ref=e2063]:
+                  - link "Sawyers Chevrolet Superstore" [ref=e2064] [cursor=pointer]:
+                    - /url: https://www.facebook.com/sawyerschevy/
+                  - generic [ref=e2068]:
+                    - strong [ref=e2070]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2072]:
+                - button "Great selection and even better service at Sawyers Chevrolet!" [ref=e2075]
+                - link [ref=e2078] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.sawyerschevy.com%2Fnew-Dewitt%2B-2026-Chevrolet-Colorado-LT-1GCPTCEK2T1212222%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfuNo1RQ-Ej99DCfEhPpwauIqpiKykp4G0Nd1NF0f81snlDjf9mH0vG1ZfQ0U_aem_jGWCpNOkfiLdytVKF7wvjQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e2080]:
+                    - generic [ref=e2081]:
+                      - button "SAWYERSCHEVY.COM" [ref=e2083]
+                      - button "2026 Chevrolet Colorado" [ref=e2086]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e2089]
+          - generic [ref=e2095]:
+            - generic [ref=e2097]:
+              - generic [ref=e2098]:
+                - generic [ref=e2099]: 投放中
+                - generic [ref=e2109]: 资料库编号：2905721129789586
+                - generic [ref=e2112]: 2026年10月2日开始投放
+                - generic [ref=e2114]: 平台
+                - generic [ref=e2124]: 类别
+                - generic [ref=e2131]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e2142] [cursor=pointer]
+            - button "查看广告详情" [ref=e2149] [cursor=pointer]
+            - separator [ref=e2154]
+            - generic [ref=e2159]:
+              - generic [ref=e2162]:
+                - img "Edmunds" [ref=e2163]
+                - generic [ref=e2165]:
+                  - link "Edmunds" [ref=e2166] [cursor=pointer]:
+                    - /url: https://www.facebook.com/edmunds/
+                  - generic [ref=e2170]:
+                    - strong [ref=e2172]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2174]:
+                - button "Find your perfect ride, and check out these competitive offers today at Chevy Chase Acura." [ref=e2177]
+                - link [ref=e2180] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Feas.edmunds.com%2Frd%2Fdealer-link%3Feas_vin%3D19UDE5G90TA002786%26f_eas_cid%3D5ede95a0e4b007c6a2382445%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIG9wiFNEJ_hDhN-j_NFH75yZEErl3A7LlZjwppWSRJcPCERXMmfeGu3AKCw_aem_f560kl9B3rrJZ-Uq742FAQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e2182]:
+                    - generic [ref=e2183]:
+                      - button "EAS.EDMUNDS.COM" [ref=e2185]
+                      - button "New 2026 Acura Integra Type S" [ref=e2188]
+                      - button "MSRP $55,295" [ref=e2191]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e2194]
+          - generic [ref=e2200]:
+            - generic [ref=e2202]:
+              - generic [ref=e2203]:
+                - generic [ref=e2204]: 投放中
+                - generic [ref=e2214]: 资料库编号：1636921117725783
+                - generic [ref=e2217]: 2026年12月1日开始投放
+                - generic [ref=e2219]: 平台
+                - generic [ref=e2247]: 类别
+              - button "打开下拉菜单" [ref=e2256] [cursor=pointer]
+            - button "查看广告详情" [ref=e2263] [cursor=pointer]
+            - separator [ref=e2268]
+            - generic [ref=e2273]:
+              - generic [ref=e2276]:
+                - img "Stephens Automotive Group - Danville" [ref=e2277]
+                - generic [ref=e2279]:
+                  - link "Stephens Automotive Group - Danville" [ref=e2280] [cursor=pointer]:
+                    - /url: https://www.facebook.com/stephensofdanville/
+                  - generic [ref=e2284]:
+                    - strong [ref=e2286]: 赞助内容
+                    - generic:
+                      - strong
+              - button [ref=e2291]:
+                - generic [ref=e2292]: 🔥 2023 CHEVROLET TRAILBLAZER LS — $15,960!!!! 🔥🚨 WAS $17,510 • NOW JUST $15,960 • SAVE $1,550! 🚨✔️ Only 58K Miles✔️ Mosaic Black Exterior✔️ Jet Black Interior✔️ 29 City / 31 Highway MPG✔️ Front-Wheel Drive✔️ CVT Automatic Transmission✔️ 7-Inch Touchscreen Display✔️ Wireless Apple CarPlay & Android Auto✔️ Chevy Safety Assist✔️ Lane Keep Assist✔️ Forward Collision Alert✔️ Automatic Emergency Braking✔️ Front Pedestrian Braking✔️ Rearview Camera✔️ Cruise Control✔️ 17-Inch Silver-Painted Alloy Wheels✔️ 40/60 Split-Folding Rear SeatsInterested? 📍Stop by Stephens CDJR/Ford or call 304-369-2411 today! Our team is ready to help!Pricing includes the $575 doc fee.
+              - generic [ref=e2297]:
+                - generic [aria-hidden]:
+                  - button [disabled]
+                - button "下一行" [ref=e2392] [cursor=pointer]
+              - generic [ref=e2395]:
+                - generic [ref=e2396]:
+                  - generic:
+                    - button
+                  - button "Stephens Automotive Group - Danville" [ref=e2398]
+                  - button "Auto Dealer" [ref=e2401]
+                  - generic:
+                    - button
+                - button "发消息" [disabled] [ref=e2404]
+          - generic [ref=e2410]:
+            - generic [ref=e2412]:
+              - generic [ref=e2413]:
+                - generic [ref=e2414]: 投放中
+                - generic [ref=e2424]: 资料库编号：945630094730984
+                - generic [ref=e2427]: 2026年9月23日开始投放
+                - generic [ref=e2429]: 平台
+                - generic [ref=e2457]: 类别
+                - generic [ref=e2464]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e2475] [cursor=pointer]
+            - button "查看广告详情" [ref=e2482] [cursor=pointer]
+            - separator [ref=e2487]
+            - generic [ref=e2492]:
+              - generic [ref=e2495]:
+                - img "Cardinal Chevy" [ref=e2496]
+                - generic [ref=e2498]:
+                  - link "Cardinal Chevy" [ref=e2499] [cursor=pointer]:
+                    - /url: https://www.facebook.com/CardinalChevroletWV/
+                  - generic [ref=e2503]:
+                    - strong [ref=e2505]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2507]:
+                - button [ref=e2510]:
+                  - generic [ref=e2511]: Welcome to the Year of More! 🎉✅ MORE Selection✅ MORE Discounts ✅ MORE for your TradeHurry in now to Cardinal Chevrolet!
+                - link [ref=e2514] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Feas.edmunds.com%2Frd%2Fdealer-link%3Feas_vin%3D1C6HJTFG8PL521280%26f_eas_cid%3D68713d2f15fd8614aeceb09e%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf_32HzAKNm1jeb974rhbb22jWdOXqOe68Xw78gdUfdUyjkPUwG3Sr9lfOl9M_aem_J8EpXTST3mzgt_7zIVWtSg&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e2516]:
+                    - generic [ref=e2517]:
+                      - button "EAS.EDMUNDS.COM" [ref=e2519]
+                      - button "Used 2023 Jeep Gladiator" [ref=e2522]
+                      - button "78,191 Miles" [ref=e2525]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e2528]
+          - generic [ref=e2534]:
+            - generic [ref=e2536]:
+              - generic [ref=e2537]:
+                - generic [ref=e2538]: 投放中
+                - generic [ref=e2548]: 资料库编号：2533776350439009
+                - generic [ref=e2551]: 2026年9月23日开始投放
+                - generic [ref=e2553]: 平台
+                - generic [ref=e2581]: 类别
+                - generic [ref=e2588]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e2599] [cursor=pointer]
+            - button "查看广告详情" [ref=e2606] [cursor=pointer]
+            - separator [ref=e2611]
+            - generic [ref=e2616]:
+              - generic [ref=e2619]:
+                - img "Cardinal Chevy" [ref=e2620]
+                - generic [ref=e2622]:
+                  - link "Cardinal Chevy" [ref=e2623] [cursor=pointer]:
+                    - /url: https://www.facebook.com/CardinalChevroletWV/
+                  - generic [ref=e2627]:
+                    - strong [ref=e2629]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2631]:
+                - button "Browse our great cars today; visit Cardinal Chevrolet for more info." [ref=e2634]
+                - link [ref=e2637] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Feas.edmunds.com%2Frd%2Fdealer-link%3Feas_vin%3D1C4HJXEG0JW133533%26f_eas_cid%3D68713d2f15fd8614aeceb09e%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfSOL-RuY6vMjuSdis6bZM8ove1w2HKSeKbDhZFKfJyVv1A6GeVZtNVmQ13y8_aem_g7EgCLQOYiHnwHJtFtp1Eg&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e2639]:
+                    - generic [ref=e2640]:
+                      - button "EAS.EDMUNDS.COM" [ref=e2642]
+                      - button "Used 2018 Jeep Wrangler" [ref=e2645]
+                      - button "80,482 Miles" [ref=e2648]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e2651]
+          - generic [ref=e2657]:
+            - generic [ref=e2659]:
+              - generic [ref=e2660]:
+                - generic [ref=e2661]: 投放中
+                - generic [ref=e2671]: 资料库编号：910868985386954
+                - generic [ref=e2674]: 2026年11月30日开始投放
+                - generic [ref=e2676]: 平台
+                - generic [ref=e2696]: 类别
+                - generic [ref=e2703]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e2714] [cursor=pointer]
+            - button "查看广告详情" [ref=e2721] [cursor=pointer]
+            - separator [ref=e2726]
+            - generic [ref=e2731]:
+              - generic [ref=e2734]:
+                - img "Sawyers Chevrolet Superstore" [ref=e2735]
+                - generic [ref=e2737]:
+                  - link "Sawyers Chevrolet Superstore" [ref=e2738] [cursor=pointer]:
+                    - /url: https://www.facebook.com/sawyerschevy/
+                  - generic [ref=e2742]:
+                    - strong [ref=e2744]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2746]:
+                - button "These quality pre-owned vehicles are available now at Sawyers Chevrolet. Don't miss out." [ref=e2749]
+                - link [ref=e2752] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.sawyerschevy.com%2Fused-Dewitt%2B-2024-Chevrolet-Blazer-2LT-3GNKBCR42RS191668%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfmF2_NfX0LQAxi_yPiajUDWNFxqNMH8zRd-Vy1lbwdWFtqwx5IGvwM-wuFtw_aem_oxb95rOrsVQxYDrtkNOF7g&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e2754]:
+                    - generic [ref=e2755]:
+                      - button "SAWYERSCHEVY.COM" [ref=e2757]
+                      - button "2024 Chevrolet Blazer" [ref=e2760]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e2763]
+          - generic [ref=e2769]:
+            - generic [ref=e2771]:
+              - generic [ref=e2772]:
+                - generic [ref=e2773]: 投放中
+                - generic [ref=e2783]: 资料库编号：1854413969017469
+                - generic [ref=e2786]: 2026年11月30日开始投放
+                - generic [ref=e2788]: 平台
+                - generic [ref=e2808]: 类别
+                - generic [ref=e2815]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e2826] [cursor=pointer]
+            - button "查看广告详情" [ref=e2833] [cursor=pointer]
+            - separator [ref=e2838]
+            - generic [ref=e2843]:
+              - generic [ref=e2846]:
+                - img "Sawyers Chevrolet Superstore" [ref=e2847]
+                - generic [ref=e2849]:
+                  - link "Sawyers Chevrolet Superstore" [ref=e2850] [cursor=pointer]:
+                    - /url: https://www.facebook.com/sawyerschevy/
+                  - generic [ref=e2854]:
+                    - strong [ref=e2856]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2858]:
+                - button "Great selection and even better service at Sawyers Chevrolet!" [ref=e2861]
+                - link [ref=e2864] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.sawyerschevy.com%2Fnew-Dewitt%2B-2026-Chevrolet-Blazer-2LT-3GNKBHR40TS185646%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzGYzdmr5QphBKhjHm-ltdKj2AAVmWWp8NnAiBw0YEWkiMVJBVs0eN-PYfWQ_aem_6OEpvWh6rKt_qHhoxhZ0QQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e2866]:
+                    - generic [ref=e2867]:
+                      - button "SAWYERSCHEVY.COM" [ref=e2869]
+                      - button "2026 Chevrolet Blazer" [ref=e2872]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e2875]
+          - generic [ref=e2881]:
+            - generic [ref=e2883]:
+              - generic [ref=e2884]:
+                - generic [ref=e2885]: 投放中
+                - generic [ref=e2895]: 资料库编号：1048377091573595
+                - generic [ref=e2898]: 2026年9月23日开始投放
+                - generic [ref=e2900]: 平台
+                - generic [ref=e2928]: 类别
+                - generic [ref=e2935]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e2946] [cursor=pointer]
+            - button "查看广告详情" [ref=e2953] [cursor=pointer]
+            - separator [ref=e2958]
+            - generic [ref=e2963]:
+              - generic [ref=e2966]:
+                - img "Cardinal Chevy" [ref=e2967]
+                - generic [ref=e2969]:
+                  - link "Cardinal Chevy" [ref=e2970] [cursor=pointer]:
+                    - /url: https://www.facebook.com/CardinalChevroletWV/
+                  - generic [ref=e2974]:
+                    - strong [ref=e2976]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e2978]:
+                - button "Find your perfect ride, and check out these competitive offers today at Cardinal Chevrolet." [ref=e2981]
+                - link [ref=e2984] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Feas.edmunds.com%2Frd%2Fdealer-link%3Feas_vin%3D1FMSK8FH1NGA47854%26f_eas_cid%3D68713d2f15fd8614aeceb09e%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIAcP1QMokj3susufHzEAZlCHSK1KAagqom24zyOd5oNVs-dbbiWebByLawc_aem_lo53hhKEMxJScmBu9ZfWeA&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e2986]:
+                    - generic [ref=e2987]:
+                      - button "EAS.EDMUNDS.COM" [ref=e2989]
+                      - button "Used 2022 Ford Explorer" [ref=e2992]
+                      - button "81,171 Miles" [ref=e2995]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e2998]
+          - generic [ref=e3004]:
+            - generic [ref=e3006]:
+              - generic [ref=e3007]:
+                - generic [ref=e3008]: 投放中
+                - generic [ref=e3018]: 资料库编号：2417115802452857
+                - generic [ref=e3021]: 2026年12月4日开始投放
+                - generic [ref=e3023]: 平台
+              - button "打开下拉菜单" [ref=e3062] [cursor=pointer]
+            - button "查看广告详情" [ref=e3069] [cursor=pointer]
+            - separator [ref=e3074]
+            - generic [ref=e3079]:
+              - generic [ref=e3081]:
+                - img "Tristar Productions" [ref=e3082]
+                - generic [ref=e3084]:
+                  - link "Tristar Productions" [ref=e3085] [cursor=pointer]:
+                    - /url: https://www.facebook.com/TristarProductions/
+                  - generic [ref=e3089]:
+                    - strong [ref=e3091]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3092]:
+                - button [ref=e3095]:
+                  - generic [ref=e3098]:
+                    - text: "🎄 Have a Griswold Family Christmas!Celebrate your favorite holiday movie with authentic Christmas Vacation autographed memorabilia featuring Chevy Chase and Randy Quaid!From signed Cousin Eddie hats to autographed photos and framed collectibles, find the perfect Christmas gift for the ultimate fan. 🎁🛒 Shop the collection:"
+                    - link "https://shop.tristarproductions.com/christmas-vacation-autographed-memorabilia" [ref=e3099] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fshop.tristarproductions.com%2Fchristmas-vacation-autographed-memorabilia%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf9R1n9RAeNV0zYagXtHYm0dqXtqYL15jZEKgLnO-_GecbzsseXnm-gwUPezI_aem_ebY0hnl466HXo0369D2HUQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                - link [ref=e3100] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fshop.tristarproductions.com%2Fchristmas-vacation-autographed-memorabilia%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf9R1n9RAeNV0zYagXtHYm0dqXtqYL15jZEKgLnO-_GecbzsseXnm-gwUPezI_aem_ebY0hnl466HXo0369D2HUQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e3102]:
+                    - generic [ref=e3103]:
+                      - button "SHOP.TRISTARPRODUCTIONS.COM" [ref=e3105]
+                      - button "Christmas Vacation Signed Memorabilia - Chase, Quaid" [ref=e3108]
+                      - button "Shop our collection of hand signed Christmas Vacation collectibles, including autographed memorabilia from Chevy Chase & Randy Quaid." [ref=e3111]
+                      - generic:
+                        - button
+                    - button "去逛逛" [ref=e3114]
+          - generic [ref=e3120]:
+            - generic [ref=e3122]:
+              - generic [ref=e3123]:
+                - generic [ref=e3124]: 投放中
+                - generic [ref=e3134]: 资料库编号：1763513588328961
+                - generic [ref=e3137]: 2026年8月19日开始投放
+                - generic [ref=e3139]: 平台
+                - generic [ref=e3167]: 类别
+                - generic [ref=e3174]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e3185] [cursor=pointer]
+            - button "查看广告详情" [ref=e3192] [cursor=pointer]
+            - separator [ref=e3197]
+            - generic [ref=e3202]:
+              - generic [ref=e3205]:
+                - img "Cole Chevrolet, GMC" [ref=e3206]
+                - generic [ref=e3208]:
+                  - link "Cole Chevrolet, GMC" [ref=e3209] [cursor=pointer]:
+                    - /url: https://www.facebook.com/ColeChevroletGMC/
+                  - generic [ref=e3213]:
+                    - strong [ref=e3215]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3217]:
+                - button "Looking for a pre-owned vehicle? Cole Chevrolet has your back! We work with 23 banks to help you get approved and our Cole Certified program has you covered for 10 years or up to 100,000 miles. Don’t miss out- Contact us today!" [ref=e3220]
+                - link [ref=e3223] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.colechevy.com%2Fused-Bluefield-2025-Kia-K5-GT%2BLine-KNAG64J78S5319245%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfzGYzdmr5QphBKhjHm-ltdKj2AAVmWWp8NnAiBw0YEWkiMVJBVs0eN-PYfWQ_aem_6OEpvWh6rKt_qHhoxhZ0QQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e3225]:
+                    - generic [ref=e3226]:
+                      - button "FB.ME" [ref=e3228]
+                      - button "Used 2025 Kia K5 GT-Line" [ref=e3231]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "Sign Up" [ref=e3234]
+          - generic [ref=e3240]:
+            - generic [ref=e3242]:
+              - generic [ref=e3243]:
+                - generic [ref=e3244]: 投放中
+                - generic [ref=e3254]: 资料库编号：1081386771293721
+                - generic [ref=e3257]: 2026年9月23日开始投放
+                - generic [ref=e3259]: 平台
+                - generic [ref=e3287]: 类别
+                - generic [ref=e3294]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e3305] [cursor=pointer]
+            - button "查看广告详情" [ref=e3312] [cursor=pointer]
+            - separator [ref=e3317]
+            - generic [ref=e3322]:
+              - generic [ref=e3325]:
+                - img "Cardinal Chevy" [ref=e3326]
+                - generic [ref=e3328]:
+                  - link "Cardinal Chevy" [ref=e3329] [cursor=pointer]:
+                    - /url: https://www.facebook.com/CardinalChevroletWV/
+                  - generic [ref=e3333]:
+                    - strong [ref=e3335]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3337]:
+                - button "How about test driving one of these rides? They're available at Cardinal Chevrolet." [ref=e3340]
+                - link [ref=e3343] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Feas.edmunds.com%2Frd%2Fdealer-link%3Feas_vin%3D1C4PJMBX1LD564878%26f_eas_cid%3D68713d2f15fd8614aeceb09e%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf9R1n9RAeNV0zYagXtHYm0dqXtqYL15jZEKgLnO-_GecbzsseXnm-gwUPezI_aem_ebY0hnl466HXo0369D2HUQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e3345]:
+                    - generic [ref=e3346]:
+                      - button "EAS.EDMUNDS.COM" [ref=e3348]
+                      - button "Used 2020 Jeep Cherokee" [ref=e3351]
+                      - button "45,580 Miles" [ref=e3354]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e3357]
+          - generic [ref=e3363]:
+            - generic [ref=e3365]:
+              - generic [ref=e3366]:
+                - generic [ref=e3367]: 投放中
+                - generic [ref=e3377]: 资料库编号：1141080288511548
+                - generic [ref=e3380]: 2026年12月1日开始投放
+                - generic [ref=e3382]: 平台
+              - button "打开下拉菜单" [ref=e3412] [cursor=pointer]
+            - button "查看广告详情" [ref=e3419] [cursor=pointer]
+            - separator [ref=e3424]
+            - generic [ref=e3429]:
+              - generic [ref=e3431]:
+                - img "Chevrolet of Homewood" [ref=e3432]
+                - generic [ref=e3434]:
+                  - link "Chevrolet of Homewood" [ref=e3435] [cursor=pointer]:
+                    - /url: https://www.facebook.com/homewoodchevy/
+                  - generic [ref=e3439]:
+                    - strong [ref=e3441]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3442]:
+                - button [ref=e3445]:
+                  - generic [ref=e3448]:
+                    - text: Have you entered your submission for our Homewood Chevy Cares Car Giveaway yet? The deadline to enter is only 1 WEEK AWAY😲 Head to
+                    - link "www.homewoodchevycares.com" [ref=e3449] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.homewoodchevycares.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIG9wiFNEJ_hDhN-j_NFH75yZEErl3A7LlZjwppWSRJcPCERXMmfeGu3AKCw_aem_f560kl9B3rrJZ-Uq742FAQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                    - text: "to enter today‼️ #HomewoodChevyCares"
+                - link [ref=e3450] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.homewoodchevycares.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf2ed_gBJcC0hI5PNX9GTa-i4hnpMUuYRkrF8cr_BWk3hKX9S9cPFEKZhlkCk_aem_e71F1vRLPwFgJlIyH7W9zg&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e3452]:
+                    - generic [ref=e3453]:
+                      - button "HOMEWOODCHEVY.COM" [ref=e3455]
+                      - button "HOMEWOOD CHEVY CARES | Chevrolet of Homewood" [ref=e3458]
+                      - generic:
+                        - button
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e3461]
+          - generic [ref=e3467]:
+            - generic [ref=e3469]:
+              - generic [ref=e3470]:
+                - generic [ref=e3471]: 投放中
+                - generic [ref=e3481]: 资料库编号：1626591332586771
+                - generic [ref=e3484]: 2026年9月23日开始投放
+                - generic [ref=e3486]: 平台
+                - generic [ref=e3514]: 类别
+                - generic [ref=e3521]: 这条广告有多种版本
+              - button "打开下拉菜单" [ref=e3532] [cursor=pointer]
+            - button "查看广告详情" [ref=e3539] [cursor=pointer]
+            - separator [ref=e3544]
+            - generic [ref=e3549]:
+              - generic [ref=e3552]:
+                - img "Cardinal Chevy" [ref=e3553]
+                - generic [ref=e3555]:
+                  - link "Cardinal Chevy" [ref=e3556] [cursor=pointer]:
+                    - /url: https://www.facebook.com/CardinalChevroletWV/
+                  - generic [ref=e3560]:
+                    - strong [ref=e3562]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3564]:
+                - button "Looking for a new car? Get a great offer at Cardinal Chevrolet." [ref=e3567]
+                - link [ref=e3570] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Feas.edmunds.com%2Frd%2Fdealer-link%3Feas_vin%3D1FT7W2BNXMED82662%26f_eas_cid%3D68713d2f15fd8614aeceb09e%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEf_32HzAKNm1jeb974rhbb22jWdOXqOe68Xw78gdUfdUyjkPUwG3Sr9lfOl9M_aem_J8EpXTST3mzgt_7zIVWtSg&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e3572]:
+                    - generic [ref=e3573]:
+                      - button "EAS.EDMUNDS.COM" [ref=e3575]
+                      - button "Used 2021 Ford F-250 Super Duty" [ref=e3578]
+                      - button "62,295 Miles" [ref=e3581]
+                      - generic:
+                        - button
+                    - button "Shop Now" [ref=e3584]
+          - generic [ref=e3590]:
+            - generic [ref=e3592]:
+              - generic [ref=e3593]:
+                - generic [ref=e3594]: 投放中
+                - generic [ref=e3604]: 资料库编号：1091808447013459
+                - generic [ref=e3607]: 2026年11月3日开始投放
+                - generic [ref=e3609]: 平台
+              - button "打开下拉菜单" [ref=e3648] [cursor=pointer]
+            - button "查看广告详情" [ref=e3655] [cursor=pointer]
+            - separator [ref=e3660]
+            - generic [ref=e3665]:
+              - generic [ref=e3667]:
+                - img "SmartAutoPicks Digest" [ref=e3668]
+                - generic [ref=e3670]:
+                  - link "SmartAutoPicks Digest" [ref=e3671] [cursor=pointer]:
+                    - /url: https://www.facebook.com/61579820620259/
+                  - generic [ref=e3675]:
+                    - strong [ref=e3677]: 赞助内容
+                    - generic:
+                      - strong
+              - generic [ref=e3678]:
+                - button "Similar Search Topics for Chevy Colorado Zr2 For Sale Near Me. 🔧" [ref=e3681]
+                - link [ref=e3684] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Ftop.smartautopicks.com%2Fsearch%2F%3Fq%3Dchevy%2520colorado%2520zr2%2520for%2520sale%2520near%2520me%26s1%3D%257B%257Bcampaign.id%257D%257D%26s2%3D%257B%257Badset.id%257D%257D%26s3%3D%257B%257Bad.id%257D%257D%26hid%3DDF3ABA4%26gkci%3D1787653612806667030%26mstr%3D2%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFrMW1nQWV6Y0pJNkZtbnZlc3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEfIG9wiFNEJ_hDhN-j_NFH75yZEErl3A7LlZjwppWSRJcPCERXMmfeGu3AKCw_aem_f560kl9B3rrJZ-Uq742FAQ&h=AUCofdZrAqUK1vITSyy0qQCnn7AOZh2ylkKgrmZW5cMuRgbdSly-MNb1cTuPh1gU2CIeeFfkIdLl5GYqi6uPGs6oig7hsmJyYhUGfJ1rbAOkpBL-5LebtdHifPTG_Mi_vKxIytjViXE
+                  - generic [ref=e3686]:
+                    - generic [ref=e3687]:
+                      - button "TOP.SMARTAUTOPICKS.COM" [ref=e3689]
+                      - button "Chevy Colorado Zr2 For Sale Near Me 🏞️🔥!" [ref=e3692]
+                      - button "Explore Now" [ref=e3695]
+                      - generic:
+                        - button
+                    - button "详细了解" [ref=e3698]
+        - button "查看更多" [ref=e3703] [cursor=pointer]
+    - generic [ref=e179]:
+      - generic [ref=e180]: 系统状态
+      - generic [ref=e194]:
+        - list [ref=e195]:
+          - listitem [ref=e196]:
+            - heading [level=3] [ref=e197]:
+              - link "广告资料库 API" [ref=e198] [cursor=pointer]:
+                - /url: /ads/library/api/?source=archive-landing-page
+          - listitem [ref=e199]:
+            - heading [level=3] [ref=e200]:
+              - link "关于广告和数据使用" [ref=e201] [cursor=pointer]:
+                - /url: /ads/about/?entry_product=ad_library
+          - listitem [ref=e202]:
+            - heading [level=3] [ref=e203]:
+              - link "隐私政策" [ref=e204] [cursor=pointer]:
+                - /url: /privacy/center/?entry_point=privacy_basics_redirect
+          - listitem [ref=e205]:
+            - heading [level=3] [ref=e206]:
+              - link "条款" [ref=e207] [cursor=pointer]:
+                - /url: /policies/
+          - listitem [ref=e208]:
+            - heading [level=3] [ref=e209]:
+              - link "Cookie" [ref=e210] [cursor=pointer]:
+                - /url: /policies/cookies/
+        - heading [level=3] [ref=e212]:
+          - link "中文(简体)" [ref=e213] [cursor=pointer]:
+            - /url: /language/
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T10-28-53-847Z.log#L4-L11

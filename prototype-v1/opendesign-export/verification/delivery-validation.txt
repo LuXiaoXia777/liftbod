@@ -1,0 +1,6 @@
+Manifest opendesign-export/SCREEN-MANIFEST.csv: 92 screen ID(s) declared
+OK Strength-Interactive-Prototype.html (404408 bytes)
+OK opendesign-export/interactive.html (404408 bytes)
+Delivery validation passed for 2 HTML file(s).
+
+Remote URL literals are React diagnostic text, not loaded runtime resources.

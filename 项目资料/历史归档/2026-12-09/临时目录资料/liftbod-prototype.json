@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<title>交互原型</title><h1>原型生产skill</h1><figure view-type=\"Card\"><source name=\"app-prototype-skill-main.zip\" mime=\"application/zip\" size=\"28105\" token=\"OrcNbYUKQoD6TWx5JdbcaQoQniv\"/></figure><p></p><h1>第一版原型修改</h1><h3>引导页</h3><ol><li seq-marker=\"1. \">去掉出生日期</li><li seq-marker=\"2. \">训练目标增加减脂选项，改成最想达到的训练目标是什么</li><li seq-marker=\"3. \">加一个男女选项（为了官方计划的推荐还有预设重量、统计中的肌肉人体身材比例）</li><li seq-marker=\"4. \">加一个是否系统提醒（设置页可以手动选择提醒时间）</li></ol><p></p><h3>官方计划</h3><ol><li seq=\"1\" seq-marker=\"1. \">增加一个未来安排的计划展示（可以提醒）</li></ol><p></p><h3>训练中</h3><ol><li seq=\"1\" seq-marker=\"1. \">组间歇倒计时（AI评估）需要调研一下</li><li seq-marker=\"2. \">第一组高亮其他几组置灰</li><li seq-marker=\"3. \">播放暂停icon，结束训练包含：继续训练、放弃训练、结束训练</li></ol><p></p><h3>日历</h3><ol><li seq=\"1\" seq-marker=\"1. \">不需要官方计划卡片</li></ol><img name=\"image.png\" mime=\"image/png\" scale=\"0.388471\" src=\"JXLYbU8ZuoUNIBxkAWocAKDIn2c\"/><ol><li seq-marker=\"1. \">记录心得卡片常在（今天及其之前的日期都加上）</li></ol><p></p><h3>动作库</h3><ol><li seq=\"1\" seq-marker=\"1. \">分类的前后排列</li></ol><p></p><h3>个人计划</h3><ol><li seq=\"1\" seq-marker=\"1. \">添加动作在编辑里面添加，不在列表里编辑</li></ol><img name=\"image.png\" mime=\"image/png\" scale=\"0.296729\" src=\"DY4JbcVlUonh6cxua9JcIAtcnwd\"/><ol><li seq-marker=\"1. \">创建计划-未点击保存时开始训练弹出toast：计划已保存</li></ol><p></p><h1>第二版原型</h1><figure view-type=\"Card\"><source name=\"Liftbod-完整评审原型.html\" mime=\"text/html\" size=\"36714404\" token=\"P7fFbY7yVonfsRx5IXockthfnvh\"/></figure>",
+      "document_id": "GuvAd2Lo4ovum9xfbnFcTpOVnod",
+      "revision_id": 225
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

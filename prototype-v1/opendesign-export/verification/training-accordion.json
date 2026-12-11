@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "timer and top actions",
+    "no footer or horizontal tabs",
+    "expand collapse retains input",
+    "finish saves",
+    "exit discards only session",
+    "reload after exit"
+  ],
+  "errors": []
+}

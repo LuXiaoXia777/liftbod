@@ -1,0 +1,52 @@
+flowchart TB
+    subgraph Entry[" "]
+      direction LR
+      Welcome["首次使用 · 六步引导"] --> Login["Apple／邮箱登录注册"] --> Nav["Liftbod 主导航"]
+    end
+    Nav --> Train["训练"]
+    Nav --> Calendar["日历"]
+    Nav --> Progress["进展"]
+
+    subgraph T["官方计划与训练工具"]
+      direction TB
+      Official["官方推荐 · 计划详情"] -->|单选或多选| Schedule["安排每套计划的训练日"]
+      Schedule --> AgendaLink["日历 · 安排"]
+      Today["今天练什么"] --> DayLink["当日场次详情"]
+      Direct["查看安排"] -.-> AgendaLink
+      Library["动作库"] --> LibraryDetail["搜索／筛选 · 动作教程"]
+      Settings["设置"] --> Prefs["身体资料／目标／提醒<br/>账号／Pro 订阅"]
+    end
+    subgraph C["按日期查看"]
+      direction TB
+      Record["记录 · 默认视图"] --> Logs["当日心得 · 训练记录详情<br/>补录 · 更正 · 删除"]
+      Agenda["安排"] --> Session["场次详情"]
+      Session --> Change["换动作（动作库）<br/>调整训练日"]
+      Session --> Workout["训练中 · 逐组记录与休息"]
+      Workout --> Summary["训练总结"]
+      Summary -->|保存后| RecordLink["日历 · 记录"]
+      Agenda --> Reminder["各计划提醒"]
+    end
+    subgraph P["身体与训练表现"]
+      direction TB
+      Goal["目标进展"] --> Measure["体重与体脂记录"]
+      Overview["训练概览"] --> Review["周期回顾"]
+      Review --> ContinuePlan["继续这套计划<br/>→ 安排新周期训练日"]
+      Review --> Adjust["调整训练日<br/>→ 日历待练场次"]
+      Exercise["动作进步"] --> ExerciseLog["动作历史<br/>→ 原始训练记录"]
+    end
+
+    Train --> T
+    Calendar --> C
+    Progress --> P
+    classDef primary fill:#205542,stroke:#205542,color:#ffffff,stroke-width:1.5px;
+    classDef tab fill:#daf0df,stroke:#548668,color:#123a2d,stroke-width:1.5px;
+    classDef page fill:#ffffff,stroke:#adc3b7,color:#172925,stroke-width:1px;
+    classDef detail fill:#eef5f1,stroke:#8dae9a,color:#123a2d,stroke-width:1px;
+    class Nav primary;
+    class Train,Calendar,Progress tab;
+    class Welcome,Login,Official,Today,Direct,Library,Settings,Record,Agenda,Goal,Overview,Exercise page;
+    class Schedule,AgendaLink,DayLink,LibraryDetail,Prefs,Logs,Session,Change,Workout,Summary,RecordLink,Reminder,Measure,Review,ContinuePlan,Adjust,ExerciseLog detail;
+    style Entry fill:#ffffff,stroke:#ffffff
+    style T fill:#f6faf7,stroke:#c9dace
+    style C fill:#f6faf7,stroke:#c9dace
+    style P fill:#f6faf7,stroke:#c9dace

@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "record_id_list": [
+      "reczz28ibnump6eD",
+      "reczz28ibnumrOwQ",
+      "reczz28ibnumoKiR",
+      "reczz28ibnumo3YW",
+      "reczz28ibnumpXLE",
+      "reczz28ibnumo4e2",
+      "reczz28ibnumodwu"
+    ],
+    "rev": 28
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

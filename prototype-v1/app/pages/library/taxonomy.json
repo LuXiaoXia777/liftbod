@@ -1,0 +1,1548 @@
+{
+  "regions": [
+    "胸",
+    "背",
+    "肩",
+    "手臂",
+    "核心",
+    "臀",
+    "腿"
+  ],
+  "sourceUrl": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+  "revision": 22,
+  "exercises": {
+    "library-776e7aa4db45": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YosKR",
+        "name": "上斜哑铃卧推",
+        "referenceOnly": false
+      }
+    },
+    "library-d8f9ee93377b": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Yr1jW",
+        "name": "哑铃平板卧推",
+        "referenceOnly": false
+      }
+    },
+    "library-33740f79599e": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "腘绳肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YrFnO",
+        "name": "哑铃罗马尼亚硬拉",
+        "referenceOnly": false
+      }
+    },
+    "library-bc01ad982f42": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Yp3C6",
+        "name": "哑铃保加利亚分腿蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-cd3e65efec98": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Yt3GZ",
+        "name": "哑铃行走弓步蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-7c8f1c3cecc6": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱二头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YuZvs",
+        "name": "哑铃锤式弯举",
+        "referenceOnly": false
+      }
+    },
+    "library-fcec7a51a193": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Ytxez",
+        "name": "平板哑铃飞鸟",
+        "referenceOnly": false
+      }
+    },
+    "library-b8788d77f03b": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Yv8gj",
+        "name": "哑铃杯式深蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-6d79bbd2ab1a": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱二头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YvRIr",
+        "name": "上斜哑铃弯举",
+        "referenceOnly": false
+      }
+    },
+    "library-ba0d0297400a": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱三头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YvmWF",
+        "name": "哑铃仰卧臂屈伸",
+        "referenceOnly": false
+      }
+    },
+    "library-7b899333c3b2": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YriB5",
+        "name": "坐姿哑铃肩推",
+        "referenceOnly": false
+      }
+    },
+    "library-ca676a5dea4e": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌中束"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YurTc",
+        "name": "站姿哑铃侧平举",
+        "referenceOnly": false
+      }
+    },
+    "library-cc800f893599": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Yuru5",
+        "name": "俯身杠铃划船",
+        "referenceOnly": false
+      }
+    },
+    "library-4d35e9f98b98": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "臀肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YsYK3",
+        "name": "杠铃臀推",
+        "referenceOnly": false
+      }
+    },
+    "library-bd4dd1d23508": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "斜方肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Ysils",
+        "name": "杠铃耸肩",
+        "referenceOnly": false
+      }
+    },
+    "library-45d054cf039e": {
+      "trainingRegions": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Yrrz8",
+        "name": "杠铃高翻",
+        "referenceOnly": false
+      }
+    },
+    "library-e9523f4c4b08": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "臀肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3ziDy2",
+        "name": "杠铃硬拉",
+        "referenceOnly": false
+      }
+    },
+    "library-a2376d0f221c": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3ziJHz",
+        "name": "杠铃箱式深蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-25a9bfe0a25b": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zgDwz",
+        "name": "潘德雷划船",
+        "referenceOnly": false
+      }
+    },
+    "library-7b978ea58733": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zedAf",
+        "name": "杠铃前蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-9e7bf9b7adfc": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zegDf",
+        "name": "杠铃相扑硬拉",
+        "referenceOnly": false
+      }
+    },
+    "library-b483e9d9233d": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹斜肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjeKV",
+        "name": "绳索帕洛夫抗旋转推举",
+        "referenceOnly": false
+      }
+    },
+    "library-d46f30b51306": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹直肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjXbq",
+        "name": "跪姿绳索卷腹",
+        "referenceOnly": false
+      }
+    },
+    "library-e284fd74cce0": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱三头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zlYhJ",
+        "name": "绳索下压（绳把）",
+        "referenceOnly": false
+      }
+    },
+    "library-0919471bda20": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zkqzr",
+        "name": "站姿绳索髋伸展",
+        "referenceOnly": false
+      }
+    },
+    "library-d0e301c03f1f": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjr3K",
+        "name": "站姿绳索交叉夹胸",
+        "referenceOnly": false
+      }
+    },
+    "library-815d30360fef": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zlxCl",
+        "name": "绳索直臂下拉",
+        "referenceOnly": false
+      }
+    },
+    "library-2534dbccfc1a": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌后束"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjL9Y",
+        "name": "站姿绳索面拉",
+        "referenceOnly": false
+      }
+    },
+    "library-b57611e23fb8": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjYfd",
+        "name": "绳索侧平举",
+        "referenceOnly": false
+      }
+    },
+    "library-f3ba4c8ecd18": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjbNR",
+        "name": "绳索全程高位下拉",
+        "referenceOnly": false
+      }
+    },
+    "library-8c99de5f638c": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3ziaGn",
+        "name": "绳索前平举",
+        "referenceOnly": false
+      }
+    },
+    "library-b9b148683ba5": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "髋外展肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjlko",
+        "name": "绳索髋外展",
+        "referenceOnly": false
+      }
+    },
+    "library-8e687741f22e": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "臀肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E1YRV",
+        "name": "器械臀推",
+        "referenceOnly": false
+      }
+    },
+    "library-eb369562587a": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6DzqPM",
+        "name": "器械腿屈伸",
+        "referenceOnly": false
+      }
+    },
+    "library-0faecb2233f2": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "腘绳肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E1aQI",
+        "name": "俯卧器械腿弯举",
+        "referenceOnly": false
+      }
+    },
+    "library-4c147f44e85f": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "腘绳肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E0Jjv",
+        "name": "坐姿器械腿弯举",
+        "referenceOnly": false
+      }
+    },
+    "library-7abee8e65518": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E2YxJ",
+        "name": "坐姿器械划船",
+        "referenceOnly": false
+      }
+    },
+    "library-8f3021d8346c": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E2KvI",
+        "name": "器械推胸",
+        "referenceOnly": false
+      }
+    },
+    "library-9932b42ad47e": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E1tnw",
+        "name": "坐姿器械腿举",
+        "referenceOnly": false
+      }
+    },
+    "library-b925cd09424a": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E0Q8k",
+        "name": "45 度倒蹬",
+        "referenceOnly": false
+      }
+    },
+    "library-5ee3c2aff913": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6DzKdt",
+        "name": "蝴蝶机夹胸",
+        "referenceOnly": false
+      }
+    },
+    "library-78b83cbfbcc5": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E2TFJ",
+        "name": "挂片式钟摆深蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-5e039d9df54c": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "髋外展肌群",
+        "臀中肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E1tuZ",
+        "name": "坐姿器械髋外展",
+        "referenceOnly": false
+      }
+    },
+    "library-31bfa4015707": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "髋内收肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6DzC7j",
+        "name": "坐姿器械髋内收",
+        "referenceOnly": false
+      }
+    },
+    "library-682c4be44ee4": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E2bJ1",
+        "name": "史密斯机平板卧推",
+        "referenceOnly": false
+      }
+    },
+    "library-5a5f3501634b": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "斜方肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6E142f",
+        "name": "史密斯机耸肩",
+        "referenceOnly": false
+      }
+    },
+    "library-3effa4181d2f": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VpiFV",
+        "name": "史密斯机深蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-958dc7e53cb1": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VqrgN",
+        "name": "史密斯机后撤弓步蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-6ac31e66ea13": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱三头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vs1Cp",
+        "name": "史密斯机上斜臂屈伸",
+        "referenceOnly": false
+      }
+    },
+    "library-da68fb9aac18": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VrYb2",
+        "name": "史密斯机坐姿提踵",
+        "referenceOnly": false
+      }
+    },
+    "library-c3bc688d2022": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vphag",
+        "name": "史密斯机上斜卧推",
+        "referenceOnly": false
+      }
+    },
+    "library-6a4adfa2e38f": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VqLWw",
+        "name": "史密斯机俯身划船",
+        "referenceOnly": false
+      }
+    },
+    "library-d11974ad8edf": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vt5xi",
+        "name": "史密斯机哈克深蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-c276f211d529": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VsUQw",
+        "name": "史密斯机下斜卧推",
+        "referenceOnly": false
+      }
+    },
+    "library-f930d28f2688": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "臀肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VrJYW",
+        "name": "史密斯机硬拉",
+        "referenceOnly": false
+      }
+    },
+    "library-a879c8725afa": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "臀肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VrrqN",
+        "name": "史密斯机臀推",
+        "referenceOnly": false
+      }
+    },
+    "library-0f54f3e8b1ae": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VqCc7",
+        "name": "反握引体向上",
+        "referenceOnly": false
+      }
+    },
+    "library-98ea76f41f91": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VqjSb",
+        "name": "屈髋俯卧撑",
+        "referenceOnly": false
+      }
+    },
+    "library-e0a78c5efc6a": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vrijg",
+        "name": "俯卧撑",
+        "referenceOnly": false
+      }
+    },
+    "library-088faa05b0b9": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "臀肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vq2i3",
+        "name": "鸟狗式",
+        "referenceOnly": false
+      }
+    },
+    "library-8d0297567aeb": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vqqu6",
+        "name": "双杠臂屈伸（胸部）",
+        "referenceOnly": false
+      }
+    },
+    "library-ed1deeed9629": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹直肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VsGpz",
+        "name": "死虫式",
+        "referenceOnly": false
+      }
+    },
+    "library-9f78f29e3db3": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vs3Qp",
+        "name": "反向划船",
+        "referenceOnly": false
+      }
+    },
+    "library-46c2adbf375d": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VqqNK",
+        "name": "正握引体向上",
+        "referenceOnly": false
+      }
+    },
+    "library-54d10c01361d": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹直肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VpzPt",
+        "name": "侧平板支撑",
+        "referenceOnly": false
+      }
+    },
+    "library-b69a41586aff": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱三头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VqYZP",
+        "name": "双杠臂屈伸（肱三头肌）",
+        "referenceOnly": false
+      }
+    },
+    "library-be298651e543": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VpZLj",
+        "name": "保加利亚分腿蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-91740cf979ed": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VtFXG",
+        "name": "自重深蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-d842c68bba60": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VvaLe",
+        "name": "弹力带深蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-79f43ad30f50": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VwsAV",
+        "name": "弹力带辅助引体向上",
+        "referenceOnly": false
+      }
+    },
+    "library-fc386cbe7b99": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌后束"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VuhnE",
+        "name": "弹力带面拉",
+        "referenceOnly": false
+      }
+    },
+    "library-b0bff776d3b1": {
+      "trainingRegions": [
+        "背",
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌后束",
+        "菱形肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VwheQ",
+        "name": "弹力带水平拉开",
+        "referenceOnly": false
+      }
+    },
+    "library-9552b70cac7c": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹斜肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vv9JO",
+        "name": "弹力带帕洛夫抗旋转推举",
+        "referenceOnly": false
+      }
+    },
+    "library-93ac3accfc8a": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vvbbw",
+        "name": "俯身弹力带划船",
+        "referenceOnly": false
+      }
+    },
+    "library-b1b8edc45637": {
+      "trainingRegions": [
+        "臀"
+      ],
+      "primaryMuscles": [
+        "臀肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VuQII",
+        "name": "弹力带硬拉",
+        "referenceOnly": false
+      }
+    },
+    "library-fef639b10767": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vtc9G",
+        "name": "弹力带侧平举",
+        "referenceOnly": false
+      }
+    },
+    "library-5a93407cc366": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vtl78",
+        "name": "弹力带夹胸",
+        "referenceOnly": false
+      }
+    },
+    "library-e3541c48878b": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VtfSt",
+        "name": "弹力带前平举",
+        "referenceOnly": false
+      }
+    },
+    "library-1ab7595fa446": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8Vw1vY",
+        "name": "弹力带单臂肩推",
+        "referenceOnly": false
+      }
+    },
+    "library-339ac4e8aa10": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VvZL8",
+        "name": "俯身弹力带高位下拉",
+        "referenceOnly": false
+      }
+    },
+    "library-ee71d691ca71": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATDofG",
+        "name": "壶铃杯式深蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-b2621c05a41c": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATCA5C",
+        "name": "壶铃摇摆",
+        "referenceOnly": false
+      }
+    },
+    "library-3dacfb3deae6": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATBxe1",
+        "name": "壶铃单臂摇摆",
+        "referenceOnly": false
+      }
+    },
+    "library-166285bc95a0": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATB9va",
+        "name": "壶铃风车",
+        "referenceOnly": false
+      }
+    },
+    "library-bf38339c8368": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATAY7Y",
+        "name": "壶铃交替俯身划船（大猩猩划船）",
+        "referenceOnly": false
+      }
+    },
+    "library-53ec8cd3761e": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATAcfD",
+        "name": "壶铃前蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-d7c29a4443d6": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "腘绳肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATAtZ1",
+        "name": "壶铃罗马尼亚硬拉",
+        "referenceOnly": false
+      }
+    },
+    "library-50abf5de0492": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱二头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATBlqV",
+        "name": "壶铃弯举",
+        "referenceOnly": false
+      }
+    },
+    "library-f3e6398f1a13": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATDcS2",
+        "name": "壶铃单臂地板卧推",
+        "referenceOnly": false
+      }
+    },
+    "library-5247f5a04508": {
+      "trainingRegions": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATDLQh",
+        "name": "壶铃单臂抓举",
+        "referenceOnly": false
+      }
+    },
+    "library-9b1f0b310e63": {
+      "trainingRegions": [
+        "臀",
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATCR9q",
+        "name": "壶铃后撤弓步蹲",
+        "referenceOnly": false
+      }
+    },
+    "library-61253c53f7d7": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATD1dq",
+        "name": "壶铃翻举接推举",
+        "referenceOnly": false
+      }
+    },
+    "library-0340003affc8": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATDoGC",
+        "name": "药球俯卧撑",
+        "referenceOnly": false
+      }
+    },
+    "library-e9d1856c2aee": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹直肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATAoFp",
+        "name": "负重卷腹",
+        "referenceOnly": false
+      }
+    },
+    "library-d46e7e1df5f5": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹直肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATAsAo",
+        "name": "负重俄罗斯转体",
+        "referenceOnly": false
+      }
+    },
+    "library-0274104504d5": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATB2BD",
+        "name": "悬挂带划船",
+        "referenceOnly": false
+      }
+    },
+    "library-c1954d7e4894": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹直肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATBjKt",
+        "name": "健腹轮滚动",
+        "referenceOnly": false
+      }
+    },
+    "library-cf26690ac676": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌后束"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATCWT9",
+        "name": "悬挂带面拉",
+        "referenceOnly": false
+      }
+    },
+    "library-ac46395df02b": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹直肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATC55j",
+        "name": "负重下斜卷腹",
+        "referenceOnly": false
+      }
+    },
+    "library-07403fff3212": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbPATDyfq",
+        "name": "负重西斯深蹲",
+        "referenceOnly": false
+      }
+    },
+    "squat": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zeDT5",
+        "name": "杠铃背蹲",
+        "referenceOnly": true
+      }
+    },
+    "bench": {
+      "trainingRegions": [
+        "胸"
+      ],
+      "primaryMuscles": [
+        "胸大肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YuGjw",
+        "name": "杠铃平板卧推",
+        "referenceOnly": true
+      }
+    },
+    "row": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjWFf",
+        "name": "坐姿绳索划船",
+        "referenceOnly": true
+      }
+    },
+    "rdl": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "腘绳肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3ziJ5D",
+        "name": "杠铃罗马尼亚硬拉",
+        "referenceOnly": true
+      }
+    },
+    "press": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YriB5",
+        "name": "坐姿哑铃肩推",
+        "referenceOnly": true
+      }
+    },
+    "curl": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱二头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1Yshch",
+        "name": "哑铃弯举",
+        "referenceOnly": true
+      }
+    },
+    "pulldown": {
+      "trainingRegions": [
+        "背"
+      ],
+      "primaryMuscles": [
+        "背阔肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zjbNR",
+        "name": "绳索全程高位下拉",
+        "referenceOnly": true
+      }
+    },
+    "plank": {
+      "trainingRegions": [
+        "核心"
+      ],
+      "primaryMuscles": [
+        "腹直肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP8VsxXa",
+        "name": "平板支撑",
+        "referenceOnly": true
+      }
+    },
+    "split": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "股四头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YroJi",
+        "name": "哑铃分腿蹲",
+        "referenceOnly": true
+      }
+    },
+    "triceps": {
+      "trainingRegions": [
+        "手臂"
+      ],
+      "primaryMuscles": [
+        "肱三头肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP3zlYhJ",
+        "name": "绳索下压（绳把）",
+        "referenceOnly": true
+      }
+    },
+    "raise": {
+      "trainingRegions": [
+        "肩"
+      ],
+      "primaryMuscles": [
+        "三角肌中束"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP1YurTc",
+        "name": "站姿哑铃侧平举",
+        "referenceOnly": true
+      }
+    },
+    "calf": {
+      "trainingRegions": [
+        "腿"
+      ],
+      "primaryMuscles": [
+        "腓肠肌"
+      ],
+      "taxonomySource": {
+        "recordId": "reczz28gbP6DyudZ",
+        "name": "站姿器械提踵",
+        "referenceOnly": true
+      }
+    }
+  },
+  "muscles": [
+    "三角肌",
+    "三角肌中束",
+    "三角肌前束",
+    "三角肌后束",
+    "上背肌群",
+    "全身（综合活动）",
+    "冈下肌",
+    "前臂肌群",
+    "小圆肌",
+    "斜方肌",
+    "比目鱼肌",
+    "竖脊肌",
+    "股四头肌",
+    "肩胛下肌",
+    "肱三头肌",
+    "肱二头肌",
+    "背阔肌",
+    "胫骨前肌",
+    "胸大肌",
+    "腓肠肌",
+    "腘绳肌",
+    "腹斜肌",
+    "腹横肌",
+    "腹直肌",
+    "臀中肌",
+    "臀大肌",
+    "臀肌",
+    "菱形肌",
+    "足底肌群",
+    "颈部肌群",
+    "髋内收肌群",
+    "髋外展肌群",
+    "髋外旋肌群",
+    "髋屈肌"
+  ],
+  "filterField": "主要肌群明细"
+}

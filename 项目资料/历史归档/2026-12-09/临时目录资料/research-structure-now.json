@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "blocks": [
+      {
+        "id": "tblznGhb2eNvhcm7",
+        "name": "00 使用说明",
+        "parent_id": null,
+        "records_count": 10,
+        "rev": 5,
+        "type": "table"
+      },
+      {
+        "id": "tbl5MHaNE2a9tCrD",
+        "name": "01 竞品与采集计划",
+        "parent_id": null,
+        "records_count": 4,
+        "rev": 2,
+        "type": "table"
+      },
+      {
+        "id": "tbl0Kwot7B1rXVUc",
+        "name": "07 跨竞品结论与投放需求",
+        "parent_id": null,
+        "records_count": 0,
+        "rev": 3,
+        "type": "table"
+      },
+      {
+        "id": "tblwo8345ghrotx8",
+        "name": "02 Fitbod｜分平台调研",
+        "parent_id": null,
+        "records_count": 8,
+        "rev": 27,
+        "type": "table"
+      },
+      {
+        "id": "bflomfftVgMWbBXh",
+        "name": "备用｜原按资料类型模板",
+        "parent_id": null,
+        "type": "folder"
+      },
+      {
+        "id": "tblOceasUQrYjCsY",
+        "name": "02 用户需求证据",
+        "parent_id": "bflomfftVgMWbBXh",
+        "records_count": 0,
+        "rev": 1,
+        "type": "table"
+      },
+      {
+        "id": "tbl8iuWW5AVaxrRd",
+        "name": "03 广告与内容素材",
+        "parent_id": "bflomfftVgMWbBXh",
+        "records_count": 0,
+        "rev": 3,
+        "type": "table"
+      },
+      {
+        "id": "tblz2FlLQ4KvFeLB",
+        "name": "04 点击后与产品体验",
+        "parent_id": "bflomfftVgMWbBXh",
+        "records_count": 0,
+        "rev": 1,
+        "type": "table"
+      },
+      {
+        "id": "tbl0f5ABbvcsBirz",
+        "name": "05 素材观察快照",
+        "parent_id": "bflomfftVgMWbBXh",
+        "records_count": 0,
+        "rev": 1,
+        "type": "table"
+      },
+      {
+        "id": "blkzzbVys34BlZhQ",
+        "name": "Dashboard",
+        "parent_id": "bflomfftVgMWbBXh",
+        "type": "dashboard"
+      },
+      {
+        "id": "tbldeRJmIYESaPo6",
+        "name": "03 Hevy｜分平台调研",
+        "parent_id": null,
+        "records_count": 0,
+        "rev": 3,
+        "type": "table"
+      }
+    ],
+    "total": 11
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.82",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.82, run: lark-cli update"
+    }
+  }
+}

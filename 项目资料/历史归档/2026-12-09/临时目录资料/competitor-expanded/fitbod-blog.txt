@@ -1,0 +1,535 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+- 7: [Hevy - YouTube](https://www.youtube.com/@hevyapp)
+- 8: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp)
+- 9: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/videos)
+- 10: [Fitbod - YouTube](https://www.youtube.com/@fitbodapp/shorts)
+- 11: [Hevy - YouTube](https://www.youtube.com/@hevyapp/videos)
+- 12: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 13: [Hevy - YouTube](https://www.youtube.com/@hevyapp/shorts)
+- 14: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/videos)
+- 15: [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder/shorts)
+- 16: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/videos)
+- 17: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp/shorts)
+- 18: (current) [Blog – Fitbod](https://fitbod.me/blog/)
+### Page
+- Page URL: https://fitbod.me/blog/
+- Page Title: Blog – Fitbod
+- Console: 216 errors, 0 warnings
+### Snapshot
+```yaml
+- generic [active] [ref=e1]:
+  - region "We use Cookies" [ref=e2]:
+    - generic [ref=e3]:
+      - button "Close" [ref=e4] [cursor=pointer]
+      - generic [ref=e5]:
+        - heading "We use Cookies" [level=2] [ref=e6]
+        - generic [ref=e7]:
+          - paragraph [ref=e9]:
+            - text: We use cookies to give you the best possible experince while using out website, and to support our marketing efforts. You can opt out of using cookies by clicking on "Customize Privacy Options".
+            - link "Privacy Policy" [ref=e10] [cursor=pointer]:
+              - /url: https://fitbod.me/privacy-policy/
+          - group [ref=e11]:
+            - button "Customize Privacy Options" [ref=e12] [cursor=pointer]
+  - generic [ref=e13]:
+    - link "Skip to content" [ref=e14] [cursor=pointer]:
+      - /url: "#content"
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - link [ref=e17] [cursor=pointer]:
+          - /url: /
+        - text: Blog
+      - generic [ref=e26]:
+        - list [ref=e28]:
+          - listitem [ref=e29]:
+            - link "Workouts" [ref=e30] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts?utm_source=fitbod_blog
+          - listitem [ref=e31]:
+            - link "Exercises" [ref=e32] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises?utm_source=fitbod_blog
+          - listitem [ref=e33]
+          - listitem [ref=e34]:
+            - link "Training" [ref=e36] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/category/training/
+            - list [ref=e40]:
+              - listitem [ref=e41]:
+                - link "Increase strength" [ref=e42] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=increase-strength
+              - listitem [ref=e43]:
+                - link "Build muscle" [ref=e44] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=build-muscle
+              - listitem [ref=e45]:
+                - link "Bodyweight" [ref=e46] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=bodyweight
+              - listitem [ref=e47]:
+                - link "Free weights" [ref=e48] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=free-weights
+              - listitem [ref=e49]:
+                - link "Weight loss" [ref=e50] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=weight-loss
+          - listitem [ref=e51]:
+            - link "Nutrition" [ref=e53] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/category/nutrition/
+            - list [ref=e57]:
+              - listitem [ref=e58]:
+                - link "Macros" [ref=e59] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/nutrition/?tag=macros
+              - listitem [ref=e60]:
+                - link "Superfoods" [ref=e61] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/nutrition/?tag=superfoods
+              - listitem [ref=e62]:
+                - link "Supplements" [ref=e63] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/nutrition/?tag=supplements
+          - listitem [ref=e64]:
+            - link "Cardio" [ref=e66] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/category/cardio/
+            - list [ref=e70]:
+              - listitem [ref=e71]:
+                - link "HIIT Cardio" [ref=e72] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/cardio/?tag=hiit-cardio
+              - listitem [ref=e73]:
+                - link "Steady state" [ref=e74] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/cardio/?tag=steady-state-cardio
+          - listitem [ref=e75]:
+            - link "Podcast" [ref=e76] [cursor=pointer]:
+              - /url: https://fitbod.me/podcast/
+          - listitem [ref=e77]:
+            - link "Product" [ref=e78] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/category/product/
+          - listitem [ref=e79]
+          - listitem [ref=e80]:
+            - link "Fitbod.me" [ref=e81] [cursor=pointer]:
+              - /url: https://fitbod.me/
+        - generic [ref=e82]:
+          - link "Try Fitbod" [ref=e83] [cursor=pointer]:
+            - /url: https://app.fitbod.me/onboarding?utm_source=fitbod_blog&utm_content=try_for_free_desktop&utm_term=blog_homepage
+          - link "Try Fitbod" [ref=e84] [cursor=pointer]:
+            - /url: https://app.fitbod.me/onboarding?utm_source=fitbod_blog&utm_content=try_for_free_mobile&utm_term=blog_homepage
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - link "Workouts" [ref=e93] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts?utm_source=fitbod_blog
+          - listitem [ref=e96]:
+            - link "Exercises" [ref=e97] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises?utm_source=fitbod_blog
+          - listitem [ref=e100]:
+            - link "Training" [ref=e101] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/category/training/
+            - list [ref=e102]:
+              - listitem [ref=e103]:
+                - link "Increase strength" [ref=e104] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=increase-strength
+              - listitem [ref=e105]:
+                - link "Build muscle" [ref=e106] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=build-muscle
+              - listitem [ref=e107]:
+                - link "Bodyweight" [ref=e108] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=bodyweight
+              - listitem [ref=e109]:
+                - link "Free weights" [ref=e110] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=free-weights
+              - listitem [ref=e111]:
+                - link "Weight loss" [ref=e112] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/training/?tag=weight-loss
+          - listitem [ref=e113]:
+            - link "Nutrition" [ref=e114] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/category/nutrition/
+            - list [ref=e115]:
+              - listitem [ref=e116]:
+                - link "Macros" [ref=e117] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/nutrition/?tag=macros
+              - listitem [ref=e118]:
+                - link "Superfoods" [ref=e119] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/nutrition/?tag=superfoods
+              - listitem [ref=e120]:
+                - link "Supplements" [ref=e121] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/nutrition/?tag=supplements
+          - listitem [ref=e122]:
+            - link "Cardio" [ref=e123] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/category/cardio/
+            - list [ref=e124]:
+              - listitem [ref=e125]:
+                - link "HIIT Cardio" [ref=e126] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/cardio/?tag=hiit-cardio
+              - listitem [ref=e127]:
+                - link "Steady state" [ref=e128] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/category/cardio/?tag=steady-state-cardio
+          - listitem [ref=e129]:
+            - link "Podcast" [ref=e130] [cursor=pointer]:
+              - /url: https://fitbod.me/podcast/
+          - listitem [ref=e133]:
+            - link "Product" [ref=e134] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/category/product/
+          - listitem [ref=e137]:
+            - link "Fitbod.me" [ref=e138] [cursor=pointer]:
+              - /url: https://fitbod.me/
+    - generic [ref=e145]:
+      - generic [ref=e146]: Scan the QR code with your phone to get the app
+      - generic [ref=e147]:
+        - link [ref=e148] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.fitbod.fitbod&hl=en_US&gl=US
+        - link:
+          - /url: https://apps.apple.com/us/app/fitbod-workout-fitness-plans/id1041517543
+    - generic [ref=e149]:
+      - generic [ref=e151]:
+        - generic [ref=e152]: NEW
+        - generic [ref=e153]: Fitbod is now covered by HSA | FSA
+        - link "Check Eligibility" [ref=e155] [cursor=pointer]:
+          - /url: https://fitbod.me/hsa-fsa/#how-to-use-your-hsa-fsa
+      - generic [ref=e157]:
+        - generic [ref=e159]:
+          - group [ref=e162]:
+            - searchbox "Search" [ref=e163]
+            - button "Submit" [ref=e164]
+          - generic [ref=e165]:
+            - generic [ref=e166]: Home
+            - generic [ref=e167]: Training, Nutrition, and More Built for the Fitbod Community
+            - generic [ref=e168]:
+              - heading "Popular topics" [level=3] [ref=e169]
+              - generic [ref=e170]:
+                - link "Increase strength" [ref=e171] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/tag/increase-strength/
+                - link "Build muscle" [ref=e172] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/tag/build-muscle/
+                - link "Weight loss" [ref=e173] [cursor=pointer]:
+                  - /url: https://fitbod.me/blog/tag/weight-loss/
+        - generic [ref=e175]:
+          - generic [ref=e176]: Featured
+          - generic [ref=e177]:
+            - 'link "TRAINING Max Effort Day: how to do it like a pro, according to data from 148 million exercise sets Thiago Marzagão" [ref=e178] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/max-effort-day-how-to-do-it-like-a-pro-according-to-data/
+              - generic [ref=e180]:
+                - generic [ref=e181]: TRAINING
+                - generic [ref=e182]: "Max Effort Day: how to do it like a pro, according to data from 148 million exercise sets"
+                - generic [ref=e183]: Thiago Marzagão
+            - 'link "bulking after a long cut Bulking After A Long Cut: 8 Tips For A Successful Bulk Mike Dewar" [ref=e184] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/bulking-after-a-long-cut/
+              - img "bulking after a long cut" [ref=e186]
+              - generic [ref=e187]:
+                - generic [ref=e188]: "Bulking After A Long Cut: 8 Tips For A Successful Bulk"
+                - generic [ref=e189]: Mike Dewar
+            - link "Fitbod Always Keeps Your Body Guessing Fitbod" [ref=e190] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/fitbod-always-keeps-your-body-guessing/
+              - generic [ref=e192]:
+                - generic [ref=e193]: Fitbod Always Keeps Your Body Guessing
+                - generic [ref=e194]: Fitbod
+            - 'link "hypertrophy vs strength training Hypertrophy vs Strength Training: What Are The Differences? Amanda Dvorak" [ref=e195] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/hypertrophy-vs-strength-training/
+              - img "hypertrophy vs strength training" [ref=e197]
+              - generic [ref=e198]:
+                - generic [ref=e199]: "Hypertrophy vs Strength Training: What Are The Differences?"
+                - generic [ref=e200]: Amanda Dvorak
+        - generic [ref=e203]:
+          - generic [ref=e204]: Training
+          - generic [ref=e205]:
+            - link "How To Plan Your Strength Training While Cutting (Ultimate Guide) Mike Dewar" [ref=e206] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/strength-training-while-cutting/
+              - generic [ref=e208]: How To Plan Your Strength Training While Cutting (Ultimate Guide)
+              - generic [ref=e209]: Mike Dewar
+            - link "HIIT and weight training Can You Do HIIT And Weight Training On The Same Day? Mike Dewar" [ref=e210] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/hiit-and-weight-training-same-day/
+              - img "HIIT and weight training" [ref=e212]
+              - generic [ref=e213]: Can You Do HIIT And Weight Training On The Same Day?
+              - generic [ref=e214]: Mike Dewar
+            - link "sore back after squats and deadlifts What To Do When You Get A Sore Back After Squats & Deadlifts Dr. Niraj Patel" [ref=e215] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/sore-back-after-squats-and-deadlifts/
+              - img "sore back after squats and deadlifts" [ref=e217]
+              - generic [ref=e218]: What To Do When You Get A Sore Back After Squats & Deadlifts
+              - generic [ref=e219]: Dr. Niraj Patel
+            - link "get a flat stomach How Long Does It Take To Get A Flat Stomach (Science-Backed) Mike Dewar" [ref=e220] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/how-long-to-get-flat-stomach/
+              - img "get a flat stomach" [ref=e222]
+              - generic [ref=e223]: How Long Does It Take To Get A Flat Stomach (Science-Backed)
+              - generic [ref=e224]: Mike Dewar
+          - link "See all" [ref=e226] [cursor=pointer]:
+            - /url: https://fitbod.me/blog/category/training/
+          - generic [ref=e227]:
+            - generic [ref=e228]: More in Training
+            - generic [ref=e229]:
+              - link "Increase strength" [ref=e230] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/training/?tag=increase-strength
+              - link "Build muscle" [ref=e231] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/training/?tag=build-muscle
+              - link "Bodyweight" [ref=e232] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/training/?tag=bodyweight
+              - link "Free weights" [ref=e233] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/training/?tag=free-weights
+              - link "Weight loss" [ref=e234] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/training/?tag=weight-loss
+        - generic [ref=e237]:
+          - generic [ref=e238]: Nutrition
+          - generic [ref=e239]:
+            - link "high-thermic effect foods to boost your metabolism 13 High-Thermic Effect Foods To Boost Your Metabolism Amanda Dvorak" [ref=e240] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/high-thermic-effect-foods/
+              - img "high-thermic effect foods to boost your metabolism" [ref=e242]
+              - generic [ref=e243]: 13 High-Thermic Effect Foods To Boost Your Metabolism
+              - generic [ref=e244]: Amanda Dvorak
+            - link "16 healthy bulking foods for hard gainers (with meal plan) 16 Healthy Bulking Foods For Hard Gainers (With Meal Plan) Lisa Booth" [ref=e245] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/healthy-bulking-foods/
+              - img "16 healthy bulking foods for hard gainers (with meal plan)" [ref=e247]
+              - generic [ref=e248]: 16 Healthy Bulking Foods For Hard Gainers (With Meal Plan)
+              - generic [ref=e249]: Lisa Booth
+            - link "eat more to lose weight Eat More to Lose Weight? Yes, It's a Successful Strategy Emily Trinh" [ref=e250] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/eat-more-to-lose-weight/
+              - img "eat more to lose weight" [ref=e252]
+              - generic [ref=e253]: Eat More to Lose Weight? Yes, It's a Successful Strategy
+              - generic [ref=e254]: Emily Trinh
+            - link "coffee creamers for weight loss 7 Best Coffee Creamers For Weight Loss (Plus, 3 To Avoid) Lisa Booth" [ref=e255] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/best-coffee-creamers-for-weight-loss
+              - img "coffee creamers for weight loss" [ref=e257]
+              - generic [ref=e258]: 7 Best Coffee Creamers For Weight Loss (Plus, 3 To Avoid)
+              - generic [ref=e259]: Lisa Booth
+          - link "See all" [ref=e261] [cursor=pointer]:
+            - /url: https://fitbod.me/blog/category/nutrition/
+          - generic [ref=e262]:
+            - generic [ref=e263]: More in Nutrition
+            - generic [ref=e264]:
+              - link "Macros" [ref=e265] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/nutrition/?tag=macros
+              - link "Superfoods" [ref=e266] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/nutrition/?tag=superfoods
+              - link "Supplements" [ref=e267] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/nutrition/?tag=supplements
+        - generic [ref=e270]:
+          - generic [ref=e271]: Cardio
+          - generic [ref=e272]:
+            - link "HIIT Results How Long Does It Take For HIIT Results? (10+ Things To Know) Mike Dewar" [ref=e273] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/hiit-results/
+              - img "HIIT Results" [ref=e275]
+              - generic [ref=e276]: How Long Does It Take For HIIT Results? (10+ Things To Know)
+              - generic [ref=e277]: Mike Dewar
+            - link "HIIT and weight training Can You Do HIIT And Weight Training On The Same Day? Mike Dewar" [ref=e278] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/hiit-and-weight-training-same-day/
+              - img "HIIT and weight training" [ref=e280]
+              - generic [ref=e281]: Can You Do HIIT And Weight Training On The Same Day?
+              - generic [ref=e282]: Mike Dewar
+            - 'link "cutting without cardio Cutting Without Cardio: Is It Possible? (Yes, Here''s 8 Tips) Mike Dewar" [ref=e283] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/cutting-without-cardio/
+              - img "cutting without cardio" [ref=e285]
+              - generic [ref=e286]: "Cutting Without Cardio: Is It Possible? (Yes, Here's 8 Tips)"
+              - generic [ref=e287]: Mike Dewar
+            - link "cardio with sore muscles Should You Do Cardio With Sore Muscles? (Yes, Here's Why) Amanda Dvorak" [ref=e288] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/cardio-with-sore-muscles/
+              - img "cardio with sore muscles" [ref=e290]
+              - generic [ref=e291]: Should You Do Cardio With Sore Muscles? (Yes, Here's Why)
+              - generic [ref=e292]: Amanda Dvorak
+          - link "See all" [ref=e294] [cursor=pointer]:
+            - /url: https://fitbod.me/blog/category/cardio/
+          - generic [ref=e295]:
+            - generic [ref=e296]: More in Cardio
+            - generic [ref=e297]:
+              - link "HIIT Cardio" [ref=e298] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/cardio/?tag=hiit-cardio
+              - link "Steady state" [ref=e299] [cursor=pointer]:
+                - /url: https://fitbod.me/blog/category/cardio/?tag=steady-state-cardio
+        - generic [ref=e302]:
+          - generic [ref=e303]: Product
+          - generic [ref=e304]:
+            - 'link "Woman performing Plank with Dumbbell Pull Through Just Added: 23 More Dumbbell Exercises Fitbod" [ref=e305] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/just-added-dumbbell-exercises/
+              - img "Woman performing Plank with Dumbbell Pull Through" [ref=e307]
+              - generic [ref=e308]: "Just Added: 23 More Dumbbell Exercises"
+              - generic [ref=e309]: Fitbod
+            - link "New and Improved Exercise History & Records Fitbod" [ref=e310] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/exercise-history-and-records/
+              - generic [ref=e312]: New and Improved Exercise History & Records
+              - generic [ref=e313]: Fitbod
+            - 'link "How Fitbod Generates Your Personalized Workouts: Meet the Fitbod Algorithm Fitbod" [ref=e314] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/fitbod-algorithm/
+              - generic [ref=e316]: "How Fitbod Generates Your Personalized Workouts: Meet the Fitbod Algorithm"
+              - generic [ref=e317]: Fitbod
+            - 'link "Pregnant woman performing Kettlebell Racked March Just Added: Pregnancy-safe Exercises Fitbod" [ref=e318] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/pregnancy-safe-exercises/
+              - img "Pregnant woman performing Kettlebell Racked March" [ref=e320]
+              - generic [ref=e321]: "Just Added: Pregnancy-safe Exercises"
+              - generic [ref=e322]: Fitbod
+          - link "See all" [ref=e324] [cursor=pointer]:
+            - /url: https://fitbod.me/blog/category/product
+          - generic [ref=e325]:
+            - generic [ref=e326]: More in Product
+            - link "Getting started" [ref=e328] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/tag/getting-started
+        - generic [ref=e331]:
+          - generic [ref=e332]: Recent Posts
+          - generic [ref=e333]:
+            - 'link "Powerlifting Meet Prep: 9 Steps to Peak Safely (and the App That Plans Your Training Block) Jackie Rosu, Head of Communications, Fitbod" [ref=e334] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/powerlifting-meet-prep-app/
+              - generic [ref=e335]: "Powerlifting Meet Prep: 9 Steps to Peak Safely (and the App That Plans Your Training Block)"
+              - generic [ref=e336]: Jackie Rosu, Head of Communications, Fitbod
+            - 'link "Learning to Lift Safely Without a Personal Trainer: 10 Rules Backed by Research and 71 Million Workouts Jackie Rosu, Head of Communications, Fitbod" [ref=e337] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/learning-to-lift-safely-without-a-personal-trainer/
+              - generic [ref=e338]: "Learning to Lift Safely Without a Personal Trainer: 10 Rules Backed by Research and 71 Million Workouts"
+              - generic [ref=e339]: Jackie Rosu, Head of Communications, Fitbod
+            - 'link "You Don''t Have to Be a Morning Person to Get Stronger: What 26,000+ Fitbod Lifters Show About Morning vs. Evening Training Thiago Marzagão" [ref=e340] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/morning-vs-evening-workouts-strength-gains/
+              - generic [ref=e341]: "You Don't Have to Be a Morning Person to Get Stronger: What 26,000+ Fitbod Lifters Show About Morning vs. Evening Training"
+              - generic [ref=e342]: Thiago Marzagão
+            - 'link "How to start strength training from Zero red, black, and white graphic How to Start Strength Training From Zero: 12 Things Every Total Beginner Should Know Jackie Rosu, Head of Communications, Fitbod" [ref=e343] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/how-to-start-strength-training-from-zero/
+              - img "How to start strength training from Zero red, black, and white graphic" [ref=e345]
+              - generic [ref=e346]: "How to Start Strength Training From Zero: 12 Things Every Total Beginner Should Know"
+              - generic [ref=e347]: Jackie Rosu, Head of Communications, Fitbod
+          - link "See All" [ref=e349] [cursor=pointer]:
+            - /url: /latest-articles
+    - contentinfo:
+      - generic [ref=e350]:
+        - list [ref=e351]:
+          - listitem [ref=e352]: Popular Workouts
+          - listitem [ref=e353]:
+            - link "Back Workouts With Cable Machines" [ref=e354] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/back-workouts-with-cable-machines
+          - listitem [ref=e355]:
+            - link "Pull Day Workouts" [ref=e356] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/pull-day-workouts
+          - listitem [ref=e357]:
+            - link "Chest Workouts With Cable Machines" [ref=e358] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/chest-workouts-with-cable-machines
+          - listitem [ref=e359]:
+            - link "Triceps Workouts With Cable Machines" [ref=e360] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/triceps-workouts-with-cable-machines
+          - listitem [ref=e361]:
+            - link "Pull Day Workouts With Dumbbells" [ref=e362] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/pull-day-workouts-with-dumbbells
+          - listitem [ref=e363]:
+            - link "Biceps Workouts With Dumbbells" [ref=e364] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/biceps-workouts-with-dumbbells
+          - listitem [ref=e365]:
+            - link "Core Workouts With Cable Machines" [ref=e366] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/core-workouts-with-cable-machines
+          - listitem [ref=e367]:
+            - link "Legs Workouts With Cable Machines" [ref=e368] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/legs-workouts-with-cable-machines
+          - listitem [ref=e369]:
+            - link "Push Day Workouts" [ref=e370] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/push-day-workouts
+          - listitem [ref=e371]:
+            - link "Push Day Workouts With Dumbbells" [ref=e372] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts/push-day-workouts-with-dumbbells
+          - listitem [ref=e373]:
+            - link "Show More" [ref=e374] [cursor=pointer]:
+              - /url: https://fitbod.me/workouts
+        - list [ref=e375]:
+          - listitem [ref=e376]: Exercise Library
+          - listitem [ref=e377]:
+            - link "Best Abductor Exercises" [ref=e378] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/abductors
+          - listitem [ref=e379]:
+            - link "Best TRX Exercises" [ref=e380] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/trx
+          - listitem [ref=e381]:
+            - link "Best Dumbbell Exercises" [ref=e382] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/dumbbells
+          - listitem [ref=e383]:
+            - link "Best Hi-Lo Pulley Cable Exercises" [ref=e384] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/hi-lo-pulley-cable
+          - listitem [ref=e385]:
+            - link "Best Back Exercises" [ref=e386] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/back
+          - listitem [ref=e387]:
+            - link "Best Forearm Exercises" [ref=e388] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/forearms
+          - listitem [ref=e389]:
+            - link "Best Trapezius Exercises" [ref=e390] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/trapezius
+          - listitem [ref=e391]:
+            - link "Best BOSU Balance Trainer Exercises" [ref=e392] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/bosu-balance-trainer
+          - listitem [ref=e393]:
+            - link "Best Mini Loop Band Exercises" [ref=e394] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/mini-loop-band
+          - listitem [ref=e395]:
+            - link "Best Cable Crossover Exercises" [ref=e396] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises/cable-crossover
+          - listitem [ref=e397]:
+            - link "Show More" [ref=e398] [cursor=pointer]:
+              - /url: https://fitbod.me/exercises
+        - list [ref=e399]:
+          - listitem [ref=e400]: Insights
+          - listitem [ref=e401]:
+            - link "How Strong Are You?" [ref=e402] [cursor=pointer]:
+              - /url: https://fitbod.me/strength-tester/
+          - listitem [ref=e403]:
+            - 'link "Strength Gains: Consistency vs. Intensity" [ref=e404] [cursor=pointer]':
+              - /url: https://fitbod.me/blog/why-consistent-lifters-get-stronger/
+          - listitem [ref=e405]:
+            - link "Average Gym-Goer Strength Data" [ref=e406] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/how-strong-is-the-average-gym-goer-we-analyzed-millions-of-real-workouts/
+          - listitem [ref=e407]:
+            - link "Exercise Retry Rates" [ref=e408] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/exercise-abandonment-data/
+          - listitem [ref=e409]:
+            - link "Why Lifters Swap Exercises" [ref=e410] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/what-fitbod-exercise-swaps-reveal-about-experienced-lifters/
+          - listitem [ref=e411]:
+            - link "When Gym Attendance Actually Drops" [ref=e412] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/gym-quitting-season-summer/
+          - listitem [ref=e413]:
+            - link "Warning Signs of Workout Burnout" [ref=e414] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/warning-signs-before-someone-stops-logging-workouts-three-months/
+          - listitem [ref=e415]:
+            - link "Show More" [ref=e416] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/
+        - list [ref=e417]:
+          - listitem [ref=e418]: Competitors
+          - listitem [ref=e419]:
+            - link "Fitbod vs. Gravl" [ref=e420] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/fitbod-vs-gravl-strength-training-app-review/
+          - listitem [ref=e421]:
+            - link "Fitbod vs. Hevy" [ref=e422] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/
+          - listitem [ref=e423]:
+            - link "Fitbod vs. Ladder" [ref=e424] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/fitbod-vs-ladder/
+          - listitem [ref=e425]:
+            - link "Fitbod vs. Caliber" [ref=e426] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/fitbod-vs-caliber-app-a-comprehensive-comparison/
+          - listitem [ref=e427]:
+            - link "Fitbod vs ChatGPT" [ref=e428] [cursor=pointer]:
+              - /url: https://fitbod.me/blog/fitbod-vs-chatgpt/
+      - generic [ref=e430]:
+        - link "Fitbod" [ref=e431] [cursor=pointer]:
+          - /url: https://fitbod.me/
+        - list [ref=e439]:
+          - listitem [ref=e440]:
+            - link "About" [ref=e441] [cursor=pointer]:
+              - /url: https://fitbod.me/about/
+          - listitem [ref=e442]:
+            - link "FAQs" [ref=e443] [cursor=pointer]:
+              - /url: https://fitbod.me/faqs/
+          - listitem [ref=e444]:
+            - link "Help" [ref=e445] [cursor=pointer]:
+              - /url: https://help.fitbod.me/hc/en-us
+          - listitem [ref=e446]:
+            - link "Contact" [ref=e447] [cursor=pointer]:
+              - /url: https://help.fitbod.me/hc/en-us/requests/new
+          - listitem [ref=e448]:
+            - link "Account & Billing" [ref=e449] [cursor=pointer]:
+              - /url: https://help.fitbod.me/hc/en-us/categories/360003515374-Account-Billing
+          - listitem [ref=e450]:
+            - link "For Business" [ref=e451] [cursor=pointer]:
+              - /url: https://fitbod.me/business/
+          - listitem [ref=e452]:
+            - link "For Families" [ref=e453] [cursor=pointer]:
+              - /url: https://fitbod.me/family
+          - listitem [ref=e454]:
+            - link "App Store" [ref=e455] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543
+            - link "Google Play" [ref=e458] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.fitbod.fitbod&hl=en_US
+      - generic [ref=e465]:
+        - generic [ref=e466]: © 2026 Fitbod, Inc
+        - link "Terms & Conditions" [ref=e467] [cursor=pointer]:
+          - /url: https://fitbod.me/terms-conditions/
+        - link "Privacy Policy" [ref=e468] [cursor=pointer]:
+          - /url: https://fitbod.me/privacy-policy/
+        - link "CCPA – Privacy Policy" [ref=e469] [cursor=pointer]:
+          - /url: https://fitbod.me/ccpa-privacy-policy/
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T10-23-59-322Z.log#L281-L377

@@ -1,0 +1,9 @@
+WARNING: "-f best" selects the best pre-merged format which is often not the best option.
+         To let yt-dlp download and merge the best available formats, simply do not pass any format selection.
+         If you know what you are doing and want only the best pre-merged format, use "-f b" instead to suppress this warning
+[facebook:reel] Extracting URL: https://www.facebook.com/reel/1464936928440997/
+[facebook] Extracting URL: https://m.facebook.com/watch/?v=1464936928440997&_rdr
+[facebook] 1464936928440997: Downloading webpage
+[info] 1464936928440997: Downloading 1 format(s): hd
+[download] Destination: /tmp/competitor-video-review/H03/source.mp4
+[download]   0.0% of    3.56MiB at  Unknown B/s ETA Unknown[download]   0.1% of    3.56MiB at  421.23KiB/s ETA 00:08  [download]   0.2% of    3.56MiB at  422.32KiB/s ETA 00:08[download]   0.4% of    3.56MiB at   54.17KiB/s ETA 01:06[download]   0.9% of    3.56MiB at  111.15KiB/s ETA 00:32[download]   1.7% of    3.56MiB at  195.09KiB/s ETA 00:18[download]   3.5% of    3.56MiB at  245.65KiB/s ETA 00:14[download]   7.0% of    3.56MiB at  353.53KiB/s ETA 00:09[download]  14.0% of    3.56MiB at  564.60KiB/s ETA 00:05[download]  28.1% of    3.56MiB at  947.83KiB/s ETA 00:02[download]  56.2% of    3.56MiB at    1.58MiB/s ETA 00:00[download] 100.0% of    3.56MiB at    2.52MiB/s ETA 00:00[download] 100% of    3.56MiB in 00:00:02 at 1.55MiB/s   

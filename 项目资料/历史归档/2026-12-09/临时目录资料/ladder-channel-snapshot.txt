@@ -1,0 +1,806 @@
+### Open tabs
+- 0: [Fitbod | Quiz](https://join.fitbod.me/home?utm_source=homepage&fpid=01M97WTDD5YVAKSRQ5BGGKART6&fsid=01M97WTDD53JGCCXW3R4A10EBN)
+- 1: [Reddit - Prove your humanity](https://www.reddit.com/r/fitbod/comments/1xyyrc2/worth_it/)
+- 2: [‎iPhone 版“Today” - App Store](https://apps.apple.com/cn/iphone/today)
+- 3: [广告资料库](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&q=Fitbod&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc)
+- 4: [Fitbod Vs. Hevy: 9 Reasons Fitbod Beats Hevy For Smarter Strength Training](https://fitbod.me/blog/fitbod-vs-hevy-9-reasons-fitbod-beats-hevy/)
+- 5: [Boostcamp App - YouTube](https://www.youtube.com/@TrainWithBoostcamp)
+- 6: (current) [Ladder | Strength Training Plans - YouTube](https://www.youtube.com/@Joinladder)
+### Page
+- Page URL: https://www.youtube.com/@Joinladder
+- Page Title: Ladder | Strength Training Plans - YouTube
+- Console: 2 errors, 1 warnings
+### Snapshot
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "导视" [ref=e9] [cursor=pointer]
+        - link "YouTube 首页" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - button "跳过导航" [ref=e19] [cursor=pointer]
+      - generic [ref=e23]:
+        - search [ref=e24]:
+          - generic [ref=e26]:
+            - combobox "搜索" [ref=e29]
+            - button "Search" [ref=e30] [cursor=pointer]
+        - generic [ref=e33]:
+          - button "通过语音搜索内容" [ref=e35] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e875]:
+        - button "设置" [ref=e880] [cursor=pointer]
+        - link "登录" [ref=e886] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dzh-CN%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540Joinladder&hl=zh-CN&ec=65620
+  - navigation [ref=e44]:
+    - generic [ref=e890]:
+      - link "首页" [ref=e892] [cursor=pointer]:
+        - /url: /
+      - link "Shorts" [ref=e898] [cursor=pointer]:
+        - /url: /shorts/
+      - link "订阅" [ref=e904] [cursor=pointer]:
+        - /url: /feed/subscriptions
+      - link "我" [ref=e910] [cursor=pointer]:
+        - /url: /feed/you
+  - generic [ref=e45]:
+    - main [ref=e46]:
+      - generic [ref=e53]:
+        - generic [ref=e70]:
+          - heading "Ladder | Strength Training Plans" [level=1] [ref=e72]
+          - generic [ref=e73]:
+            - group [ref=e74]:
+              - generic [ref=e75]: "@Joinladder"
+            - generic [aria-hidden] [ref=e76]: •
+            - group [ref=e77]:
+              - generic "6,940位订阅者" [ref=e78]: 6940位订阅者
+              - generic [aria-hidden] [ref=e79]: •
+              - generic [ref=e80]: 113 个视频
+          - generic [ref=e82] [cursor=pointer]:
+            - generic [ref=e83]: A strength-training plan from the world's best coaches, every single day.
+            - button "说明。A strength-training plan from the world's best coaches, ever…点按即可了解详情。" [ref=e84]:
+              - generic [ref=e85]: …更多
+          - generic [ref=e86]:
+            - link "ladder.fit/LadderStrengthTraining" [ref=e91] [cursor=pointer]:
+              - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IWUJFckpDUENpUm5zZktDaThjTmxIY3xBQnJ0NjluMGtkRHlGbFBNYzByMl9EX09OcU92RmRMVm9zTkZDa2U4cTFiRzZ5aE55YTUtUFJiZWR4ZGhDeTdCN0VsUXdKN0NZZE4tWGJ5WnE3S0ZWYkExejQyaDV2ejlWeTg0&q=https%3A%2F%2Fladder.fit%2FLadderStrengthTraining
+            - button "和另外 2 个链接" [ref=e96] [cursor=pointer]
+          - button "订阅" [ref=e100] [cursor=pointer]
+        - tablist [ref=e107]:
+          - tablist [ref=e113]:
+            - tab "首页" [selected] [ref=e114] [cursor=pointer]
+            - tab "视频" [ref=e116] [cursor=pointer]
+            - tab "Shorts" [ref=e118] [cursor=pointer]
+            - tab "播客" [ref=e120] [cursor=pointer]
+            - tab "播放列表" [ref=e122] [cursor=pointer]
+            - button "搜索" [ref=e127] [cursor=pointer]
+      - generic [ref=e135]:
+        - generic [ref=e138]:
+          - generic "YouTube 视频播放器" [ref=e920]:
+            - link "Hilary Duff Trains on Ladder | Hilary Duff Workout Plan" [ref=e925] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=qnT01T7B1oo
+            - button "更多" [ref=e927] [cursor=pointer]
+            - generic [ref=e929]:
+              - generic [ref=e930] [cursor=pointer]:
+                - slider "播放滑块" [ref=e931]
+                - generic:
+                  - generic:
+                    - generic:
+                      - slider "点击或滚动面板可进行精确跳转。"
+              - generic [ref=e940]:
+                - generic [ref=e941]:
+                  - button "暂停 (k)" [ref=e942] [cursor=pointer]
+                  - generic [ref=e943]:
+                    - button "取消静音 (m)" [ref=e945] [cursor=pointer]
+                    - slider "音量":
+                      - generic [ref=e946] [cursor=pointer]
+                  - button "0 分钟 0 秒/1 分钟 1 秒" [ref=e949] [cursor=pointer]: 0:00 / 1:01
+                - generic [ref=e951]:
+                  - button "展开" [ref=e952] [cursor=pointer]
+                  - button "设置" [ref=e953] [cursor=pointer]
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - heading "Hilary Duff Trains on Ladder | Hilary Duff Workout Plan 1分钟1秒钟" [level=3] [ref=e144]:
+                - link "Hilary Duff Trains on Ladder | Hilary Duff Workout Plan" [ref=e145] [cursor=pointer]:
+                  - /url: /watch?v=qnT01T7B1oo
+              - generic [ref=e148]:
+                - generic [ref=e149]: 10,323,232次观看
+                - generic [ref=e150]: •7个月前
+            - generic [ref=e151]:
+              - generic [ref=e153]:
+                - text: Hilary Duff's workout plan is strength training with the Ladder app. Having a plan on Ladder means Hilary is able to stay consistent in the gym, no matter what her busy schedule looks like. "For years I avoided the weight room and thought that lifting makes you bulky or overly muscular. When I shifted to strength training, and everything changed for me — how I feel, how I move, how I perform in every area of my life. Being able to carry my kids and give my best on stage, all while feeling confident in my body, is everything. I've never felt so confident and so strong, and that confidence makes all the difference." If you're looking for a weekly guided strength training plan from an expert coach, download the Ladder app. Take the quiz to find the perfect team for you 👉
+                - link "https://ladder.fit/3zc0ji0" [ref=e154] [cursor=pointer]:
+                  - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IYUhFWHVIZExONkxtcnE3cGhwbDJlbnxBQnJ0NjlrTVB2WEFSUzNLWnNtcmpJRV9GUVlUa0RsM3dfNnBwUWZUY0VBM1AwQ19IcVlPR3pTWjBzOXg0ZVJVWDJIdEtMUVptWWNsOThiSEp2TzRPVFZpbWNlSERROUlzWkdU&q=https%3A%2F%2Fladder.fit%2F3zc0ji0
+                - text: View the full Hilary Duff campaign here 👉
+                - link "https://www.joinladder.com/hilary" [ref=e155] [cursor=pointer]:
+                  - /url: https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWnNhREtkTnBzcU5PSHhxQnNsYXphRnxBQnJ0NjlrbVB0YmdCVWZNX2tKWVd0Uy0yRXRMZkJhczM3OHlpYk9XbVhtZWs5SWpJRnZyQUVDdlZNQ3RvbV8zVVN6S0hYTGNwQm1ReVg2NHhpT0JIMWQ2THcxblhQMXNJc3lY&q=https%3A%2F%2Fwww.joinladder.com%2Fhilary
+              - button [ref=e156] [cursor=pointer]:
+                - link "了解详情" [ref=e158]:
+                  - /url: /watch?v=qnT01T7B1oo
+        - generic [ref=e162]:
+          - generic [ref=e163]:
+            - heading [level=2] [ref=e165]:
+              - link "Strength Required" [ref=e168] [cursor=pointer]:
+                - /url: /playlist?list=PLCTYu-1EB72Q
+              - link "全部播放" [ref=e173] [cursor=pointer]:
+                - /url: /watch?v=O90XjMmFi9Y&list=PLCTYu-1EB72Q
+            - generic [ref=e177]: High performance doesn’t happen by accident. Strength Required is a show from Ladder about the physical, mental, and operational strength behind sustained high performance, in and out of the gym. Host Tom Digan, Ladder’s co-founder, sits down with athletes, artists, doctors, coaches, and people who’ve rebuilt themselves from scratch to find out what’s actually underneath the results. Ladder coaches join in, bringing real questions from the hundreds of thousands of Ladder members they coach. Training, nutrition, recovery, and the habits and systems that keep people going when nothing about life makes it easy. No hacks, no hype, no gurus. Just what works, and the people who did it. Every episode earns its time with something you can use this week. Strength isn’t just what you can lift. It’s what you can sustain.
+          - generic [ref=e182]:
+            - generic [ref=e184] [cursor=pointer]:
+              - link [aria-hidden] [ref=e185]:
+                - /url: /watch?v=O90XjMmFi9Y
+                - img [ref=e191]:
+                  - generic [aria-hidden] [ref=e192]: 1:16:15
+              - generic [ref=e194]:
+                - generic [ref=e195]:
+                  - heading [level=3] [ref=e196]:
+                    - 'link "Ilana Muhlstein: Why More Protein, Less Food & More Cardio Aren’t Always Better 1小时16分钟" [ref=e197]':
+                      - /url: /watch?v=O90XjMmFi9Y
+                      - text: "Ilana Muhlstein: Why More Protein, Less Food & More Cardio Aren’t Always Better"
+                  - generic [ref=e199]:
+                    - group [ref=e200]:
+                      - generic [ref=e201]: Ladder | Strength Training Plans
+                      - generic [ref=e202]: 和Nutrition Babe
+                    - group [ref=e203]:
+                      - generic "8,253次观看" [ref=e205]: "8253"
+                      - generic "5天前" [ref=e206]
+                - button "其他操作" [ref=e209]
+            - generic [ref=e214] [cursor=pointer]:
+              - link [aria-hidden] [ref=e215]:
+                - /url: /watch?v=gi9wIxp6--Q&pp=0gcJCagIAYcqIYzv
+                - img [ref=e221]:
+                  - generic [aria-hidden] [ref=e222]: 1:10:20
+              - generic [ref=e224]:
+                - generic [ref=e225]:
+                  - heading [level=3] [ref=e226]:
+                    - link "“Not Every Lift Is Worth the Damage” Sheamus former WWE Wrestler 1小时10分钟" [ref=e227]:
+                      - /url: /watch?v=gi9wIxp6--Q&pp=0gcJCagIAYcqIYzv
+                      - text: “Not Every Lift Is Worth the Damage” Sheamus former WWE Wrestler
+                  - generic [ref=e229]:
+                    - group [ref=e230]:
+                      - link "Ladder | Strength Training Plans" [ref=e233]:
+                        - /url: /@Joinladder
+                    - group [ref=e234]:
+                      - generic "2.9万次观看" [ref=e236]: 2.9万
+                      - generic "2周前" [ref=e237]
+                - button "其他操作" [ref=e240]
+            - generic [ref=e245] [cursor=pointer]:
+              - link [aria-hidden] [ref=e246]:
+                - /url: /watch?v=7rNGH6rMIK4
+                - img [ref=e252]:
+                  - generic [aria-hidden] [ref=e253]: 1:57:32
+              - generic [ref=e255]:
+                - generic [ref=e256]:
+                  - heading [level=3] [ref=e257]:
+                    - link "How Women Should Train Through Fertility, Pregnancy & Perimenopause with Dr. Natalie Crawford 1小时57分钟" [ref=e258]:
+                      - /url: /watch?v=7rNGH6rMIK4
+                      - text: How Women Should Train Through Fertility, Pregnancy & Perimenopause with Dr. Natalie Crawford
+                  - generic [ref=e260]:
+                    - group [ref=e261]:
+                      - generic [ref=e262]: Ladder | Strength Training Plans
+                      - generic [ref=e263]: 和Natalie Crawford, MD
+                      - generic "已验证" [ref=e264]
+                    - group [ref=e265]:
+                      - generic "5,218次观看" [ref=e267]: "5218"
+                      - generic "3周前" [ref=e268]
+                - button "其他操作" [ref=e271]
+            - generic [ref=e276] [cursor=pointer]:
+              - link [aria-hidden] [ref=e277]:
+                - /url: /watch?v=3cACMumHruc
+                - img [ref=e283]:
+                  - generic [aria-hidden] [ref=e284]: 1:40:58
+              - generic [ref=e286]:
+                - generic [ref=e287]:
+                  - heading [level=3] [ref=e288]:
+                    - 'link "Mat Fraser: What It Really Takes to Become the Fittest Man on Earth 1小时40分钟" [ref=e289]':
+                      - /url: /watch?v=3cACMumHruc
+                      - text: "Mat Fraser: What It Really Takes to Become the Fittest Man on Earth"
+                  - generic [ref=e291]:
+                    - group [ref=e292]:
+                      - generic [ref=e293]: Ladder | Strength Training Plans
+                      - generic [ref=e294]: 和Mat Fraser | HWPO
+                    - group [ref=e295]:
+                      - generic "6.1万次观看" [ref=e297]: 6.1万
+                      - generic "1个月前" [ref=e298]
+                - button "其他操作" [ref=e301]
+            - generic [ref=e306] [cursor=pointer]:
+              - link [aria-hidden] [ref=e307]:
+                - /url: /watch?v=9Wra_HK6wJc
+                - img [ref=e313]:
+                  - generic [aria-hidden] [ref=e314]: 1:31:38
+              - generic [ref=e316]:
+                - generic [ref=e317]:
+                  - heading [level=3] [ref=e318]:
+                    - link "Why Strength Training Matters More as You Age, with Dr. Gabrielle Lyon 1小时31分钟" [ref=e319]:
+                      - /url: /watch?v=9Wra_HK6wJc
+                      - text: Why Strength Training Matters More as You Age, with Dr. Gabrielle Lyon
+                  - generic [ref=e321]:
+                    - group [ref=e322]:
+                      - generic [ref=e323]: Ladder | Strength Training Plans
+                      - generic [ref=e324]: 和Dr. Gabrielle Lyon
+                      - generic "已验证" [ref=e325]
+                    - group [ref=e326]:
+                      - generic "5.9万次观看" [ref=e328]: 5.9万
+                      - generic "1个月前" [ref=e329]
+                - button "其他操作" [ref=e332]
+        - generic [ref=e339]:
+          - heading [level=2] [ref=e342]:
+            - link "Campaigns" [ref=e345] [cursor=pointer]:
+              - /url: /playlist?list=PLAEqWpl9y3oGQePI3CbOqu-g_RYeo0GGC
+            - link "全部播放" [ref=e350] [cursor=pointer]:
+              - /url: /watch?v=JwhDNJmq8E4&list=PLAEqWpl9y3oGQePI3CbOqu-g_RYeo0GGC
+          - generic [ref=e355]:
+            - generic [ref=e358]:
+              - generic [ref=e360] [cursor=pointer]:
+                - link [aria-hidden] [ref=e361]:
+                  - /url: /watch?v=JwhDNJmq8E4
+                  - img [ref=e367]:
+                    - generic [aria-hidden] [ref=e368]: 1:06
+                - generic [ref=e370]:
+                  - generic [ref=e371]:
+                    - heading [level=3] [ref=e372]:
+                      - link "Watch This When Motivation Runs Out | Winter Arc Film 1分钟6秒钟" [ref=e373]:
+                        - /url: /watch?v=JwhDNJmq8E4
+                        - text: Watch This When Motivation Runs Out | Winter Arc Film
+                    - generic [ref=e375]:
+                      - group [ref=e376]:
+                        - link "Ladder | Strength Training Plans" [ref=e379]:
+                          - /url: /@Joinladder
+                      - group [ref=e380]:
+                        - generic "633次观看" [ref=e382]: "633"
+                        - generic "1个月前" [ref=e383]
+                  - button "其他操作" [ref=e386]
+              - generic [ref=e391] [cursor=pointer]:
+                - link [aria-hidden] [ref=e392]:
+                  - /url: /watch?v=vQ6F2GN_0b4
+                  - img [ref=e398]:
+                    - generic [aria-hidden] [ref=e399]: 1:00
+                - generic [ref=e401]:
+                  - generic [ref=e402]:
+                    - heading [level=3] [ref=e403]:
+                      - link "MAX | 6- Week Strength Programming Series on Ladder 1分钟" [ref=e404]:
+                        - /url: /watch?v=vQ6F2GN_0b4
+                        - text: MAX | 6- Week Strength Programming Series on Ladder
+                    - generic [ref=e406]:
+                      - group [ref=e407]:
+                        - link "Ladder | Strength Training Plans" [ref=e410]:
+                          - /url: /@Joinladder
+                      - group [ref=e411]:
+                        - generic "930次观看" [ref=e413]: "930"
+                        - generic "3个月前" [ref=e414]
+                  - button "其他操作" [ref=e417]
+              - generic [ref=e422] [cursor=pointer]:
+                - link [aria-hidden] [ref=e423]:
+                  - /url: /watch?v=dtv6jhM1DcU
+                  - img [ref=e429]:
+                    - generic [aria-hidden] [ref=e430]: 0:31
+                - generic [ref=e432]:
+                  - generic [ref=e433]:
+                    - heading [level=3] [ref=e434]:
+                      - link "Reload | 6-Week Strength Programming Series on Ladder 31秒钟" [ref=e435]:
+                        - /url: /watch?v=dtv6jhM1DcU
+                        - text: Reload | 6-Week Strength Programming Series on Ladder
+                    - generic [ref=e437]:
+                      - group [ref=e438]:
+                        - link "Ladder | Strength Training Plans" [ref=e441]:
+                          - /url: /@Joinladder
+                      - group [ref=e442]:
+                        - generic "705次观看" [ref=e444]: "705"
+                        - generic "4个月前" [ref=e445]
+                  - button "其他操作" [ref=e448]
+              - generic [ref=e453] [cursor=pointer]:
+                - link [aria-hidden] [ref=e454]:
+                  - /url: /watch?v=4NQljEeahjA
+                  - img [ref=e460]:
+                    - generic [aria-hidden] [ref=e461]: 4:07
+                - generic [ref=e463]:
+                  - generic [ref=e464]:
+                    - heading [level=3] [ref=e465]:
+                      - link "Ladder Corporate Compliance Training with Hilary Duff | LiftBusters Enterprises 4分钟7秒钟" [ref=e466]:
+                        - /url: /watch?v=4NQljEeahjA
+                        - text: Ladder Corporate Compliance Training with Hilary Duff | LiftBusters Enterprises
+                    - generic [ref=e468]:
+                      - group [ref=e469]:
+                        - link "Ladder | Strength Training Plans" [ref=e472]:
+                          - /url: /@Joinladder
+                      - group [ref=e473]:
+                        - generic "354万次观看" [ref=e475]: 354万
+                        - generic "7个月前" [ref=e476]
+                  - button "其他操作" [ref=e479]
+              - generic [ref=e484] [cursor=pointer]:
+                - link [aria-hidden] [ref=e485]:
+                  - /url: /watch?v=qnT01T7B1oo
+                  - img [ref=e491]:
+                    - generic [aria-hidden] [ref=e492]: 1:01
+                - generic [ref=e494]:
+                  - generic [ref=e495]:
+                    - heading [level=3] [ref=e496]:
+                      - link "Hilary Duff Trains on Ladder | Hilary Duff Workout Plan 1分钟1秒钟" [ref=e497]:
+                        - /url: /watch?v=qnT01T7B1oo
+                        - text: Hilary Duff Trains on Ladder | Hilary Duff Workout Plan
+                    - generic [ref=e499]:
+                      - group [ref=e500]:
+                        - link "Ladder | Strength Training Plans" [ref=e503]:
+                          - /url: /@Joinladder
+                      - group [ref=e504]:
+                        - generic "1032万次观看" [ref=e506]: 1032万
+                        - generic "7个月前" [ref=e507]
+                  - button "其他操作" [ref=e510]
+              - generic [ref=e515] [cursor=pointer]:
+                - link [aria-hidden] [ref=e516]:
+                  - /url: /watch?v=26dk2TezuPc
+                  - img [ref=e522]:
+                    - generic [aria-hidden] [ref=e523]: 1:30
+                - generic [ref=e525]:
+                  - generic [ref=e526]:
+                    - heading [level=3] [ref=e527]:
+                      - link "Ladder Shred | 6-Week Strength Training Program on Ladder 1分钟30秒钟" [ref=e528]:
+                        - /url: /watch?v=26dk2TezuPc
+                        - text: Ladder Shred | 6-Week Strength Training Program on Ladder
+                    - generic [ref=e530]:
+                      - group [ref=e531]:
+                        - link "Ladder | Strength Training Plans" [ref=e534]:
+                          - /url: /@Joinladder
+                      - group [ref=e535]:
+                        - generic "1,383次观看" [ref=e537]: "1383"
+                        - generic "7个月前" [ref=e538]
+                  - button "其他操作" [ref=e541]
+            - button "下一页" [ref=e547] [cursor=pointer]
+        - generic [ref=e554]:
+          - heading [level=2] [ref=e557]:
+            - link "Ladder Vlog" [ref=e560] [cursor=pointer]:
+              - /url: /playlist?list=PLAEqWpl9y3oFIE6DUfn4FQJTyQRibEvyu
+            - link "全部播放" [ref=e565] [cursor=pointer]:
+              - /url: /watch?v=bsanMwowFX0&list=PLAEqWpl9y3oFIE6DUfn4FQJTyQRibEvyu
+          - generic [ref=e570]:
+            - generic [ref=e573]:
+              - generic [ref=e981] [cursor=pointer]:
+                - link [aria-hidden] [ref=e982]:
+                  - /url: /watch?v=bsanMwowFX0
+                  - img [ref=e988]:
+                    - generic [aria-hidden] [ref=e989]: 4:35
+                - generic [ref=e991]:
+                  - generic [ref=e992]:
+                    - heading [level=3] [ref=e993]:
+                      - link "The Making of Sustain | Ladder's 6-Week Strength Series 4分钟35秒钟" [ref=e994]:
+                        - /url: /watch?v=bsanMwowFX0
+                        - text: The Making of Sustain | Ladder's 6-Week Strength Series
+                    - generic [ref=e996]:
+                      - group [ref=e997]:
+                        - link "Ladder | Strength Training Plans" [ref=e1000]:
+                          - /url: /@Joinladder
+                      - group [ref=e1001]:
+                        - generic "1,225次观看" [ref=e1005]: "1225"
+                        - generic "1个月前" [ref=e1006]
+                  - button "其他操作" [ref=e1009]
+              - generic [ref=e1014] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1015]:
+                  - /url: /watch?v=xDu6SgDlXcQ
+                  - img [ref=e1021]:
+                    - generic [aria-hidden] [ref=e1022]: 9:09
+                - generic [ref=e1024]:
+                  - generic [ref=e1025]:
+                    - heading [level=3] [ref=e1026]:
+                      - link "The Making of Max | Ladder's 6-Week Strength Series 9分钟9秒钟" [ref=e1027]:
+                        - /url: /watch?v=xDu6SgDlXcQ
+                        - text: The Making of Max | Ladder's 6-Week Strength Series
+                    - generic [ref=e1029]:
+                      - group [ref=e1030]:
+                        - link "Ladder | Strength Training Plans" [ref=e1033]:
+                          - /url: /@Joinladder
+                      - group [ref=e1034]:
+                        - generic "1,651次观看" [ref=e1038]: "1651"
+                        - generic "3个月前" [ref=e1039]
+                  - button "其他操作" [ref=e1042]
+              - generic [ref=e1047] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1048]:
+                  - /url: /watch?v=fqGVLpwFn-Y
+                  - img [ref=e1054]:
+                    - generic [aria-hidden] [ref=e1055]: 2:54
+                - generic [ref=e1057]:
+                  - generic [ref=e1058]:
+                    - heading [level=3] [ref=e1059]:
+                      - link "The Making of Reload | Ladder Video Shoot BTS 2分钟54秒钟" [ref=e1060]:
+                        - /url: /watch?v=fqGVLpwFn-Y
+                        - text: The Making of Reload | Ladder Video Shoot BTS
+                    - generic [ref=e1062]:
+                      - group [ref=e1063]:
+                        - link "Ladder | Strength Training Plans" [ref=e1066]:
+                          - /url: /@Joinladder
+                      - group [ref=e1067]:
+                        - generic "273次观看" [ref=e1071]: "273"
+                        - generic "4个月前" [ref=e1072]
+                  - button "其他操作" [ref=e1075]
+              - generic [ref=e1080] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1081]:
+                  - /url: /watch?v=Vy4NqnnNHlA&pp=0gcJCagIAYcqIYzv
+                  - img [ref=e1087]:
+                    - generic [aria-hidden] [ref=e1088]: 5:23
+                - generic [ref=e1090]:
+                  - generic [ref=e1091]:
+                    - heading [level=3] [ref=e1092]:
+                      - link "Coach Kimmie's Favorite Mat Pilates Workout | Team Flourish on Ladder 5分钟23秒钟" [ref=e1093]:
+                        - /url: /watch?v=Vy4NqnnNHlA&pp=0gcJCagIAYcqIYzv
+                        - text: Coach Kimmie's Favorite Mat Pilates Workout | Team Flourish on Ladder
+                    - generic [ref=e1095]:
+                      - group [ref=e1096]:
+                        - link "Ladder | Strength Training Plans" [ref=e1099]:
+                          - /url: /@Joinladder
+                      - group [ref=e1100]:
+                        - generic "1,432次观看" [ref=e1104]: "1432"
+                        - generic "4个月前" [ref=e1105]
+                  - button "其他操作" [ref=e1108]
+              - generic [ref=e1113] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1114]:
+                  - /url: /watch?v=004ygIIhmxA
+                  - img [ref=e1120]:
+                    - generic [aria-hidden] [ref=e1121]: 3:47
+                - generic [ref=e1123]:
+                  - generic [ref=e1124]:
+                    - heading [level=3] [ref=e1125]:
+                      - link "Coach Stevie Griffin's Shredded Upper Body Workout | Team Ignite on Ladder 3分钟47秒钟" [ref=e1126]:
+                        - /url: /watch?v=004ygIIhmxA
+                        - text: Coach Stevie Griffin's Shredded Upper Body Workout | Team Ignite on Ladder
+                    - generic [ref=e1128]:
+                      - group [ref=e1129]:
+                        - link "Ladder | Strength Training Plans" [ref=e1132]:
+                          - /url: /@Joinladder
+                      - group [ref=e1133]:
+                        - generic "2,742次观看" [ref=e1137]: "2742"
+                        - generic "4个月前" [ref=e1138]
+                  - button "其他操作" [ref=e1141]
+              - generic [ref=e1146] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1147]:
+                  - /url: /watch?v=hFhrEYvdGks
+                  - img [ref=e1153]:
+                    - generic [aria-hidden] [ref=e1154]: 5:35
+                - generic [ref=e1156]:
+                  - generic [ref=e1157]:
+                    - heading [level=3] [ref=e1158]:
+                      - link "Coach Brady Ervin's Lean Physique Workout | Team Vantage on LADDER 5分钟35秒钟" [ref=e1159]:
+                        - /url: /watch?v=hFhrEYvdGks
+                        - text: Coach Brady Ervin's Lean Physique Workout | Team Vantage on LADDER
+                    - generic [ref=e1161]:
+                      - group [ref=e1162]:
+                        - link "Ladder | Strength Training Plans" [ref=e1165]:
+                          - /url: /@Joinladder
+                      - group [ref=e1166]:
+                        - generic "942次观看" [ref=e1170]: "942"
+                        - generic "4个月前" [ref=e1171]
+                  - button "其他操作" [ref=e1174]
+            - button "下一页" [ref=e1180] [cursor=pointer]
+        - generic [ref=e732]:
+          - heading [level=2] [ref=e735]:
+            - link "Ladder Versus" [ref=e738] [cursor=pointer]:
+              - /url: /playlist?list=PLAEqWpl9y3oHhrXxEJyp3kIa5yLnFbau4
+          - generic [ref=e741]:
+            - generic [ref=e744]:
+              - generic [ref=e1185]:
+                - link [aria-hidden] [ref=e1186] [cursor=pointer]:
+                  - /url: /shorts/gO4yCgRff0Q
+                - generic [ref=e1190] [cursor=pointer]:
+                  - generic [ref=e1191]:
+                    - heading [level=3] [ref=e1192]:
+                      - 'link "Peloton getting called out by Ladder for allegedly copying their app. #peloton #ladder #workout" [ref=e1193]':
+                        - /url: /shorts/gO4yCgRff0Q
+                    - generic [aria-hidden] [ref=e1194]: 1.5万次观看
+                  - button "其他操作" [ref=e1196]
+              - generic [ref=e1201] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1202]:
+                  - /url: /watch?v=-4BQWHhZ_DM&pp=0gcJCagIAYcqIYzv
+                  - img [ref=e1208]:
+                    - generic [aria-hidden] [ref=e1209]: 0:42
+                - generic [ref=e1211]:
+                  - generic [ref=e1212]:
+                    - heading [level=3] [ref=e1213]:
+                      - link "Ladder Versus – Sore 42秒钟" [ref=e1214]:
+                        - /url: /watch?v=-4BQWHhZ_DM&pp=0gcJCagIAYcqIYzv
+                        - text: Ladder Versus – Sore
+                    - group [ref=e1217]:
+                      - generic "2,339次观看" [ref=e1221]: "2339"
+                      - generic "2年前" [ref=e1222]
+                  - button "其他操作" [ref=e1225]
+              - generic [ref=e1230] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1231]:
+                  - /url: /watch?v=ttdVPHSIIOc
+                  - img [ref=e1237]:
+                    - generic [aria-hidden] [ref=e1238]: 0:30
+                - generic [ref=e1240]:
+                  - generic [ref=e1241]:
+                    - heading [level=3] [ref=e1242]:
+                      - link "Ladder Versus — Muscles 30秒钟" [ref=e1243]:
+                        - /url: /watch?v=ttdVPHSIIOc
+                        - text: Ladder Versus — Muscles
+                    - group [ref=e1246]:
+                      - generic "1,893次观看" [ref=e1250]: "1893"
+                      - generic "2年前" [ref=e1251]
+                  - button "其他操作" [ref=e1254]
+              - generic [ref=e1259] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1260]:
+                  - /url: /watch?v=WLIk36j9By4
+                  - img [ref=e1266]:
+                    - generic [aria-hidden] [ref=e1267]: 0:40
+                - generic [ref=e1269]:
+                  - generic [ref=e1270]:
+                    - heading [level=3] [ref=e1271]:
+                      - link "Ladder Versus – Woo Woo 40秒钟" [ref=e1272]:
+                        - /url: /watch?v=WLIk36j9By4
+                        - text: Ladder Versus – Woo Woo
+                    - group [ref=e1275]:
+                      - generic "1,591次观看" [ref=e1279]: "1591"
+                      - generic "2年前" [ref=e1280]
+                  - button "其他操作" [ref=e1283]
+              - generic [ref=e1288] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1289]:
+                  - /url: /watch?v=priE3ZkSnQc
+                  - img [ref=e1295]:
+                    - generic [aria-hidden] [ref=e1296]: 0:41
+                - generic [ref=e1298]:
+                  - generic [ref=e1299]:
+                    - heading [level=3] [ref=e1300]:
+                      - link "Ladder Versus — Brat 41秒钟" [ref=e1301]:
+                        - /url: /watch?v=priE3ZkSnQc
+                        - text: Ladder Versus — Brat
+                    - group [ref=e1304]:
+                      - generic "2,317次观看" [ref=e1308]: "2317"
+                      - generic "2年前" [ref=e1309]
+                  - button "其他操作" [ref=e1312]
+              - generic [ref=e1317] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1318]:
+                  - /url: /watch?v=teZiA_asDmo&pp=0gcJCagIAYcqIYzv
+                  - img [ref=e1324]:
+                    - generic [aria-hidden] [ref=e1325]: 0:54
+                - generic [ref=e1327]:
+                  - generic [ref=e1328]:
+                    - heading [level=3] [ref=e1329]:
+                      - link "Ladder Versus — Certified 54秒钟" [ref=e1330]:
+                        - /url: /watch?v=teZiA_asDmo&pp=0gcJCagIAYcqIYzv
+                        - text: Ladder Versus — Certified
+                    - group [ref=e1333]:
+                      - generic "1,770次观看" [ref=e1337]: "1770"
+                      - generic "2年前" [ref=e1338]
+                  - button "其他操作" [ref=e1341]
+              - generic [ref=e1346] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1347]:
+                  - /url: /watch?v=tBZk-oFH850
+                  - img [ref=e1353]:
+                    - generic [aria-hidden] [ref=e1354]: 0:39
+                - generic [ref=e1356]:
+                  - generic [ref=e1357]:
+                    - heading [level=3] [ref=e1358]:
+                      - link "Ladder Versus - Copycat 39秒钟" [ref=e1359]:
+                        - /url: /watch?v=tBZk-oFH850
+                        - text: Ladder Versus - Copycat
+                    - group [ref=e1362]:
+                      - generic "4,748次观看" [ref=e1366]: "4748"
+                      - generic "2年前" [ref=e1367]
+                  - button "其他操作" [ref=e1370]
+            - button "下一页" [ref=e1376] [cursor=pointer]
+        - generic [ref=e1383]:
+          - heading [level=2] [ref=e1386]:
+            - link "Ladder Members" [ref=e1389] [cursor=pointer]:
+              - /url: /playlist?list=PLAEqWpl9y3oGFY2Mps-tKsoc91R5rbxz2
+            - link "全部播放" [ref=e1394] [cursor=pointer]:
+              - /url: /watch?v=0Ov7Rndi3zk&list=PLAEqWpl9y3oGFY2Mps-tKsoc91R5rbxz2
+          - generic [ref=e1399]:
+            - generic [ref=e1402]:
+              - generic [ref=e1404] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1405]:
+                  - /url: /watch?v=0Ov7Rndi3zk
+                  - img [ref=e1411]:
+                    - generic [aria-hidden] [ref=e1412]: 2:06
+                - generic [ref=e1414]:
+                  - generic [ref=e1415]:
+                    - heading [level=3] [ref=e1416]:
+                      - link "The Process Is The Point — A Ladder Film 2分钟6秒钟" [ref=e1417]:
+                        - /url: /watch?v=0Ov7Rndi3zk
+                        - text: The Process Is The Point — A Ladder Film
+                    - generic [ref=e1419]:
+                      - group [ref=e1420]:
+                        - link "Ladder | Strength Training Plans" [ref=e1423]:
+                          - /url: /@Joinladder
+                      - group [ref=e1424]:
+                        - generic "1,896次观看" [ref=e1428]: "1896"
+                        - generic "2年前" [ref=e1429]
+                  - button "其他操作" [ref=e1432]
+              - generic [ref=e1437] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1438]:
+                  - /url: /watch?v=cNLdkXGQNKM
+                  - img [ref=e1444]:
+                    - generic [aria-hidden] [ref=e1445]: 1:06
+                - generic [ref=e1447]:
+                  - generic [ref=e1448]:
+                    - heading [level=3] [ref=e1449]:
+                      - link "Alyssa C — Ladder Member Feature 1分钟6秒钟" [ref=e1450]:
+                        - /url: /watch?v=cNLdkXGQNKM
+                        - text: Alyssa C — Ladder Member Feature
+                    - generic [ref=e1452]:
+                      - group [ref=e1453]:
+                        - link "Ladder | Strength Training Plans" [ref=e1456]:
+                          - /url: /@Joinladder
+                      - group [ref=e1457]:
+                        - generic "414次观看" [ref=e1461]: "414"
+                        - generic "2年前" [ref=e1462]
+                  - button "其他操作" [ref=e1465]
+              - generic [ref=e1470] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1471]:
+                  - /url: /watch?v=r0pT9j0z5Ag
+                  - img [ref=e1477]:
+                    - generic [aria-hidden] [ref=e1478]: 1:47
+                - generic [ref=e1480]:
+                  - generic [ref=e1481]:
+                    - heading [level=3] [ref=e1482]:
+                      - link "Corey L - Ladder Member Feature 1分钟47秒钟" [ref=e1483]:
+                        - /url: /watch?v=r0pT9j0z5Ag
+                        - text: Corey L - Ladder Member Feature
+                    - generic [ref=e1485]:
+                      - group [ref=e1486]:
+                        - link "Ladder | Strength Training Plans" [ref=e1489]:
+                          - /url: /@Joinladder
+                      - group [ref=e1490]:
+                        - generic "299次观看" [ref=e1494]: "299"
+                        - generic "2年前" [ref=e1495]
+                  - button "其他操作" [ref=e1498]
+              - generic [ref=e1503] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1504]:
+                  - /url: /watch?v=g_fWXDdcCYA
+                  - img [ref=e1510]:
+                    - generic [aria-hidden] [ref=e1511]: 1:28
+                - generic [ref=e1513]:
+                  - generic [ref=e1514]:
+                    - heading [level=3] [ref=e1515]:
+                      - link "Michael L — Ladder Member Feature 1分钟28秒钟" [ref=e1516]:
+                        - /url: /watch?v=g_fWXDdcCYA
+                        - text: Michael L — Ladder Member Feature
+                    - generic [ref=e1518]:
+                      - group [ref=e1519]:
+                        - link "Ladder | Strength Training Plans" [ref=e1522]:
+                          - /url: /@Joinladder
+                      - group [ref=e1523]:
+                        - generic "277次观看" [ref=e1527]: "277"
+                        - generic "2年前" [ref=e1528]
+                  - button "其他操作" [ref=e1531]
+              - generic [ref=e1536] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1537]:
+                  - /url: /watch?v=xqpBT6XNPVo&pp=0gcJCagIAYcqIYzv
+                  - img [ref=e1543]:
+                    - generic [aria-hidden] [ref=e1544]: 1:26
+                - generic [ref=e1546]:
+                  - generic [ref=e1547]:
+                    - heading [level=3] [ref=e1548]:
+                      - link "Lucina M - Ladder Member Feature 1分钟26秒钟" [ref=e1549]:
+                        - /url: /watch?v=xqpBT6XNPVo&pp=0gcJCagIAYcqIYzv
+                        - text: Lucina M - Ladder Member Feature
+                    - generic [ref=e1551]:
+                      - group [ref=e1552]:
+                        - link "Ladder | Strength Training Plans" [ref=e1555]:
+                          - /url: /@Joinladder
+                      - group [ref=e1556]:
+                        - generic "217次观看" [ref=e1560]: "217"
+                        - generic "2年前" [ref=e1561]
+                  - button "其他操作" [ref=e1564]
+              - generic [ref=e1569] [cursor=pointer]:
+                - link [aria-hidden] [ref=e1570]:
+                  - /url: /watch?v=gvuW_Wle85Q
+                  - img [ref=e1576]:
+                    - generic [aria-hidden] [ref=e1577]: 1:26
+                - generic [ref=e1579]:
+                  - generic [ref=e1580]:
+                    - heading [level=3] [ref=e1581]:
+                      - link "Lauren H - Ladder Member Feature 1分钟26秒钟" [ref=e1582]:
+                        - /url: /watch?v=gvuW_Wle85Q
+                        - text: Lauren H - Ladder Member Feature
+                    - generic [ref=e1584]:
+                      - group [ref=e1585]:
+                        - link "Ladder | Strength Training Plans" [ref=e1588]:
+                          - /url: /@Joinladder
+                      - group [ref=e1589]:
+                        - generic "222次观看" [ref=e1593]: "222"
+                        - generic "2年前" [ref=e1594]
+                  - button "其他操作" [ref=e1597]
+            - button "下一页" [ref=e1603] [cursor=pointer]
+        - generic [ref=e1610]:
+          - heading "联合创作的视频 全部播放" [level=2] [ref=e1613]:
+            - generic [ref=e1614]: 联合创作的视频
+            - link "全部播放" [ref=e1619] [cursor=pointer]:
+              - /url: /watch_videos?video_ids=O90XjMmFi9Y%2C7rNGH6rMIK4%2C3cACMumHruc%2C9Wra_HK6wJc%2CEqTg5ZjP9Yg&title=%E8%81%94%E5%90%88%E5%88%9B%E4%BD%9C%E7%9A%84%E8%A7%86%E9%A2%91
+          - generic [ref=e1627]:
+            - generic [ref=e1629] [cursor=pointer]:
+              - link [aria-hidden] [ref=e1630]:
+                - /url: /watch?v=O90XjMmFi9Y
+                - img [ref=e1636]:
+                  - generic [aria-hidden] [ref=e1637]: 1:16:15
+              - generic [ref=e1639]:
+                - generic [ref=e1640]:
+                  - heading [level=3] [ref=e1641]:
+                    - 'link "Ilana Muhlstein: Why More Protein, Less Food & More Cardio Aren’t Always Better 1小时16分钟" [ref=e1642]':
+                      - /url: /watch?v=O90XjMmFi9Y
+                      - text: "Ilana Muhlstein: Why More Protein, Less Food & More Cardio Aren’t Always Better"
+                  - generic [ref=e1644]:
+                    - group [ref=e1645]:
+                      - generic [ref=e1646]: Ladder | Strength Training Plans
+                      - generic [ref=e1647]: 和Nutrition Babe
+                    - group [ref=e1648]:
+                      - generic "8,253次观看" [ref=e1652]: "8253"
+                      - generic "5天前" [ref=e1653]
+                - button "其他操作" [ref=e1656]
+            - generic [ref=e1661] [cursor=pointer]:
+              - link [aria-hidden] [ref=e1662]:
+                - /url: /watch?v=7rNGH6rMIK4
+                - img [ref=e1668]:
+                  - generic [aria-hidden] [ref=e1669]: 1:57:32
+              - generic [ref=e1671]:
+                - generic [ref=e1672]:
+                  - heading [level=3] [ref=e1673]:
+                    - link "How Women Should Train Through Fertility, Pregnancy & Perimenopause with Dr. Natalie Crawford 1小时57分钟" [ref=e1674]:
+                      - /url: /watch?v=7rNGH6rMIK4
+                      - text: How Women Should Train Through Fertility, Pregnancy & Perimenopause with Dr. Natalie Crawford
+                  - generic [ref=e1676]:
+                    - group [ref=e1677]:
+                      - generic [ref=e1678]: Ladder | Strength Training Plans
+                      - generic [ref=e1679]: 和Natalie Crawford, MD
+                      - generic "已验证" [ref=e1680]
+                    - group [ref=e1683]:
+                      - generic "5,218次观看" [ref=e1687]: "5218"
+                      - generic "3周前" [ref=e1688]
+                - button "其他操作" [ref=e1691]
+            - generic [ref=e1696] [cursor=pointer]:
+              - link [aria-hidden] [ref=e1697]:
+                - /url: /watch?v=3cACMumHruc
+                - img [ref=e1703]:
+                  - generic [aria-hidden] [ref=e1704]: 1:40:58
+              - generic [ref=e1706]:
+                - generic [ref=e1707]:
+                  - heading [level=3] [ref=e1708]:
+                    - 'link "Mat Fraser: What It Really Takes to Become the Fittest Man on Earth 1小时40分钟" [ref=e1709]':
+                      - /url: /watch?v=3cACMumHruc
+                      - text: "Mat Fraser: What It Really Takes to Become the Fittest Man on Earth"
+                  - generic [ref=e1711]:
+                    - group [ref=e1712]:
+                      - generic [ref=e1713]: Ladder | Strength Training Plans
+                      - generic [ref=e1714]: 和Mat Fraser | HWPO
+                    - group [ref=e1715]:
+                      - generic "6.1万次观看" [ref=e1719]: 6.1万
+                      - generic "1个月前" [ref=e1720]
+                - button "其他操作" [ref=e1723]
+            - generic [ref=e1728] [cursor=pointer]:
+              - link [aria-hidden] [ref=e1729]:
+                - /url: /watch?v=9Wra_HK6wJc
+                - img [ref=e1735]:
+                  - generic [aria-hidden] [ref=e1736]: 1:31:38
+              - generic [ref=e1738]:
+                - generic [ref=e1739]:
+                  - heading [level=3] [ref=e1740]:
+                    - link "Why Strength Training Matters More as You Age, with Dr. Gabrielle Lyon 1小时31分钟" [ref=e1741]:
+                      - /url: /watch?v=9Wra_HK6wJc
+                      - text: Why Strength Training Matters More as You Age, with Dr. Gabrielle Lyon
+                  - generic [ref=e1743]:
+                    - group [ref=e1744]:
+                      - generic [ref=e1745]: Ladder | Strength Training Plans
+                      - generic [ref=e1746]: 和Dr. Gabrielle Lyon
+                      - generic "已验证" [ref=e1747]
+                    - group [ref=e1750]:
+                      - generic "5.9万次观看" [ref=e1754]: 5.9万
+                      - generic "1个月前" [ref=e1755]
+                - button "其他操作" [ref=e1758]
+            - generic [ref=e1763] [cursor=pointer]:
+              - link [aria-hidden] [ref=e1764]:
+                - /url: /watch?v=EqTg5ZjP9Yg
+                - img [ref=e1770]:
+                  - generic [aria-hidden] [ref=e1771]: 27:20
+              - generic [ref=e1773]:
+                - generic [ref=e1774]:
+                  - heading [level=3] [ref=e1775]:
+                    - link "A DAY ON SET WITH *HILARY DUFF* AND LADDER | movement directing my first shoot 27分钟" [ref=e1776]:
+                      - /url: /watch?v=EqTg5ZjP9Yg
+                      - text: A DAY ON SET WITH *HILARY DUFF* AND LADDER | movement directing my first shoot
+                  - generic [ref=e1778]:
+                    - group [ref=e1779]:
+                      - generic [ref=e1780]: Kelly Matthews
+                      - generic [ref=e1781]: 和Ladder | Strength Training Plans
+                    - group [ref=e1782]:
+                      - generic "17万次观看" [ref=e1786]: 17万
+                      - generic "7个月前" [ref=e1787]
+                - button "其他操作" [ref=e1790]
+    - text: •
+```
+### Events
+- New console entries: ../../../../private/tmp/fitbod-research-20261207/.playwright-cli/console-2026-12-07T09-49-57-791Z.log#L4-L5

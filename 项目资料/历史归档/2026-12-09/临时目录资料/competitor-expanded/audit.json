@@ -1,0 +1,66 @@
+[
+  {
+    "brand": "Fitbod",
+    "section": "videos",
+    "count": 3,
+    "scroll_rounds": 3,
+    "no_new_links_rounds": 3,
+    "url": "https://www.youtube.com/@fitbodapp/videos"
+  },
+  {
+    "brand": "Fitbod",
+    "section": "shorts",
+    "count": 10,
+    "scroll_rounds": 3,
+    "no_new_links_rounds": 3,
+    "url": "https://www.youtube.com/@fitbodapp/shorts"
+  },
+  {
+    "brand": "Hevy",
+    "section": "videos",
+    "count": 48,
+    "scroll_rounds": 6,
+    "no_new_links_rounds": 3,
+    "url": "https://www.youtube.com/@hevyapp/videos"
+  },
+  {
+    "brand": "Hevy",
+    "section": "shorts",
+    "count": 45,
+    "scroll_rounds": 3,
+    "no_new_links_rounds": 3,
+    "url": "https://www.youtube.com/@hevyapp/shorts"
+  },
+  {
+    "brand": "LADDER",
+    "section": "videos",
+    "count": 51,
+    "scroll_rounds": 4,
+    "no_new_links_rounds": 3,
+    "url": "https://www.youtube.com/@Joinladder/videos"
+  },
+  {
+    "brand": "LADDER",
+    "section": "shorts",
+    "count": 62,
+    "scroll_rounds": 4,
+    "no_new_links_rounds": 3,
+    "url": "https://www.youtube.com/@Joinladder/shorts"
+  },
+  {
+    "brand": "Boostcamp",
+    "section": "videos",
+    "count": 33,
+    "scroll_rounds": 4,
+    "no_new_links_rounds": 3,
+    "url": "https://www.youtube.com/@TrainWithBoostcamp/videos"
+  },
+  {
+    "brand": "Boostcamp",
+    "section": "shorts",
+    "count": 309,
+    "scroll_rounds": 9,
+    "no_new_links_rounds": 3,
+    "url": "https://www.youtube.com/@TrainWithBoostcamp/shorts"
+  }
+]

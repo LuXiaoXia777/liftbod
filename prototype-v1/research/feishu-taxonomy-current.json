@@ -1,0 +1,6991 @@
+{
+  "url": "https://my.feishu.cn/wiki/WC27wFaSuisoL6kPhqYc8rGpnFd",
+  "tableId": "tblYjDIU0VRNeF3k",
+  "revision": 22,
+  "regions": [
+    "胸",
+    "背",
+    "肩",
+    "手臂",
+    "核心",
+    "臀",
+    "腿"
+  ],
+  "rows": [
+    {
+      "原库动作 ID": "Dumbbell Incline Bench Press",
+      "动作名称": "上斜哑铃卧推",
+      "英文原名": "Dumbbell Incline Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YosKR"
+    },
+    {
+      "原库动作 ID": "Dumbbell Bench Press",
+      "动作名称": "哑铃平板卧推",
+      "英文原名": "Dumbbell Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yr1jW"
+    },
+    {
+      "原库动作 ID": "Dumbbell Romanian Deadlift",
+      "动作名称": "哑铃罗马尼亚硬拉",
+      "英文原名": "Dumbbell Romanian Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YrFnO"
+    },
+    {
+      "原库动作 ID": "Dumbbell Bulgarian Split Squat",
+      "动作名称": "哑铃保加利亚分腿蹲",
+      "英文原名": "Dumbbell Bulgarian Split Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yp3C6"
+    },
+    {
+      "原库动作 ID": "Dumbbell Walking Lunge",
+      "动作名称": "哑铃行走弓步蹲",
+      "英文原名": "Dumbbell Walking Lunge",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yt3GZ"
+    },
+    {
+      "原库动作 ID": "Dumbbell Hammer Curl",
+      "动作名称": "哑铃锤式弯举",
+      "英文原名": "Dumbbell Hammer Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuZvs"
+    },
+    {
+      "原库动作 ID": "Dumbbell Fly",
+      "动作名称": "平板哑铃飞鸟",
+      "英文原名": "Dumbbell Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ytxez"
+    },
+    {
+      "原库动作 ID": "Dumbbell Goblet Squat",
+      "动作名称": "哑铃杯式深蹲",
+      "英文原名": "Dumbbell Goblet Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yv8gj"
+    },
+    {
+      "原库动作 ID": "Dumbbell Incline Curl",
+      "动作名称": "上斜哑铃弯举",
+      "英文原名": "Dumbbell Incline Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvRIr"
+    },
+    {
+      "原库动作 ID": "Dumbbell Lying Triceps Extension",
+      "动作名称": "哑铃仰卧臂屈伸",
+      "英文原名": "Dumbbell Lying Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvmWF"
+    },
+    {
+      "原库动作 ID": "Dumbbell Seated Shoulder Press",
+      "动作名称": "坐姿哑铃肩推",
+      "英文原名": "Dumbbell Seated Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YriB5"
+    },
+    {
+      "原库动作 ID": "Dumbbell Standing Lateral Raise",
+      "动作名称": "站姿哑铃侧平举",
+      "英文原名": "Dumbbell Standing Lateral Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌中束"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YurTc"
+    },
+    {
+      "原库动作 ID": "Dumbbell One Arm Bent over Row",
+      "动作名称": "单臂俯身哑铃划船",
+      "英文原名": "Dumbbell One Arm Bent over Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuTAQ"
+    },
+    {
+      "原库动作 ID": "Dumbbell Decline Bench Press",
+      "动作名称": "下斜哑铃卧推",
+      "英文原名": "Dumbbell Decline Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yvk9Q"
+    },
+    {
+      "原库动作 ID": "Dumbbell Bent over Row",
+      "动作名称": "俯身哑铃划船",
+      "英文原名": "Dumbbell Bent over Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtMON"
+    },
+    {
+      "原库动作 ID": "Dumbbell Hip Thrust",
+      "动作名称": "哑铃臀推",
+      "英文原名": "Dumbbell Hip Thrust",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsnAx"
+    },
+    {
+      "原库动作 ID": "Dumbbell Split Squat",
+      "动作名称": "哑铃分腿蹲",
+      "英文原名": "Dumbbell Split Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YroJi"
+    },
+    {
+      "原库动作 ID": "Dumbbell Standing Calf Raise",
+      "动作名称": "站姿哑铃提踵",
+      "英文原名": "Dumbbell Standing Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsaSy"
+    },
+    {
+      "原库动作 ID": "Dumbbell Biceps Curl",
+      "动作名称": "哑铃弯举",
+      "英文原名": "Dumbbell Biceps Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yshch"
+    },
+    {
+      "原库动作 ID": "Dumbbell Arnold Press",
+      "动作名称": "哑铃阿诺德推举",
+      "英文原名": "Dumbbell Arnold Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvfTe"
+    },
+    {
+      "原库动作 ID": "Dumbbell Front Raise",
+      "动作名称": "哑铃前平举",
+      "英文原名": "Dumbbell Front Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yv3Y6"
+    },
+    {
+      "原库动作 ID": "Dumbbell Lunge",
+      "动作名称": "哑铃弓步蹲",
+      "英文原名": "Dumbbell Lunge",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvSKf"
+    },
+    {
+      "原库动作 ID": "Dumbbell Preacher Curl",
+      "动作名称": "哑铃牧师凳弯举",
+      "英文原名": "Dumbbell Preacher Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yu831"
+    },
+    {
+      "原库动作 ID": "Dumbbell Pullover",
+      "动作名称": "哑铃仰卧上拉",
+      "英文原名": "Dumbbell Pullover",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yuvzc"
+    },
+    {
+      "原库动作 ID": "Dumbbell Side Bend",
+      "动作名称": "哑铃体侧屈",
+      "英文原名": "Dumbbell Side Bend",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YusCw"
+    },
+    {
+      "原库动作 ID": "Dumbbell Squat",
+      "动作名称": "哑铃深蹲",
+      "英文原名": "Dumbbell Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuJlr"
+    },
+    {
+      "原库动作 ID": "Dumbbell Step-up",
+      "动作名称": "哑铃登台阶",
+      "英文原名": "Dumbbell Step-up",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yrm72"
+    },
+    {
+      "原库动作 ID": "Dumbbell Upright Row",
+      "动作名称": "哑铃直立划船",
+      "英文原名": "Dumbbell Upright Row",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YrlHm"
+    },
+    {
+      "原库动作 ID": "Dumbbell Overhead Lunge",
+      "动作名称": "哑铃过顶弓步蹲",
+      "英文原名": "Dumbbell Overhead Lunge",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuHzy"
+    },
+    {
+      "原库动作 ID": "Dumbbell Sumo Squat",
+      "动作名称": "哑铃相扑深蹲",
+      "英文原名": "Dumbbell Sumo Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuBnf"
+    },
+    {
+      "原库动作 ID": "Dumbbell Deadlift",
+      "动作名称": "哑铃硬拉",
+      "英文原名": "Dumbbell Deadlift",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuXpQ"
+    },
+    {
+      "原库动作 ID": "Dumbbell Seated Lateral Raise",
+      "动作名称": "坐姿哑铃侧平举",
+      "英文原名": "Dumbbell Seated Lateral Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsSCV"
+    },
+    {
+      "原库动作 ID": "Dumbbell Standing Single Leg Calf Raise",
+      "动作名称": "站姿哑铃单腿提踵",
+      "英文原名": "Dumbbell Standing Single Leg Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuyFR"
+    },
+    {
+      "原库动作 ID": "Dumbbell Glute Bridge",
+      "动作名称": "哑铃臀桥",
+      "英文原名": "Dumbbell Glute Bridge",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ytcft"
+    },
+    {
+      "原库动作 ID": "Dumbbell Seated Calf Raise",
+      "动作名称": "坐姿哑铃提踵",
+      "英文原名": "Dumbbell Seated Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ysz8G"
+    },
+    {
+      "原库动作 ID": "Dumbbell Renegade Row",
+      "动作名称": "俯撑哑铃划船",
+      "英文原名": "Dumbbell Renegade Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtpUl"
+    },
+    {
+      "原库动作 ID": "Dumbbell Zottman Curl",
+      "动作名称": "哑铃佐特曼弯举",
+      "英文原名": "Dumbbell Zottman Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsaOA"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Leg Hip Thrust",
+      "动作名称": "哑铃单腿臀推",
+      "英文原名": "Dumbbell Single Leg Hip Thrust",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtyI2"
+    },
+    {
+      "原库动作 ID": "Dumbbell Decline Fly",
+      "动作名称": "下斜哑铃飞鸟",
+      "英文原名": "Dumbbell Decline Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yv5vT"
+    },
+    {
+      "原库动作 ID": "Dumbbell Incline Fly",
+      "动作名称": "上斜哑铃飞鸟",
+      "英文原名": "Dumbbell Incline Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yv2tt"
+    },
+    {
+      "原库动作 ID": "Dumbbell Incline Row",
+      "动作名称": "胸托哑铃划船",
+      "英文原名": "Dumbbell Incline Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yvibl"
+    },
+    {
+      "原库动作 ID": "Dumbbell Rear Delt Raise",
+      "动作名称": "哑铃后束平举",
+      "英文原名": "Dumbbell Rear Delt Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌后束"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsaKq"
+    },
+    {
+      "原库动作 ID": "Dumbbell Seated Curl",
+      "动作名称": "坐姿哑铃弯举",
+      "英文原名": "Dumbbell Seated Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ys1TF"
+    },
+    {
+      "原库动作 ID": "Dumbbell One Arm Triceps Extension",
+      "动作名称": "哑铃单臂臂屈伸",
+      "英文原名": "Dumbbell One Arm Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ys1bd"
+    },
+    {
+      "原库动作 ID": "Dumbbell Reverse Wrist Curl",
+      "动作名称": "哑铃反向腕弯举",
+      "英文原名": "Dumbbell Reverse Wrist Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "前臂肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuS6D"
+    },
+    {
+      "原库动作 ID": "Dumbbell Romanian Deadlift to Bent Over Row",
+      "动作名称": "哑铃罗马尼亚硬拉接俯身划船",
+      "英文原名": "Dumbbell Romanian Deadlift to Bent Over Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsFvL"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Arm Overhead Lunge",
+      "动作名称": "单臂哑铃过顶弓步蹲",
+      "英文原名": "Dumbbell Single Arm Overhead Lunge",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yuu2G"
+    },
+    {
+      "原库动作 ID": "Single Arm Overhead Dumbbell Squat",
+      "动作名称": "单臂哑铃过顶深蹲",
+      "英文原名": "Single Arm Overhead Dumbbell Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtJNT"
+    },
+    {
+      "原库动作 ID": "Dumbbell Clean",
+      "动作名称": "哑铃翻举",
+      "英文原名": "Dumbbell Clean",
+      "训练部位": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuAQ6"
+    },
+    {
+      "原库动作 ID": "Dumbbell Drag Curl",
+      "动作名称": "哑铃拖曳式弯举",
+      "英文原名": "Dumbbell Drag Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtsA9"
+    },
+    {
+      "原库动作 ID": "Dumbbell Good Morning",
+      "动作名称": "哑铃早安式",
+      "英文原名": "Dumbbell Good Morning",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "竖脊肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ysncf"
+    },
+    {
+      "原库动作 ID": "Dumbbell Hang Power Clean",
+      "动作名称": "悬垂哑铃高翻",
+      "英文原名": "Dumbbell Hang Power Clean",
+      "训练部位": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YspGC"
+    },
+    {
+      "原库动作 ID": "Dumbbell Push Press",
+      "动作名称": "哑铃借力推举",
+      "英文原名": "Dumbbell Push Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuZR8"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Power Clean",
+      "动作名称": "单臂哑铃高翻",
+      "英文原名": "Dumbbell Single Power Clean",
+      "训练部位": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yv27x"
+    },
+    {
+      "原库动作 ID": "Dumbbell Incline Triceps Extension",
+      "动作名称": "上斜哑铃臂屈伸",
+      "英文原名": "Dumbbell Incline Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YusEL"
+    },
+    {
+      "原库动作 ID": "Dumbbell One Arm Lateral Raise",
+      "动作名称": "哑铃单臂侧平举",
+      "英文原名": "Dumbbell One Arm Lateral Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌中束"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtU0u"
+    },
+    {
+      "原库动作 ID": "Dumbbell One Arm Shoulder Press",
+      "动作名称": "哑铃单臂肩推",
+      "英文原名": "Dumbbell One Arm Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ys6no"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Leg Calf Raise",
+      "动作名称": "哑铃单腿提踵",
+      "英文原名": "Dumbbell Single Leg Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvNZn"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Leg Deadlift",
+      "动作名称": "哑铃单腿硬拉",
+      "英文原名": "Dumbbell Single Leg Deadlift",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yshoe"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Leg Glute Bridge",
+      "动作名称": "哑铃单腿臀桥",
+      "英文原名": "Dumbbell Single Leg Glute Bridge",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsvGL"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Power Clean and Jerk",
+      "动作名称": "单臂哑铃高翻挺举",
+      "英文原名": "Dumbbell Single Power Clean and Jerk",
+      "训练部位": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuTHH"
+    },
+    {
+      "原库动作 ID": "Dumbbell Alternate Shoulder Press",
+      "动作名称": "哑铃交替肩推",
+      "英文原名": "Dumbbell Alternate Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtwvZ"
+    },
+    {
+      "原库动作 ID": "Dumbbell Cross Body Hammer Curl",
+      "动作名称": "哑铃交叉锤式弯举",
+      "英文原名": "Dumbbell Cross Body Hammer Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YrxEc"
+    },
+    {
+      "原库动作 ID": "Dumbbell Front Squat",
+      "动作名称": "哑铃前蹲",
+      "英文原名": "Dumbbell Front Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YujtW"
+    },
+    {
+      "原库动作 ID": "Dumbbell Lying Rear Lateral Raise",
+      "动作名称": "卧姿哑铃后束侧平举",
+      "英文原名": "Dumbbell Lying Rear Lateral Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌后束"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuABV"
+    },
+    {
+      "原库动作 ID": "Dumbbell Peacher Hammer Curl",
+      "动作名称": "哑铃牧师凳锤式弯举",
+      "英文原名": "Dumbbell Peacher Hammer Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yui6j"
+    },
+    {
+      "原库动作 ID": "Dumbbell Pronate grip Triceps Extension",
+      "动作名称": "哑铃正握臂屈伸",
+      "英文原名": "Dumbbell Pronate grip Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ys1Df"
+    },
+    {
+      "原库动作 ID": "Dumbbell Seated Hammer Curl",
+      "动作名称": "坐姿哑铃锤式弯举",
+      "英文原名": "Dumbbell Seated Hammer Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsWCv"
+    },
+    {
+      "原库动作 ID": "Dumbbell Seated Triceps Extension",
+      "动作名称": "坐姿哑铃臂屈伸",
+      "英文原名": "Dumbbell Seated Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvXQy"
+    },
+    {
+      "原库动作 ID": "Dumbbell Squeeze Bench Press",
+      "动作名称": "哑铃夹胸卧推",
+      "英文原名": "Dumbbell Squeeze Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuIyR"
+    },
+    {
+      "原库动作 ID": "Dumbbell Standing Overhead Press",
+      "动作名称": "站姿哑铃过顶推举",
+      "英文原名": "Dumbbell Standing Overhead Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yt6RT"
+    },
+    {
+      "原库动作 ID": "Dumbbell Standing Triceps Extension",
+      "动作名称": "站姿哑铃臂屈伸",
+      "英文原名": "Dumbbell Standing Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvgOo"
+    },
+    {
+      "原库动作 ID": "Dumbbell Stiff Leg Deadlift",
+      "动作名称": "哑铃直腿硬拉",
+      "英文原名": "Dumbbell Stiff Leg Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvFiK"
+    },
+    {
+      "原库动作 ID": "Dumbbell Sumo Deadlift",
+      "动作名称": "哑铃相扑硬拉",
+      "英文原名": "Dumbbell Sumo Deadlift",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YttUo"
+    },
+    {
+      "原库动作 ID": "Dumbbell Ipsilateral Single Leg Stiff Leg Deadlift",
+      "动作名称": "同侧持哑铃单腿直腿硬拉",
+      "英文原名": "Dumbbell Ipsilateral Single Leg Stiff Leg Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuY4o"
+    },
+    {
+      "原库动作 ID": "Dumbbell Lying One Arm Pronated Triceps Extension",
+      "动作名称": "仰卧单臂正握哑铃臂屈伸",
+      "英文原名": "Dumbbell Lying One Arm Pronated Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Ytnl3"
+    },
+    {
+      "原库动作 ID": "Dumbbell Palm Rotational Bent Over Row",
+      "动作名称": "哑铃旋握俯身划船",
+      "英文原名": "Dumbbell Palm Rotational Bent Over Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yv5WU"
+    },
+    {
+      "原库动作 ID": "Dumbbell Seated Bent Arm Lateral raise",
+      "动作名称": "坐姿哑铃屈肘侧平举",
+      "英文原名": "Dumbbell Seated Bent Arm Lateral raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌中束"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvAx5"
+    },
+    {
+      "原库动作 ID": "Dumbbell Split Squat Front Foot Elevanted",
+      "动作名称": "哑铃前脚抬高分腿蹲",
+      "英文原名": "Dumbbell Split Squat Front Foot Elevanted",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsKuo"
+    },
+    {
+      "原库动作 ID": "Dumbbell Standing Bent Arm Lateral raise",
+      "动作名称": "站姿哑铃屈肘侧平举",
+      "英文原名": "Dumbbell Standing Bent Arm Lateral raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌中束"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuOvY"
+    },
+    {
+      "原库动作 ID": "Dumbbell Close grip Press",
+      "动作名称": "哑铃窄握推举",
+      "英文原名": "Dumbbell Close grip Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtXeS"
+    },
+    {
+      "原库动作 ID": "Dumbbell Decline Twist Fly",
+      "动作名称": "下斜哑铃旋转飞鸟",
+      "英文原名": "Dumbbell Decline Twist Fly",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsNKJ"
+    },
+    {
+      "原库动作 ID": "Dumbbell Incline Front Raise",
+      "动作名称": "上斜哑铃前平举",
+      "英文原名": "Dumbbell Incline Front Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌前束"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YumbI"
+    },
+    {
+      "原库动作 ID": "Dumbbell Incline Two Arm Extension",
+      "动作名称": "上斜哑铃双臂臂屈伸",
+      "英文原名": "Dumbbell Incline Two Arm Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtPH7"
+    },
+    {
+      "原库动作 ID": "Dumbbell Incline Y Raise",
+      "动作名称": "上斜哑铃 Y 字举",
+      "英文原名": "Dumbbell Incline Y Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsYnT"
+    },
+    {
+      "原库动作 ID": "Dumbbell One Arm Front Raise",
+      "动作名称": "哑铃单臂前平举",
+      "英文原名": "Dumbbell One Arm Front Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌前束"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsVC4"
+    },
+    {
+      "原库动作 ID": "Dumbbell One Arm Kickback",
+      "动作名称": "俯身哑铃单臂臂屈伸",
+      "英文原名": "Dumbbell One Arm Kickback",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsQik"
+    },
+    {
+      "原库动作 ID": "Dumbbell One Arm Snatch",
+      "动作名称": "哑铃单臂抓举",
+      "英文原名": "Dumbbell One Arm Snatch",
+      "训练部位": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuA4S"
+    },
+    {
+      "原库动作 ID": "Dumbbell One arm Wrist Curl",
+      "动作名称": "哑铃单臂腕弯举",
+      "英文原名": "Dumbbell One arm Wrist Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "前臂肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuSRb"
+    },
+    {
+      "原库动作 ID": "Dumbbell Prone Incline Curl",
+      "动作名称": "俯卧上斜哑铃弯举",
+      "英文原名": "Dumbbell Prone Incline Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtY3F"
+    },
+    {
+      "原库动作 ID": "Dumbbell Reverse grip Biceps Curl",
+      "动作名称": "哑铃反握弯举",
+      "英文原名": "Dumbbell Reverse grip Biceps Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsvEM"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Leg Squat",
+      "动作名称": "哑铃单腿深蹲",
+      "英文原名": "Dumbbell Single Leg Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtuWz"
+    },
+    {
+      "原库动作 ID": "Dumbbell Single Leg Step-Up",
+      "动作名称": "哑铃单腿登台阶",
+      "英文原名": "Dumbbell Single Leg Step-Up",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yua6G"
+    },
+    {
+      "原库动作 ID": "Dumbbell Alternate Biceps Curl",
+      "动作名称": "哑铃交替弯举",
+      "英文原名": "Dumbbell Alternate Biceps Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtStF"
+    },
+    {
+      "原库动作 ID": "Dumbbell Alternate Side Press",
+      "动作名称": "哑铃交替侧向推举",
+      "英文原名": "Dumbbell Alternate Side Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YsbVY"
+    },
+    {
+      "原库动作 ID": "Dumbbell Lying Alternate Extension",
+      "动作名称": "哑铃仰卧交替臂屈伸",
+      "英文原名": "Dumbbell Lying Alternate Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YvoCi"
+    },
+    {
+      "原库动作 ID": "Dumbbell Lying Extension (across face)",
+      "动作名称": "哑铃仰卧过面臂屈伸",
+      "英文原名": "Dumbbell Lying Extension (across face)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YucmQ"
+    },
+    {
+      "原库动作 ID": "Dumbbell One arm Reverse Wrist Curl",
+      "动作名称": "哑铃单臂反向腕弯举",
+      "英文原名": "Dumbbell One arm Reverse Wrist Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "前臂肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YtT7I"
+    },
+    {
+      "原库动作 ID": "Dumbbell One Arm Row (rack support)",
+      "动作名称": "单臂哑铃划船（扶架）",
+      "英文原名": "Dumbbell One Arm Row (rack support)",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1YuX4n"
+    },
+    {
+      "原库动作 ID": "Dumbbell Straight Arm Pullover",
+      "动作名称": "直臂哑铃仰卧上拉",
+      "英文原名": "Dumbbell Straight Arm Pullover",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "哑铃"
+      ],
+      "recordId": "reczz28gbP1Yu2OI"
+    },
+    {
+      "原库动作 ID": "Barbell Bench Press",
+      "动作名称": "杠铃平板卧推",
+      "英文原名": "Barbell Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP1YuGjw"
+    },
+    {
+      "原库动作 ID": "Barbell Bent Over Row",
+      "动作名称": "俯身杠铃划船",
+      "英文原名": "Barbell Bent Over Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP1Yuru5"
+    },
+    {
+      "原库动作 ID": "Barbell Hip Thrust",
+      "动作名称": "杠铃臀推",
+      "英文原名": "Barbell Hip Thrust",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP1YsYK3"
+    },
+    {
+      "原库动作 ID": "Barbell Shrug",
+      "动作名称": "杠铃耸肩",
+      "英文原名": "Barbell Shrug",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "斜方肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP1Ysils"
+    },
+    {
+      "原库动作 ID": "Power Clean",
+      "动作名称": "杠铃高翻",
+      "英文原名": "Power Clean",
+      "训练部位": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP1Yrrz8"
+    },
+    {
+      "原库动作 ID": "Barbell Deadlift",
+      "动作名称": "杠铃硬拉",
+      "英文原名": "Barbell Deadlift",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3ziDy2"
+    },
+    {
+      "原库动作 ID": "Barbell Romanian Deadlift",
+      "动作名称": "杠铃罗马尼亚硬拉",
+      "英文原名": "Barbell Romanian Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3ziJ5D"
+    },
+    {
+      "原库动作 ID": "Barbell Box Squat",
+      "动作名称": "杠铃箱式深蹲",
+      "英文原名": "Barbell Box Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3ziJHz"
+    },
+    {
+      "原库动作 ID": "Barbell Pendlay Row",
+      "动作名称": "潘德雷划船",
+      "英文原名": "Barbell Pendlay Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zgDwz"
+    },
+    {
+      "原库动作 ID": "Barbell Squat",
+      "动作名称": "杠铃背蹲",
+      "英文原名": "Barbell Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zeDT5"
+    },
+    {
+      "原库动作 ID": "Barbell Front Squat",
+      "动作名称": "杠铃前蹲",
+      "英文原名": "Barbell Front Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zedAf"
+    },
+    {
+      "原库动作 ID": "Barbell Sumo Deadlift",
+      "动作名称": "杠铃相扑硬拉",
+      "英文原名": "Barbell Sumo Deadlift",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zegDf"
+    },
+    {
+      "原库动作 ID": "Barbell Low Bar Squat",
+      "动作名称": "杠铃低杠深蹲",
+      "英文原名": "Barbell Low Bar Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zeDYq"
+    },
+    {
+      "原库动作 ID": "Barbell Wrist Curl",
+      "动作名称": "杠铃腕弯举",
+      "英文原名": "Barbell Wrist Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "前臂肌群"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zenJ9"
+    },
+    {
+      "原库动作 ID": "Barbell Standing Military Press (without rack)",
+      "动作名称": "站姿杠铃推举（无架）",
+      "英文原名": "Barbell Standing Military Press (without rack)",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zfdIF"
+    },
+    {
+      "原库动作 ID": "Barbell Decline Bench Press",
+      "动作名称": "下斜杠铃卧推",
+      "英文原名": "Barbell Decline Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zfO1I"
+    },
+    {
+      "原库动作 ID": "Barbell Incline Bench Press",
+      "动作名称": "上斜杠铃卧推",
+      "英文原名": "Barbell Incline Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zh6gS"
+    },
+    {
+      "原库动作 ID": "Barbell Standing Calf Raise",
+      "动作名称": "站姿杠铃提踵",
+      "英文原名": "Barbell Standing Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zec2g"
+    },
+    {
+      "原库动作 ID": "Trap Bar Deadlift",
+      "动作名称": "六角杠硬拉",
+      "英文原名": "Trap Bar Deadlift",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zfaRV"
+    },
+    {
+      "原库动作 ID": "Barbell Hang Clean",
+      "动作名称": "悬垂杠铃翻举",
+      "英文原名": "Barbell Hang Clean",
+      "训练部位": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zeHen"
+    },
+    {
+      "原库动作 ID": "Barbell Front Raise",
+      "动作名称": "杠铃前平举",
+      "英文原名": "Barbell Front Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zg86M"
+    },
+    {
+      "原库动作 ID": "Barbell Lunge",
+      "动作名称": "杠铃弓步蹲",
+      "英文原名": "Barbell Lunge",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zfG4B"
+    },
+    {
+      "原库动作 ID": "Barbell Reverse Curl",
+      "动作名称": "杠铃反握弯举",
+      "英文原名": "Barbell Reverse Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3ziLF6"
+    },
+    {
+      "原库动作 ID": "Push Press",
+      "动作名称": "杠铃借力推举",
+      "英文原名": "Push Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zflny"
+    },
+    {
+      "原库动作 ID": "Barbell Close Grip Bench Press",
+      "动作名称": "窄握杠铃卧推",
+      "英文原名": "Barbell Close Grip Bench Press",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zghDc"
+    },
+    {
+      "原库动作 ID": "Barbell Seated Overhead Press",
+      "动作名称": "坐姿杠铃过顶推举",
+      "英文原名": "Barbell Seated Overhead Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zgW7W"
+    },
+    {
+      "原库动作 ID": "Barbell Reverse Grip Bent Over Row",
+      "动作名称": "反握俯身杠铃划船",
+      "英文原名": "Barbell Reverse Grip Bent Over Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zhiKD"
+    },
+    {
+      "原库动作 ID": "Barbell Seated Calf Raise",
+      "动作名称": "坐姿杠铃提踵",
+      "英文原名": "Barbell Seated Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zefq9"
+    },
+    {
+      "原库动作 ID": "Landmine Romanian Deadlift",
+      "动作名称": "地雷杆罗马尼亚硬拉",
+      "英文原名": "Landmine Romanian Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zhZM3"
+    },
+    {
+      "原库动作 ID": "Barbell Good Morning",
+      "动作名称": "杠铃早安式",
+      "英文原名": "Barbell Good Morning",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zjXSQ"
+    },
+    {
+      "原库动作 ID": "Barbell Preacher Curl",
+      "动作名称": "杠铃牧师凳弯举",
+      "英文原名": "Barbell Preacher Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zj2jz"
+    },
+    {
+      "原库动作 ID": "Barbell sumo squat",
+      "动作名称": "杠铃相扑深蹲",
+      "英文原名": "Barbell sumo squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zlocX"
+    },
+    {
+      "原库动作 ID": "Barbell Curl",
+      "动作名称": "杠铃弯举",
+      "英文原名": "Barbell Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zjxhC"
+    },
+    {
+      "原库动作 ID": "Barbell Step-up",
+      "动作名称": "杠铃登台阶",
+      "英文原名": "Barbell Step-up",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zkR7v"
+    },
+    {
+      "原库动作 ID": "Landmine Single Leg Romanian Deadlift",
+      "动作名称": "地雷杆单腿罗马尼亚硬拉",
+      "英文原名": "Landmine Single Leg Romanian Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zjYB1"
+    },
+    {
+      "原库动作 ID": "Trap Bar Bent Over Row",
+      "动作名称": "六角杠俯身划船",
+      "英文原名": "Trap Bar Bent Over Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zjNbw"
+    },
+    {
+      "原库动作 ID": "Barbell Thruster",
+      "动作名称": "杠铃深蹲推举",
+      "英文原名": "Barbell Thruster",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zjcE4"
+    },
+    {
+      "原库动作 ID": "Barbell Upright Row",
+      "动作名称": "杠铃直立划船",
+      "英文原名": "Barbell Upright Row",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zmL9L"
+    },
+    {
+      "原库动作 ID": "Landmine Squat and Press",
+      "动作名称": "地雷杆深蹲推举",
+      "英文原名": "Landmine Squat and Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zm5Qw"
+    },
+    {
+      "原库动作 ID": "Barbell Pause Lunge",
+      "动作名称": "杠铃暂停弓步蹲",
+      "英文原名": "Barbell Pause Lunge",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zk4yO"
+    },
+    {
+      "原库动作 ID": "Landmine Single Arm Press",
+      "动作名称": "地雷杆单臂推举",
+      "英文原名": "Landmine Single Arm Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zkUrs"
+    },
+    {
+      "原库动作 ID": "Barbell Overhead Lunge",
+      "动作名称": "杠铃过顶弓步蹲",
+      "英文原名": "Barbell Overhead Lunge",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zlDz6"
+    },
+    {
+      "原库动作 ID": "Landmine Press",
+      "动作名称": "地雷杆推举",
+      "英文原名": "Landmine Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zm5ex"
+    },
+    {
+      "原库动作 ID": "Landmine Squat",
+      "动作名称": "地雷杆深蹲",
+      "英文原名": "Landmine Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zifAv"
+    },
+    {
+      "原库动作 ID": "Landmine Sumo Squat",
+      "动作名称": "地雷杆相扑深蹲",
+      "英文原名": "Landmine Sumo Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zmLwG"
+    },
+    {
+      "原库动作 ID": "Barbell Single Leg Split Squat",
+      "动作名称": "杠铃单腿分腿蹲",
+      "英文原名": "Barbell Single Leg Split Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3ziSp7"
+    },
+    {
+      "原库动作 ID": "Barbell Clean grip Front Squat",
+      "动作名称": "翻举握法杠铃前蹲",
+      "英文原名": "Barbell Clean grip Front Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zlKRh"
+    },
+    {
+      "原库动作 ID": "Barbell Seated Overhead Triceps Extension",
+      "动作名称": "坐姿杠铃过顶臂屈伸",
+      "英文原名": "Barbell Seated Overhead Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zk4YE"
+    },
+    {
+      "原库动作 ID": "Barbell Split Squat",
+      "动作名称": "杠铃分腿蹲",
+      "英文原名": "Barbell Split Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zl2wg"
+    },
+    {
+      "原库动作 ID": "Barbell Straight Leg Deadlift",
+      "动作名称": "杠铃直腿硬拉",
+      "英文原名": "Barbell Straight Leg Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zkzwU"
+    },
+    {
+      "原库动作 ID": "Barbell Sumo Romanian Deadlift",
+      "动作名称": "杠铃相扑罗马尼亚硬拉",
+      "英文原名": "Barbell Sumo Romanian Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zllMy"
+    },
+    {
+      "原库动作 ID": "Barbell Wide Bench Press",
+      "动作名称": "宽握杠铃卧推",
+      "英文原名": "Barbell Wide Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zlgHA"
+    },
+    {
+      "原库动作 ID": "EZ barbell Close Grip Bench Press",
+      "动作名称": "曲杆窄握卧推",
+      "英文原名": "EZ barbell Close Grip Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zmNhF"
+    },
+    {
+      "原库动作 ID": "EZ Barbell Lying Triceps Extension",
+      "动作名称": "曲杆仰卧臂屈伸",
+      "英文原名": "EZ Barbell Lying Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zlIIJ"
+    },
+    {
+      "原库动作 ID": "Olympic Barbell Hammer Curl",
+      "动作名称": "奥杆锤式弯举",
+      "英文原名": "Olympic Barbell Hammer Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zlZSE"
+    },
+    {
+      "原库动作 ID": "Barbell Glute Bridge (hands on bar)",
+      "动作名称": "杠铃臀桥（双手扶杠）",
+      "英文原名": "Barbell Glute Bridge (hands on bar)",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zj60I"
+    },
+    {
+      "原库动作 ID": "Barbell Lying Triceps Extension Skull Crusher",
+      "动作名称": "杠铃仰卧臂屈伸",
+      "英文原名": "Barbell Lying Triceps Extension Skull Crusher",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zjXW0"
+    },
+    {
+      "原库动作 ID": "Barbell Decline Pullover",
+      "动作名称": "下斜杠铃仰卧上拉",
+      "英文原名": "Barbell Decline Pullover",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zlaEe"
+    },
+    {
+      "原库动作 ID": "Barbell Prone Incline Curl",
+      "动作名称": "俯卧上斜杠铃弯举",
+      "英文原名": "Barbell Prone Incline Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zmTPp"
+    },
+    {
+      "原库动作 ID": "Barbell Standing Close Grip Curl",
+      "动作名称": "站姿窄握杠铃弯举",
+      "英文原名": "Barbell Standing Close Grip Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zjQ5V"
+    },
+    {
+      "原库动作 ID": "Barbell Standing Wide grip Curl",
+      "动作名称": "站姿宽握杠铃弯举",
+      "英文原名": "Barbell Standing Wide grip Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zl7kU"
+    },
+    {
+      "原库动作 ID": "Barbell Wide Grip Upright Row",
+      "动作名称": "宽握杠铃直立划船",
+      "英文原名": "Barbell Wide Grip Upright Row",
+      "训练部位": [
+        "背",
+        "肩"
+      ],
+      "主要肌群明细": [
+        "斜方肌",
+        "三角肌中束"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zkeIX"
+    },
+    {
+      "原库动作 ID": "EZ Barbell Close grip Curl",
+      "动作名称": "窄握曲杆弯举",
+      "英文原名": "EZ Barbell Close grip Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zmNK2"
+    },
+    {
+      "原库动作 ID": "EZ Barbell Reverse Grip Curl",
+      "动作名称": "反握曲杆弯举",
+      "英文原名": "EZ Barbell Reverse Grip Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "杠铃"
+      ],
+      "recordId": "reczz28gbP3zkVAN"
+    },
+    {
+      "原库动作 ID": "Cable seated row",
+      "动作名称": "坐姿绳索划船",
+      "英文原名": "Cable seated row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjWFf"
+    },
+    {
+      "原库动作 ID": "Cable horizontal Pallof Press",
+      "动作名称": "绳索帕洛夫抗旋转推举",
+      "英文原名": "Cable horizontal Pallof Press",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjeKV"
+    },
+    {
+      "原库动作 ID": "Cable Kneeling Crunch",
+      "动作名称": "跪姿绳索卷腹",
+      "英文原名": "Cable Kneeling Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjXbq"
+    },
+    {
+      "原库动作 ID": "Cable Pushdown (with rope attachment)",
+      "动作名称": "绳索下压（绳把）",
+      "英文原名": "Cable Pushdown (with rope attachment)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlYhJ"
+    },
+    {
+      "原库动作 ID": "Cable Standing Hip Extension",
+      "动作名称": "站姿绳索髋伸展",
+      "英文原名": "Cable Standing Hip Extension",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zkqzr"
+    },
+    {
+      "原库动作 ID": "Cable Standing-Up Straight Crossovers",
+      "动作名称": "站姿绳索交叉夹胸",
+      "英文原名": "Cable Standing-Up Straight Crossovers",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjr3K"
+    },
+    {
+      "原库动作 ID": "Cable Straight Arm Pulldown",
+      "动作名称": "绳索直臂下拉",
+      "英文原名": "Cable Straight Arm Pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlxCl"
+    },
+    {
+      "原库动作 ID": "Cable Standing Face Pull",
+      "动作名称": "站姿绳索面拉",
+      "英文原名": "Cable Standing Face Pull",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌后束"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjL9Y"
+    },
+    {
+      "原库动作 ID": "Cable Lateral Raise",
+      "动作名称": "绳索侧平举",
+      "英文原名": "Cable Lateral Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjYfd"
+    },
+    {
+      "原库动作 ID": "Cable Lat Pulldown Full Range Of Motion",
+      "动作名称": "绳索全程高位下拉",
+      "英文原名": "Cable Lat Pulldown Full Range Of Motion",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjbNR"
+    },
+    {
+      "原库动作 ID": "Cable Front Raise",
+      "动作名称": "绳索前平举",
+      "英文原名": "Cable Front Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3ziaGn"
+    },
+    {
+      "原库动作 ID": "Cable hip abduction",
+      "动作名称": "绳索髋外展",
+      "英文原名": "Cable hip abduction",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "髋外展肌群"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjlko"
+    },
+    {
+      "原库动作 ID": "Cable Hip Adduction",
+      "动作名称": "绳索髋内收",
+      "英文原名": "Cable Hip Adduction",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "髋内收肌群"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zj884"
+    },
+    {
+      "原库动作 ID": "Cable Upright Row",
+      "动作名称": "绳索直立划船",
+      "英文原名": "Cable Upright Row",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlmId"
+    },
+    {
+      "原库动作 ID": "Cable Single Arm Crossover",
+      "动作名称": "绳索单臂交叉夹胸",
+      "英文原名": "Cable Single Arm Crossover",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zkWme"
+    },
+    {
+      "原库动作 ID": "Cable Reverse Curl",
+      "动作名称": "绳索反握弯举",
+      "英文原名": "Cable Reverse Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zk4Op"
+    },
+    {
+      "原库动作 ID": "Cable One Arm Lateral Raise",
+      "动作名称": "绳索单臂侧平举",
+      "英文原名": "Cable One Arm Lateral Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zkcye"
+    },
+    {
+      "原库动作 ID": "Cable One Arm Triceps Pushdown",
+      "动作名称": "绳索单臂肱三头肌下压",
+      "英文原名": "Cable One Arm Triceps Pushdown",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlnXl"
+    },
+    {
+      "原库动作 ID": "Cable Romanian Deadlift",
+      "动作名称": "绳索罗马尼亚硬拉",
+      "英文原名": "Cable Romanian Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3ziQaV"
+    },
+    {
+      "原库动作 ID": "Cable Shoulder Press",
+      "动作名称": "绳索肩推",
+      "英文原名": "Cable Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zivj4"
+    },
+    {
+      "原库动作 ID": "Cable One Arm Curl",
+      "动作名称": "绳索单臂弯举",
+      "英文原名": "Cable One Arm Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zmSFg"
+    },
+    {
+      "原库动作 ID": "Cable One Arm Front Raise",
+      "动作名称": "绳索单臂前平举",
+      "英文原名": "Cable One Arm Front Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌前束"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3ziq3M"
+    },
+    {
+      "原库动作 ID": "Cable Bench Press",
+      "动作名称": "绳索卧推",
+      "英文原名": "Cable Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlfdx"
+    },
+    {
+      "原库动作 ID": "Cable Seated Chest Fly",
+      "动作名称": "坐姿绳索夹胸",
+      "英文原名": "Cable Seated Chest Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlywP"
+    },
+    {
+      "原库动作 ID": "Cable One Arm Reverse Fly",
+      "动作名称": "绳索单臂反向飞鸟",
+      "英文原名": "Cable One Arm Reverse Fly",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlNOQ"
+    },
+    {
+      "原库动作 ID": "Cable Overhead Curl",
+      "动作名称": "高位绳索弯举",
+      "英文原名": "Cable Overhead Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zk16L"
+    },
+    {
+      "原库动作 ID": "Cable Standing Y raise",
+      "动作名称": "站姿绳索 Y 字举",
+      "英文原名": "Cable Standing Y raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3ziYXm"
+    },
+    {
+      "原库动作 ID": "Cable Seated Single Arm Row",
+      "动作名称": "坐姿单臂绳索划船",
+      "英文原名": "Cable Seated Single Arm Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3ziip4"
+    },
+    {
+      "原库动作 ID": "Cable Preacher Curl",
+      "动作名称": "绳索牧师凳弯举",
+      "英文原名": "Cable Preacher Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjCY3"
+    },
+    {
+      "原库动作 ID": "Cable Squat",
+      "动作名称": "绳索深蹲",
+      "英文原名": "Cable Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zkGPg"
+    },
+    {
+      "原库动作 ID": "Cable Wrist Curl",
+      "动作名称": "绳索腕弯举",
+      "英文原名": "Cable Wrist Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "前臂肌群"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zkm3d"
+    },
+    {
+      "原库动作 ID": "Cable Y raise",
+      "动作名称": "绳索 Y 字举",
+      "英文原名": "Cable Y raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zkG7C"
+    },
+    {
+      "原库动作 ID": "Cable one arm lat pulldown",
+      "动作名称": "绳索单臂高位下拉",
+      "英文原名": "Cable one arm lat pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlicR"
+    },
+    {
+      "原库动作 ID": "Cable Assisted Inverse Leg Curl",
+      "动作名称": "绳索辅助反向腿弯举",
+      "英文原名": "Cable Assisted Inverse Leg Curl",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlxY0"
+    },
+    {
+      "原库动作 ID": "Cable Bar Lateral Pulldown",
+      "动作名称": "直杆绳索高位下拉",
+      "英文原名": "Cable Bar Lateral Pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zm5jc"
+    },
+    {
+      "原库动作 ID": "Cable Close Grip Front Lat Pulldown",
+      "动作名称": "窄握颈前高位下拉",
+      "英文原名": "Cable Close Grip Front Lat Pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjnoq"
+    },
+    {
+      "原库动作 ID": "Cable Cross over Lateral Pulldown",
+      "动作名称": "双侧绳索交叉下拉",
+      "英文原名": "Cable Cross over Lateral Pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zmSCk"
+    },
+    {
+      "原库动作 ID": "Cable Deadlift",
+      "动作名称": "绳索硬拉",
+      "英文原名": "Cable Deadlift",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zkIDe"
+    },
+    {
+      "原库动作 ID": "Cable Front Seated Row",
+      "动作名称": "坐姿绳索前拉划船",
+      "英文原名": "Cable Front Seated Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zk37b"
+    },
+    {
+      "原库动作 ID": "Cable Hammer Curl (with rope)",
+      "动作名称": "绳把锤式弯举",
+      "英文原名": "Cable Hammer Curl (with rope)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zm9Jt"
+    },
+    {
+      "原库动作 ID": "Cable Incline Single Arm Lat Pulldown",
+      "动作名称": "斜板单臂绳索高位下拉",
+      "英文原名": "Cable Incline Single Arm Lat Pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zjYE8"
+    },
+    {
+      "原库动作 ID": "Cable Kneeling Triceps Extension",
+      "动作名称": "跪姿绳索臂屈伸",
+      "英文原名": "Cable Kneeling Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zm7UV"
+    },
+    {
+      "原库动作 ID": "Cable Lying Triceps Extension (Low)",
+      "动作名称": "低位绳索仰卧臂屈伸",
+      "英文原名": "Cable Lying Triceps Extension (Low)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zkzJP"
+    },
+    {
+      "原库动作 ID": "Cable one arm twisting seated row",
+      "动作名称": "坐姿单臂绳索转体划船",
+      "英文原名": "Cable one arm twisting seated row",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zmJg1"
+    },
+    {
+      "原库动作 ID": "Cable Standing One Arm Triceps Extension",
+      "动作名称": "站姿单臂绳索臂屈伸",
+      "英文原名": "Cable Standing One Arm Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlLMd"
+    },
+    {
+      "原库动作 ID": "Cable Straight Back Seated Row",
+      "动作名称": "坐姿绳索划船（背部挺直）",
+      "英文原名": "Cable Straight Back Seated Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP3zlf5x"
+    },
+    {
+      "原库动作 ID": "Cable Triceps Pushdown (SZ bar)",
+      "动作名称": "曲杆绳索下压",
+      "英文原名": "Cable Triceps Pushdown (SZ bar)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DxEga"
+    },
+    {
+      "原库动作 ID": "Cable Triceps Pushdown (V bar)",
+      "动作名称": "V 把绳索下压",
+      "英文原名": "Cable Triceps Pushdown (V bar)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DyCz9"
+    },
+    {
+      "原库动作 ID": "Cable High Pulley Overhead Triceps Extension",
+      "动作名称": "高位绳索过顶臂屈伸",
+      "英文原名": "Cable High Pulley Overhead Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DvOAL"
+    },
+    {
+      "原库动作 ID": "Cable Lateral Pulldown with Mag Grip",
+      "动作名称": "MAG 握把高位下拉",
+      "英文原名": "Cable Lateral Pulldown with Mag Grip",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DwaRH"
+    },
+    {
+      "原库动作 ID": "Cable Overhead Triceps Extension (rope attachment)",
+      "动作名称": "绳把过顶臂屈伸",
+      "英文原名": "Cable Overhead Triceps Extension (rope attachment)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DyG8x"
+    },
+    {
+      "原库动作 ID": "Cable Reverse Grip Triceps Pushdown (SZ bar)",
+      "动作名称": "反握曲杆绳索下压",
+      "英文原名": "Cable Reverse Grip Triceps Pushdown (SZ bar)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E1bWv"
+    },
+    {
+      "原库动作 ID": "Cable Decline Fly",
+      "动作名称": "下斜绳索飞鸟",
+      "英文原名": "Cable Decline Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DzAVL"
+    },
+    {
+      "原库动作 ID": "Cable High Pulley Straight Bar Overhead Triceps Extension",
+      "动作名称": "高位直杆绳索过顶臂屈伸",
+      "英文原名": "Cable High Pulley Straight Bar Overhead Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DyvKZ"
+    },
+    {
+      "原库动作 ID": "Cable Incline Fly",
+      "动作名称": "上斜绳索飞鸟",
+      "英文原名": "Cable Incline Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DzqXQ"
+    },
+    {
+      "原库动作 ID": "Cable Reverse Grip Pulldown",
+      "动作名称": "反握绳索高位下拉",
+      "英文原名": "Cable Reverse Grip Pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E0DS4"
+    },
+    {
+      "原库动作 ID": "Cable Reverse grip Pushdown",
+      "动作名称": "反握绳索下压",
+      "英文原名": "Cable Reverse grip Pushdown",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DyuVZ"
+    },
+    {
+      "原库动作 ID": "Cable Seated Wide grip Row",
+      "动作名称": "宽握坐姿绳索划船",
+      "英文原名": "Cable Seated Wide grip Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DzYVk"
+    },
+    {
+      "原库动作 ID": "Cable Biceps Curl (SZ bar)",
+      "动作名称": "曲杆绳索弯举",
+      "英文原名": "Cable Biceps Curl (SZ bar)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E1LhM"
+    },
+    {
+      "原库动作 ID": "Cable Concentration Extension (on knee)",
+      "动作名称": "绳索单臂集中臂屈伸（肘靠膝）",
+      "英文原名": "Cable Concentration Extension (on knee)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E1ZOU"
+    },
+    {
+      "原库动作 ID": "Cable Curl",
+      "动作名称": "绳索弯举",
+      "英文原名": "Cable Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E02no"
+    },
+    {
+      "原库动作 ID": "Cable Donkey Diagonal Kickback",
+      "动作名称": "绳索屈膝斜向后踢腿",
+      "英文原名": "Cable Donkey Diagonal Kickback",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E1QPw"
+    },
+    {
+      "原库动作 ID": "Cable Donkey Kickback",
+      "动作名称": "绳索屈膝后踢腿",
+      "英文原名": "Cable Donkey Kickback",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6Dzeub"
+    },
+    {
+      "原库动作 ID": "Cable Front Raise (rope attachment)",
+      "动作名称": "绳把前平举",
+      "英文原名": "Cable Front Raise (rope attachment)",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌前束"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DzExx"
+    },
+    {
+      "原库动作 ID": "Cable Lying Biceps Curl",
+      "动作名称": "仰卧绳索弯举",
+      "英文原名": "Cable Lying Biceps Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E0XrS"
+    },
+    {
+      "原库动作 ID": "Cable Seated Chest Press",
+      "动作名称": "坐姿绳索推胸",
+      "英文原名": "Cable Seated Chest Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DyaPJ"
+    },
+    {
+      "原库动作 ID": "Cable Seated Crunch",
+      "动作名称": "坐姿绳索卷腹",
+      "英文原名": "Cable Seated Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E2Ln2"
+    },
+    {
+      "原库动作 ID": "Cable Seated Rear Delt Raise",
+      "动作名称": "坐姿绳索后束平举",
+      "英文原名": "Cable Seated Rear Delt Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌后束"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DylHs"
+    },
+    {
+      "原库动作 ID": "Cable Seated Single Arm Chest Press",
+      "动作名称": "坐姿单臂绳索推胸",
+      "英文原名": "Cable Seated Single Arm Chest Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E1v4b"
+    },
+    {
+      "原库动作 ID": "Cable Side Bend",
+      "动作名称": "绳索体侧屈",
+      "英文原名": "Cable Side Bend",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E11Rk"
+    },
+    {
+      "原库动作 ID": "Cable Standing Chest Press",
+      "动作名称": "站姿绳索推胸",
+      "英文原名": "Cable Standing Chest Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6E25iu"
+    },
+    {
+      "原库动作 ID": "Cable Standing Inner Curl",
+      "动作名称": "站姿绳索内收弯举",
+      "英文原名": "Cable Standing Inner Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DzerA"
+    },
+    {
+      "原库动作 ID": "Cable Standing Wood Chopper",
+      "动作名称": "站姿绳索伐木转体",
+      "英文原名": "Cable Standing Wood Chopper",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6Dyh2N"
+    },
+    {
+      "原库动作 ID": "Cable Straight Leg Diagonal Kickback",
+      "动作名称": "绳索直腿斜向后踢腿",
+      "英文原名": "Cable Straight Leg Diagonal Kickback",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "绳索"
+      ],
+      "recordId": "reczz28gbP6DyhaX"
+    },
+    {
+      "原库动作 ID": "Lever Hip Thrust",
+      "动作名称": "器械臀推",
+      "英文原名": "Lever Hip Thrust",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1YRV"
+    },
+    {
+      "原库动作 ID": "Lever Leg Extension",
+      "动作名称": "器械腿屈伸",
+      "英文原名": "Lever Leg Extension",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzqPM"
+    },
+    {
+      "原库动作 ID": "Lever Lying Leg Curl",
+      "动作名称": "俯卧器械腿弯举",
+      "英文原名": "Lever Lying Leg Curl",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1aQI"
+    },
+    {
+      "原库动作 ID": "Lever Seated Leg Curl",
+      "动作名称": "坐姿器械腿弯举",
+      "英文原名": "Lever Seated Leg Curl",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0Jjv"
+    },
+    {
+      "原库动作 ID": "Lever Seated Row",
+      "动作名称": "坐姿器械划船",
+      "英文原名": "Lever Seated Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2YxJ"
+    },
+    {
+      "原库动作 ID": "Lever Chest Press",
+      "动作名称": "器械推胸",
+      "英文原名": "Lever Chest Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2KvI"
+    },
+    {
+      "原库动作 ID": "Lever Seated Leg Press",
+      "动作名称": "坐姿器械腿举",
+      "英文原名": "Lever Seated Leg Press",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1tnw"
+    },
+    {
+      "原库动作 ID": "Sled 45 degrees Leg Press",
+      "动作名称": "45 度倒蹬",
+      "英文原名": "Sled 45 degrees Leg Press",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0Q8k"
+    },
+    {
+      "原库动作 ID": "Lever Pec Deck Fly",
+      "动作名称": "蝴蝶机夹胸",
+      "英文原名": "Lever Pec Deck Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzKdt"
+    },
+    {
+      "原库动作 ID": "Lever Pendulum Squat (plate loaded)",
+      "动作名称": "挂片式钟摆深蹲",
+      "英文原名": "Lever Pendulum Squat (plate loaded)",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2TFJ"
+    },
+    {
+      "原库动作 ID": "Lever Seated Hip Abduction",
+      "动作名称": "坐姿器械髋外展",
+      "英文原名": "Lever Seated Hip Abduction",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "髋外展肌群",
+        "臀中肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1tuZ"
+    },
+    {
+      "原库动作 ID": "Lever Seated Hip Adduction",
+      "动作名称": "坐姿器械髋内收",
+      "英文原名": "Lever Seated Hip Adduction",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "髋内收肌群"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzC7j"
+    },
+    {
+      "原库动作 ID": "Lever Seated Reverse Fly",
+      "动作名称": "坐姿器械反向飞鸟",
+      "英文原名": "Lever Seated Reverse Fly",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌后束"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1M8B"
+    },
+    {
+      "原库动作 ID": "Sled Hack Squat",
+      "动作名称": "滑轨哈克深蹲",
+      "英文原名": "Sled Hack Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dz7vw"
+    },
+    {
+      "原库动作 ID": "Assisted Pull-up",
+      "动作名称": "器械辅助引体向上",
+      "英文原名": "Assisted Pull-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E21N7"
+    },
+    {
+      "原库动作 ID": "Lever Lateral Raise",
+      "动作名称": "器械侧平举",
+      "英文原名": "Lever Lateral Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1ukk"
+    },
+    {
+      "原库动作 ID": "Lever Triceps Extension",
+      "动作名称": "器械臂屈伸",
+      "英文原名": "Lever Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dz971"
+    },
+    {
+      "原库动作 ID": "Assisted Chest Dip (kneeling)",
+      "动作名称": "跪姿器械辅助双杠臂屈伸（胸部）",
+      "英文原名": "Assisted Chest Dip (kneeling)",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1M6V"
+    },
+    {
+      "原库动作 ID": "Lever Preacher Curl",
+      "动作名称": "器械牧师凳弯举",
+      "英文原名": "Lever Preacher Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0zEM"
+    },
+    {
+      "原库动作 ID": "Lever Seated Shoulder Press",
+      "动作名称": "坐姿器械肩推",
+      "英文原名": "Lever Seated Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1Akj"
+    },
+    {
+      "原库动作 ID": "Lever Standing Calf Raise",
+      "动作名称": "站姿器械提踵",
+      "英文原名": "Lever Standing Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DyudZ"
+    },
+    {
+      "原库动作 ID": "Lever Incline Chest Press",
+      "动作名称": "上斜器械推胸",
+      "英文原名": "Lever Incline Chest Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzJqd"
+    },
+    {
+      "原库动作 ID": "Lever Back Extension",
+      "动作名称": "器械背伸",
+      "英文原名": "Lever Back Extension",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "竖脊肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1mOh"
+    },
+    {
+      "原库动作 ID": "Lever Seated Dip",
+      "动作名称": "坐姿器械臂屈伸",
+      "英文原名": "Lever Seated Dip",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2RiB"
+    },
+    {
+      "原库动作 ID": "Lever Horizontal Leg Press",
+      "动作名称": "水平器械腿举",
+      "英文原名": "Lever Horizontal Leg Press",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DznDr"
+    },
+    {
+      "原库动作 ID": "Lever Seated Calf Press",
+      "动作名称": "坐姿器械蹬板提踵",
+      "英文原名": "Lever Seated Calf Press",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E140h"
+    },
+    {
+      "原库动作 ID": "Lever Belt Squat",
+      "动作名称": "器械腰带深蹲",
+      "英文原名": "Lever Belt Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzbOy"
+    },
+    {
+      "原库动作 ID": "Lever Horizontal One leg Press",
+      "动作名称": "水平器械单腿腿举",
+      "英文原名": "Lever Horizontal One leg Press",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzIfs"
+    },
+    {
+      "原库动作 ID": "Lever Lying Single Leg Curl",
+      "动作名称": "俯卧器械单腿弯举",
+      "英文原名": "Lever Lying Single Leg Curl",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dzuvf"
+    },
+    {
+      "原库动作 ID": "Lever One Leg Extension",
+      "动作名称": "器械单腿屈伸",
+      "英文原名": "Lever One Leg Extension",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2dBG"
+    },
+    {
+      "原库动作 ID": "Lever Seated One Leg Curl",
+      "动作名称": "坐姿器械单腿弯举",
+      "英文原名": "Lever Seated One Leg Curl",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2cpX"
+    },
+    {
+      "原库动作 ID": "Lever Deadlift (plate loaded)",
+      "动作名称": "挂片式器械硬拉",
+      "英文原名": "Lever Deadlift (plate loaded)",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0dgr"
+    },
+    {
+      "原库动作 ID": "Lever Hip Thrust (plate loaded)",
+      "动作名称": "挂片式器械臀推",
+      "英文原名": "Lever Hip Thrust (plate loaded)",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2AVX"
+    },
+    {
+      "原库动作 ID": "Sled 45 degrees One Leg Press",
+      "动作名称": "45 度单腿倒蹬",
+      "英文原名": "Sled 45 degrees One Leg Press",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dyxun"
+    },
+    {
+      "原库动作 ID": "Lever Bent over Row (plate loaded)",
+      "动作名称": "挂片式器械俯身划船",
+      "英文原名": "Lever Bent over Row (plate loaded)",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2C7o"
+    },
+    {
+      "原库动作 ID": "Lever Kneeling Leg Curl (plate loaded)",
+      "动作名称": "挂片式跪姿腿弯举",
+      "英文原名": "Lever Kneeling Leg Curl (plate loaded)",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DyucJ"
+    },
+    {
+      "原库动作 ID": "Lever Seated Calf Raise (plate loaded)",
+      "动作名称": "挂片式坐姿提踵",
+      "英文原名": "Lever Seated Calf Raise (plate loaded)",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzrZp"
+    },
+    {
+      "原库动作 ID": "Sled Calf Press On Leg Press",
+      "动作名称": "倒蹬机提踵",
+      "英文原名": "Sled Calf Press On Leg Press",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dyom9"
+    },
+    {
+      "原库动作 ID": "Lever Incline Hammer Chest Press",
+      "动作名称": "悍马机上斜推胸",
+      "英文原名": "Lever Incline Hammer Chest Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E25Gx"
+    },
+    {
+      "原库动作 ID": "Sled One Leg Hack Squat",
+      "动作名称": "滑轨单腿哈克深蹲",
+      "英文原名": "Sled One Leg Hack Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzQcv"
+    },
+    {
+      "原库动作 ID": "Assisted Triceps Dip (kneeling)",
+      "动作名称": "跪姿器械辅助双杠臂屈伸（肱三头肌）",
+      "英文原名": "Assisted Triceps Dip (kneeling)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2AOW"
+    },
+    {
+      "原库动作 ID": "Lever Ab Coaster Crunch",
+      "动作名称": "滑轨卷腹机卷腹",
+      "英文原名": "Lever Ab Coaster Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0HN1"
+    },
+    {
+      "原库动作 ID": "Lever Biceps Curl",
+      "动作名称": "器械肱二头肌弯举",
+      "英文原名": "Lever Biceps Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0zJS"
+    },
+    {
+      "原库动作 ID": "Lever Chest Press (plate loaded)",
+      "动作名称": "挂片式器械推胸",
+      "英文原名": "Lever Chest Press (plate loaded)",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzfmQ"
+    },
+    {
+      "原库动作 ID": "Lever Front Pulldown",
+      "动作名称": "器械颈前下拉",
+      "英文原名": "Lever Front Pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1ogJ"
+    },
+    {
+      "原库动作 ID": "Lever Glute Abductors Press",
+      "动作名称": "器械臀部外展推蹬",
+      "英文原名": "Lever Glute Abductors Press",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "髋外展肌群",
+        "臀中肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0Sxh"
+    },
+    {
+      "原库动作 ID": "Lever High Row (plate loaded)",
+      "动作名称": "挂片式器械高位划船",
+      "英文原名": "Lever High Row (plate loaded)",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DyvVJ"
+    },
+    {
+      "原库动作 ID": "Lever Lying Crunch",
+      "动作名称": "仰卧器械卷腹",
+      "英文原名": "Lever Lying Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dz1zc"
+    },
+    {
+      "原库动作 ID": "Lever Military Press (plate loaded)",
+      "动作名称": "挂片式器械推举",
+      "英文原名": "Lever Military Press (plate loaded)",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0KHw"
+    },
+    {
+      "原库动作 ID": "Lever One Arm Lateral High Row",
+      "动作名称": "器械单臂侧向高位划船",
+      "英文原名": "Lever One Arm Lateral High Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzpVS"
+    },
+    {
+      "原库动作 ID": "Lever Reverse Hyperextension (plate loaded)",
+      "动作名称": "挂片式反向挺身",
+      "英文原名": "Lever Reverse Hyperextension (plate loaded)",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "竖脊肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DyntQ"
+    },
+    {
+      "原库动作 ID": "Lever Reverse T-Bar Row",
+      "动作名称": "反向 T 杠器械划船",
+      "英文原名": "Lever Reverse T-Bar Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2K3G"
+    },
+    {
+      "原库动作 ID": "Lever Reverse Vertical Hack Squat",
+      "动作名称": "器械反向垂直哈克深蹲",
+      "英文原名": "Lever Reverse Vertical Hack Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0yzD"
+    },
+    {
+      "原库动作 ID": "Lever Seated Crunch",
+      "动作名称": "坐姿器械卷腹",
+      "英文原名": "Lever Seated Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E14TX"
+    },
+    {
+      "原库动作 ID": "Lever Seated Fly",
+      "动作名称": "坐姿器械飞鸟",
+      "英文原名": "Lever Seated Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DyfK6"
+    },
+    {
+      "原库动作 ID": "Lever Seated Squat Calf Raise on Leg Press Machine",
+      "动作名称": "腿举机坐姿提踵",
+      "英文原名": "Lever Seated Squat Calf Raise on Leg Press Machine",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2LRI"
+    },
+    {
+      "原库动作 ID": "Lever Seated Twist",
+      "动作名称": "坐姿器械转体",
+      "英文原名": "Lever Seated Twist",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1xYf"
+    },
+    {
+      "原库动作 ID": "Lever Squat (plate loaded)",
+      "动作名称": "挂片式器械深蹲",
+      "英文原名": "Lever Squat (plate loaded)",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E13rt"
+    },
+    {
+      "原库动作 ID": "Lever Standing Hip Extension",
+      "动作名称": "站姿器械髋伸展",
+      "英文原名": "Lever Standing Hip Extension",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dzvwm"
+    },
+    {
+      "原库动作 ID": "Sled Full Hack Squat",
+      "动作名称": "滑轨全程哈克深蹲",
+      "英文原名": "Sled Full Hack Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzCSd"
+    },
+    {
+      "原库动作 ID": "Assisted Close grip Underhand Chin-up",
+      "动作名称": "辅助窄距反握引体向上",
+      "英文原名": "Assisted Close grip Underhand Chin-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dynwx"
+    },
+    {
+      "原库动作 ID": "Assisted Parallel Close Grip Pull-up",
+      "动作名称": "辅助窄距对握引体向上",
+      "英文原名": "Assisted Parallel Close Grip Pull-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E12ea"
+    },
+    {
+      "原库动作 ID": "Assisted Single Leg Press",
+      "动作名称": "辅助单腿腿举",
+      "英文原名": "Assisted Single Leg Press",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DzvbT"
+    },
+    {
+      "原库动作 ID": "Lever Assisted Neutral Grip Chin-up",
+      "动作名称": "器械辅助对握引体向上",
+      "英文原名": "Lever Assisted Neutral Grip Chin-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E002d"
+    },
+    {
+      "原库动作 ID": "Lever Lying Chest Press (plate loaded)",
+      "动作名称": "挂片式仰卧推胸",
+      "英文原名": "Lever Lying Chest Press (plate loaded)",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1ixw"
+    },
+    {
+      "原库动作 ID": "Lever reverse grip lat pulldown",
+      "动作名称": "反握器械高位下拉",
+      "英文原名": "Lever reverse grip lat pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dzykc"
+    },
+    {
+      "原库动作 ID": "Lever Seated Single Leg Press",
+      "动作名称": "坐姿器械单腿腿举",
+      "英文原名": "Lever Seated Single Leg Press",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6Dyjv0"
+    },
+    {
+      "原库动作 ID": "Lever T-bar Row (plate loaded)",
+      "动作名称": "挂片式 T 杠器械划船",
+      "英文原名": "Lever T-bar Row (plate loaded)",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1Uc4"
+    },
+    {
+      "原库动作 ID": "Assisted Bulgarian Split Squat",
+      "动作名称": "辅助保加利亚分腿蹲",
+      "英文原名": "Assisted Bulgarian Split Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0cRz"
+    },
+    {
+      "原库动作 ID": "Assisted Chin-up on a bench",
+      "动作名称": "训练凳辅助反握引体向上",
+      "英文原名": "Assisted Chin-up on a bench",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2bRH"
+    },
+    {
+      "原库动作 ID": "Assisted Inverse Leg Curl",
+      "动作名称": "辅助反向腿弯举",
+      "英文原名": "Assisted Inverse Leg Curl",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1I6N"
+    },
+    {
+      "原库动作 ID": "Lever Assisted Chin-up",
+      "动作名称": "器械辅助反握引体向上",
+      "英文原名": "Lever Assisted Chin-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E0grk"
+    },
+    {
+      "原库动作 ID": "Lever Assisted Standing Chin-up",
+      "动作名称": "站姿器械辅助反握引体向上",
+      "英文原名": "Lever Assisted Standing Chin-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E2j5f"
+    },
+    {
+      "原库动作 ID": "Lever Assisted Triceps Pushdown",
+      "动作名称": "器械辅助肱三头肌下压",
+      "英文原名": "Lever Assisted Triceps Pushdown",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6DyhYU"
+    },
+    {
+      "原库动作 ID": "Lever Seated Single Arm Shoulder Press",
+      "动作名称": "坐姿器械单臂肩推",
+      "英文原名": "Lever Seated Single Arm Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "固定器械"
+      ],
+      "recordId": "reczz28gbP6E1loB"
+    },
+    {
+      "原库动作 ID": "Smith Bench Press",
+      "动作名称": "史密斯机平板卧推",
+      "英文原名": "Smith Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP6E2bJ1"
+    },
+    {
+      "原库动作 ID": "Smith Shrug",
+      "动作名称": "史密斯机耸肩",
+      "英文原名": "Smith Shrug",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "斜方肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP6E142f"
+    },
+    {
+      "原库动作 ID": "Smith Squat",
+      "动作名称": "史密斯机深蹲",
+      "英文原名": "Smith Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VpiFV"
+    },
+    {
+      "原库动作 ID": "Smith Rear Lunge",
+      "动作名称": "史密斯机后撤弓步蹲",
+      "英文原名": "Smith Rear Lunge",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VqrgN"
+    },
+    {
+      "原库动作 ID": "Smith Incline Triceps Extension",
+      "动作名称": "史密斯机上斜臂屈伸",
+      "英文原名": "Smith Incline Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8Vs1Cp"
+    },
+    {
+      "原库动作 ID": "Smith Seated Calf Raise",
+      "动作名称": "史密斯机坐姿提踵",
+      "英文原名": "Smith Seated Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VrYb2"
+    },
+    {
+      "原库动作 ID": "Smith Incline Bench Press",
+      "动作名称": "史密斯机上斜卧推",
+      "英文原名": "Smith Incline Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8Vphag"
+    },
+    {
+      "原库动作 ID": "Smith Bent Over Row",
+      "动作名称": "史密斯机俯身划船",
+      "英文原名": "Smith Bent Over Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VqLWw"
+    },
+    {
+      "原库动作 ID": "Smith Hack Squat",
+      "动作名称": "史密斯机哈克深蹲",
+      "英文原名": "Smith Hack Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8Vt5xi"
+    },
+    {
+      "原库动作 ID": "Smith Decline Bench Press",
+      "动作名称": "史密斯机下斜卧推",
+      "英文原名": "Smith Decline Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VsUQw"
+    },
+    {
+      "原库动作 ID": "Smith Deadlift",
+      "动作名称": "史密斯机硬拉",
+      "英文原名": "Smith Deadlift",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VrJYW"
+    },
+    {
+      "原库动作 ID": "Smith Hip Thrust",
+      "动作名称": "史密斯机臀推",
+      "英文原名": "Smith Hip Thrust",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VrrqN"
+    },
+    {
+      "原库动作 ID": "Smith Close Grip Bench Press",
+      "动作名称": "史密斯机窄握卧推",
+      "英文原名": "Smith Close Grip Bench Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VpIbD"
+    },
+    {
+      "原库动作 ID": "Smith Single Leg Split Squat",
+      "动作名称": "史密斯机单腿分腿蹲",
+      "英文原名": "Smith Single Leg Split Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8Vs0lW"
+    },
+    {
+      "原库动作 ID": "Smith Calf Raise",
+      "动作名称": "史密斯机提踵",
+      "英文原名": "Smith Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8Vr8mn"
+    },
+    {
+      "原库动作 ID": "Smith Leg Press",
+      "动作名称": "史密斯机腿举",
+      "英文原名": "Smith Leg Press",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VtFu6"
+    },
+    {
+      "原库动作 ID": "Smith Reverse Calf Raises",
+      "动作名称": "史密斯机反向提踵（抬脚尖）",
+      "英文原名": "Smith Reverse Calf Raises",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "胫骨前肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VsuqF"
+    },
+    {
+      "原库动作 ID": "Smith Stiff Legged Deadlift",
+      "动作名称": "史密斯机直腿硬拉",
+      "英文原名": "Smith Stiff Legged Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8Vs5dK"
+    },
+    {
+      "原库动作 ID": "Smith Upright Row",
+      "动作名称": "史密斯机直立划船",
+      "英文原名": "Smith Upright Row",
+      "训练部位": [
+        "背",
+        "肩"
+      ],
+      "主要肌群明细": [
+        "斜方肌",
+        "三角肌中束"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VpoB1"
+    },
+    {
+      "原库动作 ID": "Smith Front Squat (Clean Grip)",
+      "动作名称": "史密斯机前蹲（翻举握法）",
+      "英文原名": "Smith Front Squat (Clean Grip)",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VqLnf"
+    },
+    {
+      "原库动作 ID": "Smith One Leg Floor Calf Raise",
+      "动作名称": "史密斯机地面单腿提踵",
+      "英文原名": "Smith One Leg Floor Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VsLKU"
+    },
+    {
+      "原库动作 ID": "Smith Seated Shoulder Press",
+      "动作名称": "史密斯机坐姿肩推",
+      "英文原名": "Smith Seated Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8Vsbje"
+    },
+    {
+      "原库动作 ID": "Smith Standing Shoulder Press",
+      "动作名称": "史密斯机站姿肩推",
+      "英文原名": "Smith Standing Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8Vq4Tm"
+    },
+    {
+      "原库动作 ID": "Smith Sumo Deadlift",
+      "动作名称": "史密斯机相扑硬拉",
+      "英文原名": "Smith Sumo Deadlift",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "史密斯机"
+      ],
+      "recordId": "reczz28gbP8VrkFq"
+    },
+    {
+      "原库动作 ID": "Chin-Up",
+      "动作名称": "反握引体向上",
+      "英文原名": "Chin-Up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqCc7"
+    },
+    {
+      "原库动作 ID": "Pike Push-up",
+      "动作名称": "屈髋俯卧撑",
+      "英文原名": "Pike Push-up",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqjSb"
+    },
+    {
+      "原库动作 ID": "Push-up",
+      "动作名称": "俯卧撑",
+      "英文原名": "Push-up",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vrijg"
+    },
+    {
+      "原库动作 ID": "Bird Dog",
+      "动作名称": "鸟狗式",
+      "英文原名": "Bird Dog",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vq2i3"
+    },
+    {
+      "原库动作 ID": "Chest Dip",
+      "动作名称": "双杠臂屈伸（胸部）",
+      "英文原名": "Chest Dip",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vqqu6"
+    },
+    {
+      "原库动作 ID": "Dead Bug",
+      "动作名称": "死虫式",
+      "英文原名": "Dead Bug",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VsGpz"
+    },
+    {
+      "原库动作 ID": "Inverted Row",
+      "动作名称": "反向划船",
+      "英文原名": "Inverted Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vs3Qp"
+    },
+    {
+      "原库动作 ID": "Pull-up",
+      "动作名称": "正握引体向上",
+      "英文原名": "Pull-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqqNK"
+    },
+    {
+      "原库动作 ID": "Side Plank",
+      "动作名称": "侧平板支撑",
+      "英文原名": "Side Plank",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VpzPt"
+    },
+    {
+      "原库动作 ID": "Triceps Dip",
+      "动作名称": "双杠臂屈伸（肱三头肌）",
+      "英文原名": "Triceps Dip",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqYZP"
+    },
+    {
+      "原库动作 ID": "Bulgarian Split Squat",
+      "动作名称": "保加利亚分腿蹲",
+      "英文原名": "Bulgarian Split Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VpZLj"
+    },
+    {
+      "原库动作 ID": "Bodyweight Squat",
+      "动作名称": "自重深蹲",
+      "英文原名": "Bodyweight Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VtFXG"
+    },
+    {
+      "原库动作 ID": "Heel Glute Bridge",
+      "动作名称": "脚跟着地臀桥",
+      "英文原名": "Heel Glute Bridge",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vpw2c"
+    },
+    {
+      "原库动作 ID": "Bench Dip (knees bent)",
+      "动作名称": "屈膝凳上臂屈伸",
+      "英文原名": "Bench Dip (knees bent)",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VszwH"
+    },
+    {
+      "原库动作 ID": "Front Plank",
+      "动作名称": "平板支撑",
+      "英文原名": "Front Plank",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VsxXa"
+    },
+    {
+      "原库动作 ID": "Hanging Straight Leg Raise",
+      "动作名称": "悬垂直腿举腿",
+      "英文原名": "Hanging Straight Leg Raise",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqAOp"
+    },
+    {
+      "原库动作 ID": "Scapula Pull-up",
+      "动作名称": "肩胛引体向上",
+      "英文原名": "Scapula Pull-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VpaRn"
+    },
+    {
+      "原库动作 ID": "Single Leg Calf Raise Off Step",
+      "动作名称": "台阶单腿提踵",
+      "英文原名": "Single Leg Calf Raise Off Step",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vsdfh"
+    },
+    {
+      "原库动作 ID": "Decline Push-Up",
+      "动作名称": "脚抬高俯卧撑",
+      "英文原名": "Decline Push-Up",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqjPS"
+    },
+    {
+      "原库动作 ID": "Decline Crunch",
+      "动作名称": "下斜卷腹",
+      "英文原名": "Decline Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VpmVB"
+    },
+    {
+      "原库动作 ID": "Reverse Crunch",
+      "动作名称": "反向卷腹",
+      "英文原名": "Reverse Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VsSXf"
+    },
+    {
+      "原库动作 ID": "Sumo Squat",
+      "动作名称": "自重相扑深蹲",
+      "英文原名": "Sumo Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqpTO"
+    },
+    {
+      "原库动作 ID": "Incline Push-up",
+      "动作名称": "手抬高俯卧撑",
+      "英文原名": "Incline Push-up",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VtAsA"
+    },
+    {
+      "原库动作 ID": "Single Arm Push-up",
+      "动作名称": "单臂俯卧撑",
+      "英文原名": "Single Arm Push-up",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VtHSU"
+    },
+    {
+      "原库动作 ID": "Single Leg Hip Thrust",
+      "动作名称": "自重单腿臀推",
+      "英文原名": "Single Leg Hip Thrust",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VpnYj"
+    },
+    {
+      "原库动作 ID": "Standing Leg Curl",
+      "动作名称": "站姿自重腿弯举",
+      "英文原名": "Standing Leg Curl",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqJhi"
+    },
+    {
+      "原库动作 ID": "Lunge",
+      "动作名称": "自重弓步蹲",
+      "英文原名": "Lunge",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vpkh4"
+    },
+    {
+      "原库动作 ID": "Oblique Crunch",
+      "动作名称": "斜向卷腹",
+      "英文原名": "Oblique Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VsBEO"
+    },
+    {
+      "原库动作 ID": "Reverse Plank",
+      "动作名称": "反向平板支撑",
+      "英文原名": "Reverse Plank",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vrk98"
+    },
+    {
+      "原库动作 ID": "Ring Dip",
+      "动作名称": "吊环臂屈伸",
+      "英文原名": "Ring Dip",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VrgMS"
+    },
+    {
+      "原库动作 ID": "Sit-Up",
+      "动作名称": "仰卧起坐",
+      "英文原名": "Sit-Up",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VsqfF"
+    },
+    {
+      "原库动作 ID": "Step-up",
+      "动作名称": "自重登台阶",
+      "英文原名": "Step-up",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VsNMy"
+    },
+    {
+      "原库动作 ID": "Walking Lunge",
+      "动作名称": "自重行走弓步蹲",
+      "英文原名": "Walking Lunge",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VtDBR"
+    },
+    {
+      "原库动作 ID": "Kneeling Push-up",
+      "动作名称": "跪姿俯卧撑",
+      "英文原名": "Kneeling Push-up",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VpeyY"
+    },
+    {
+      "原库动作 ID": "Pull-up (negative)",
+      "动作名称": "离心引体向上",
+      "英文原名": "Pull-up (negative)",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VrPgI"
+    },
+    {
+      "原库动作 ID": "Wide Grip Pull-Up",
+      "动作名称": "宽握引体向上",
+      "英文原名": "Wide Grip Pull-Up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vq2j1"
+    },
+    {
+      "原库动作 ID": "Push-up (wall)",
+      "动作名称": "靠墙俯卧撑",
+      "英文原名": "Push-up (wall)",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqQay"
+    },
+    {
+      "原库动作 ID": "Split Squats",
+      "动作名称": "自重分腿蹲",
+      "英文原名": "Split Squats",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vqr2x"
+    },
+    {
+      "原库动作 ID": "Lying Leg Raise",
+      "动作名称": "仰卧举腿",
+      "英文原名": "Lying Leg Raise",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqTxo"
+    },
+    {
+      "原库动作 ID": "Triceps Dip Floor",
+      "动作名称": "地面反撑臂屈伸",
+      "英文原名": "Triceps Dip Floor",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VrfoR"
+    },
+    {
+      "原库动作 ID": "Ring Pull-up",
+      "动作名称": "吊环引体向上",
+      "英文原名": "Ring Pull-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VrvCI"
+    },
+    {
+      "原库动作 ID": "Standing Calf Raise",
+      "动作名称": "站姿自重提踵",
+      "英文原名": "Standing Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VrNHI"
+    },
+    {
+      "原库动作 ID": "Weighted Chin-up",
+      "动作名称": "负重反握引体向上",
+      "英文原名": "Weighted Chin-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VpX9e"
+    },
+    {
+      "原库动作 ID": "Weighted Pull-up",
+      "动作名称": "负重引体向上",
+      "英文原名": "Weighted Pull-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqVxB"
+    },
+    {
+      "原库动作 ID": "Cossack Squat",
+      "动作名称": "哥萨克深蹲",
+      "英文原名": "Cossack Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VqKhB"
+    },
+    {
+      "原库动作 ID": "Hanging Oblique Knee Raise",
+      "动作名称": "悬垂斜向举膝",
+      "英文原名": "Hanging Oblique Knee Raise",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VsIug"
+    },
+    {
+      "原库动作 ID": "Hollow Hold",
+      "动作名称": "中空支撑",
+      "英文原名": "Hollow Hold",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vrxgp"
+    },
+    {
+      "原库动作 ID": "Lateral Step-up",
+      "动作名称": "侧向登台阶",
+      "英文原名": "Lateral Step-up",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VsHiG"
+    },
+    {
+      "原库动作 ID": "Reverse Plank on Elbows",
+      "动作名称": "肘撑反向平板支撑",
+      "英文原名": "Reverse Plank on Elbows",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VpPLL"
+    },
+    {
+      "原库动作 ID": "Russian Twist",
+      "动作名称": "俄罗斯转体",
+      "英文原名": "Russian Twist",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vurqd"
+    },
+    {
+      "原库动作 ID": "Side Lunge",
+      "动作名称": "侧弓步蹲",
+      "英文原名": "Side Lunge",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VtTbe"
+    },
+    {
+      "原库动作 ID": "Pull-up (neutral grip)",
+      "动作名称": "对握引体向上",
+      "英文原名": "Pull-up (neutral grip)",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vwkp4"
+    },
+    {
+      "原库动作 ID": "Archer Pull-up",
+      "动作名称": "弓箭手引体向上",
+      "英文原名": "Archer Pull-up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vwld3"
+    },
+    {
+      "原库动作 ID": "Single Leg Glute Bridge with External Rotation",
+      "动作名称": "单腿臀桥加髋外旋",
+      "英文原名": "Single Leg Glute Bridge with External Rotation",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "髋外旋肌群"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VuhIq"
+    },
+    {
+      "原库动作 ID": "Hollow Rock",
+      "动作名称": "中空摇摆",
+      "英文原名": "Hollow Rock",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vvc61"
+    },
+    {
+      "原库动作 ID": "Lying Knee Raise",
+      "动作名称": "仰卧屈膝举腿",
+      "英文原名": "Lying Knee Raise",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VuTzz"
+    },
+    {
+      "原库动作 ID": "Decline Sit-up",
+      "动作名称": "下斜仰卧起坐",
+      "英文原名": "Decline Sit-up",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vwq0s"
+    },
+    {
+      "原库动作 ID": "Pause Squat",
+      "动作名称": "暂停深蹲",
+      "英文原名": "Pause Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vw5k0"
+    },
+    {
+      "原库动作 ID": "Side Plank Leg Lift",
+      "动作名称": "侧平板支撑抬腿",
+      "英文原名": "Side Plank Leg Lift",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vv1it"
+    },
+    {
+      "原库动作 ID": "Standing Hip Abduction",
+      "动作名称": "站姿自重髋外展",
+      "英文原名": "Standing Hip Abduction",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "髋外展肌群",
+        "臀中肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VuCzD"
+    },
+    {
+      "原库动作 ID": "Standing Hip Adduction",
+      "动作名称": "站姿自重髋内收",
+      "英文原名": "Standing Hip Adduction",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "髋内收肌群"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8VtQfD"
+    },
+    {
+      "原库动作 ID": "Tuck Crunch",
+      "动作名称": "抱膝卷腹",
+      "英文原名": "Tuck Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "自重"
+      ],
+      "recordId": "reczz28gbP8Vvq5k"
+    },
+    {
+      "原库动作 ID": "Band Squat",
+      "动作名称": "弹力带深蹲",
+      "英文原名": "Band Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VvaLe"
+    },
+    {
+      "原库动作 ID": "Band Assisted Pull-Up",
+      "动作名称": "弹力带辅助引体向上",
+      "英文原名": "Band Assisted Pull-Up",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VwsAV"
+    },
+    {
+      "原库动作 ID": "Band Face Pull",
+      "动作名称": "弹力带面拉",
+      "英文原名": "Band Face Pull",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌后束"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VuhnE"
+    },
+    {
+      "原库动作 ID": "Band Pull Apart",
+      "动作名称": "弹力带水平拉开",
+      "英文原名": "Band Pull Apart",
+      "训练部位": [
+        "背",
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌后束",
+        "菱形肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VwheQ"
+    },
+    {
+      "原库动作 ID": "Resistance Band Horizontal Pallof Press",
+      "动作名称": "弹力带帕洛夫抗旋转推举",
+      "英文原名": "Resistance Band Horizontal Pallof Press",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8Vv9JO"
+    },
+    {
+      "原库动作 ID": "Band bent over row",
+      "动作名称": "俯身弹力带划船",
+      "英文原名": "Band bent over row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8Vvbbw"
+    },
+    {
+      "原库动作 ID": "Band Deadlift",
+      "动作名称": "弹力带硬拉",
+      "英文原名": "Band Deadlift",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VuQII"
+    },
+    {
+      "原库动作 ID": "Band Lateral Raise",
+      "动作名称": "弹力带侧平举",
+      "英文原名": "Band Lateral Raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8Vtc9G"
+    },
+    {
+      "原库动作 ID": "Band Chest Fly",
+      "动作名称": "弹力带夹胸",
+      "英文原名": "Band Chest Fly",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8Vtl78"
+    },
+    {
+      "原库动作 ID": "Band front raise",
+      "动作名称": "弹力带前平举",
+      "英文原名": "Band front raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VtfSt"
+    },
+    {
+      "原库动作 ID": "Band Single Arm Shoulder Press",
+      "动作名称": "弹力带单臂肩推",
+      "英文原名": "Band Single Arm Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8Vw1vY"
+    },
+    {
+      "原库动作 ID": "Band Bent Over Lat Pulldown",
+      "动作名称": "俯身弹力带高位下拉",
+      "英文原名": "Band Bent Over Lat Pulldown",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VvZL8"
+    },
+    {
+      "原库动作 ID": "Band front lateral raise",
+      "动作名称": "弹力带斜前平举",
+      "英文原名": "Band front lateral raise",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌中束"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8Vu2A0"
+    },
+    {
+      "原库动作 ID": "Band One Arm Twisting Seated Row",
+      "动作名称": "坐姿弹力带单臂转体划船",
+      "英文原名": "Band One Arm Twisting Seated Row",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹斜肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VwMed"
+    },
+    {
+      "原库动作 ID": "Band Overhead Single Arm Triceps Extension",
+      "动作名称": "弹力带单臂过顶臂屈伸",
+      "英文原名": "Band Overhead Single Arm Triceps Extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VuRsr"
+    },
+    {
+      "原库动作 ID": "Band overhead triceps extension",
+      "动作名称": "弹力带过顶臂屈伸",
+      "英文原名": "Band overhead triceps extension",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8Vx6qS"
+    },
+    {
+      "原库动作 ID": "Band Seated Leg Extension",
+      "动作名称": "坐姿弹力带腿屈伸",
+      "英文原名": "Band Seated Leg Extension",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VxQKa"
+    },
+    {
+      "原库动作 ID": "Band straight back seated row",
+      "动作名称": "坐姿弹力带划船（背部挺直）",
+      "英文原名": "Band straight back seated row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VuOiB"
+    },
+    {
+      "原库动作 ID": "Resistance Band Glute Bridge",
+      "动作名称": "弹力带臀桥",
+      "英文原名": "Resistance Band Glute Bridge",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VtP00"
+    },
+    {
+      "原库动作 ID": "Resistance Band Hip Thrust",
+      "动作名称": "弹力带臀推",
+      "英文原名": "Resistance Band Hip Thrust",
+      "训练部位": [
+        "臀"
+      ],
+      "主要肌群明细": [
+        "臀大肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VtzMv"
+    },
+    {
+      "原库动作 ID": "Resistance Band Leg Curl",
+      "动作名称": "弹力带腿弯举",
+      "英文原名": "Resistance Band Leg Curl",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbP8VwnHw"
+    },
+    {
+      "原库动作 ID": "Resistance Band Overhead Shoulder Press",
+      "动作名称": "弹力带过顶肩推",
+      "英文原名": "Resistance Band Overhead Shoulder Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbPATCigb"
+    },
+    {
+      "原库动作 ID": "Resistance Band Push-Up",
+      "动作名称": "弹力带俯卧撑",
+      "英文原名": "Resistance Band Push-Up",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbPATAjyQ"
+    },
+    {
+      "原库动作 ID": "Resistance Band Triceps Pushdown",
+      "动作名称": "弹力带肱三头肌下压",
+      "英文原名": "Resistance Band Triceps Pushdown",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱三头肌"
+      ],
+      "器械": [
+        "弹力带"
+      ],
+      "recordId": "reczz28gbPATBTEx"
+    },
+    {
+      "原库动作 ID": "Kettlebell Goblet Squat",
+      "动作名称": "壶铃杯式深蹲",
+      "英文原名": "Kettlebell Goblet Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATDofG"
+    },
+    {
+      "原库动作 ID": "Kettlebell Swing",
+      "动作名称": "壶铃摇摆",
+      "英文原名": "Kettlebell Swing",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATCA5C"
+    },
+    {
+      "原库动作 ID": "Kettlebell One Arm Swing",
+      "动作名称": "壶铃单臂摇摆",
+      "英文原名": "Kettlebell One Arm Swing",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATBxe1"
+    },
+    {
+      "原库动作 ID": "Kettlebell Windmill",
+      "动作名称": "壶铃风车",
+      "英文原名": "Kettlebell Windmill",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATB9va"
+    },
+    {
+      "原库动作 ID": "Kettlebell Gorilla Row",
+      "动作名称": "壶铃交替俯身划船（大猩猩划船）",
+      "英文原名": "Kettlebell Gorilla Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "上背肌群"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATAY7Y"
+    },
+    {
+      "原库动作 ID": "Kettlebell Front Squat",
+      "动作名称": "壶铃前蹲",
+      "英文原名": "Kettlebell Front Squat",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATAcfD"
+    },
+    {
+      "原库动作 ID": "Kettlebell Romanian Deadlift",
+      "动作名称": "壶铃罗马尼亚硬拉",
+      "英文原名": "Kettlebell Romanian Deadlift",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腘绳肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATAtZ1"
+    },
+    {
+      "原库动作 ID": "Kettlebell Biceps Curl",
+      "动作名称": "壶铃弯举",
+      "英文原名": "Kettlebell Biceps Curl",
+      "训练部位": [
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "肱二头肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATBlqV"
+    },
+    {
+      "原库动作 ID": "Kettlebell One Arm Floor Press",
+      "动作名称": "壶铃单臂地板卧推",
+      "英文原名": "Kettlebell One Arm Floor Press",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATDcS2"
+    },
+    {
+      "原库动作 ID": "Kettlebell One Arm Snatch",
+      "动作名称": "壶铃单臂抓举",
+      "英文原名": "Kettlebell One Arm Snatch",
+      "训练部位": [
+        "肩",
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌",
+        "三角肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATDLQh"
+    },
+    {
+      "原库动作 ID": "Kettlebell Backward Lunge",
+      "动作名称": "壶铃后撤弓步蹲",
+      "英文原名": "Kettlebell Backward Lunge",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌",
+        "臀大肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATCR9q"
+    },
+    {
+      "原库动作 ID": "Kettlebell Clean and Press",
+      "动作名称": "壶铃翻举接推举",
+      "英文原名": "Kettlebell Clean and Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATD1dq"
+    },
+    {
+      "原库动作 ID": "Kettlebell Farmers Carry",
+      "动作名称": "壶铃农夫行走",
+      "英文原名": "Kettlebell Farmers Carry",
+      "训练部位": [
+        "背",
+        "手臂"
+      ],
+      "主要肌群明细": [
+        "前臂肌群",
+        "斜方肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATEAWm"
+    },
+    {
+      "原库动作 ID": "Kettlebell Strict Press",
+      "动作名称": "壶铃严格推举",
+      "英文原名": "Kettlebell Strict Press",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATC3hM"
+    },
+    {
+      "原库动作 ID": "Kettlebell Sumo Squat",
+      "动作名称": "壶铃相扑深蹲",
+      "英文原名": "Kettlebell Sumo Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATEIuQ"
+    },
+    {
+      "原库动作 ID": "Kettlebell deadlift",
+      "动作名称": "壶铃硬拉",
+      "英文原名": "Kettlebell deadlift",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATBVqp"
+    },
+    {
+      "原库动作 ID": "Kettlebell Standing Calf Raise",
+      "动作名称": "站姿壶铃提踵",
+      "英文原名": "Kettlebell Standing Calf Raise",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "腓肠肌",
+        "比目鱼肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATDz7f"
+    },
+    {
+      "原库动作 ID": "Kettlebell Single Leg Deadlift",
+      "动作名称": "壶铃单腿硬拉",
+      "英文原名": "Kettlebell Single Leg Deadlift",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATCbsL"
+    },
+    {
+      "原库动作 ID": "Kettlebell Suitcase Deadlift",
+      "动作名称": "壶铃单侧提箱式硬拉",
+      "英文原名": "Kettlebell Suitcase Deadlift",
+      "训练部位": [
+        "臀",
+        "腿"
+      ],
+      "主要肌群明细": [
+        "臀大肌",
+        "腘绳肌"
+      ],
+      "器械": [
+        "壶铃"
+      ],
+      "recordId": "reczz28gbPATC1QM"
+    },
+    {
+      "原库动作 ID": "Push-Up Medicine Ball",
+      "动作名称": "药球俯卧撑",
+      "英文原名": "Push-Up Medicine Ball",
+      "训练部位": [
+        "胸"
+      ],
+      "主要肌群明细": [
+        "胸大肌"
+      ],
+      "器械": [
+        "其他器械"
+      ],
+      "recordId": "reczz28gbPATDoGC"
+    },
+    {
+      "原库动作 ID": "Weighted Crunch",
+      "动作名称": "负重卷腹",
+      "英文原名": "Weighted Crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "其他器械"
+      ],
+      "recordId": "reczz28gbPATAoFp"
+    },
+    {
+      "原库动作 ID": "Weighted Russian Twist",
+      "动作名称": "负重俄罗斯转体",
+      "英文原名": "Weighted Russian Twist",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "其他器械"
+      ],
+      "recordId": "reczz28gbPATAsAo"
+    },
+    {
+      "原库动作 ID": "Suspender Row",
+      "动作名称": "悬挂带划船",
+      "英文原名": "Suspender Row",
+      "训练部位": [
+        "背"
+      ],
+      "主要肌群明细": [
+        "背阔肌",
+        "上背肌群"
+      ],
+      "器械": [
+        "其他器械"
+      ],
+      "recordId": "reczz28gbPATB2BD"
+    },
+    {
+      "原库动作 ID": "Wheel Rollout",
+      "动作名称": "健腹轮滚动",
+      "英文原名": "Wheel Rollout",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "其他器械"
+      ],
+      "recordId": "reczz28gbPATBjKt"
+    },
+    {
+      "原库动作 ID": "Suspender Face Pull",
+      "动作名称": "悬挂带面拉",
+      "英文原名": "Suspender Face Pull",
+      "训练部位": [
+        "肩"
+      ],
+      "主要肌群明细": [
+        "三角肌后束"
+      ],
+      "器械": [
+        "其他器械"
+      ],
+      "recordId": "reczz28gbPATCWT9"
+    },
+    {
+      "原库动作 ID": "Weighted decline crunch",
+      "动作名称": "负重下斜卷腹",
+      "英文原名": "Weighted decline crunch",
+      "训练部位": [
+        "核心"
+      ],
+      "主要肌群明细": [
+        "腹直肌"
+      ],
+      "器械": [
+        "其他器械"
+      ],
+      "recordId": "reczz28gbPATC55j"
+    },
+    {
+      "原库动作 ID": "Weighted Sissy Squat",
+      "动作名称": "负重西斯深蹲",
+      "英文原名": "Weighted Sissy Squat",
+      "训练部位": [
+        "腿"
+      ],
+      "主要肌群明细": [
+        "股四头肌"
+      ],
+      "器械": [
+        "其他器械"
+      ],
+      "recordId": "reczz28gbPATDyfq"
+    }
+  ],
+  "muscles": [
+    "三角肌",
+    "三角肌中束",
+    "三角肌前束",
+    "三角肌后束",
+    "上背肌群",
+    "全身（综合活动）",
+    "冈下肌",
+    "前臂肌群",
+    "小圆肌",
+    "斜方肌",
+    "比目鱼肌",
+    "竖脊肌",
+    "股四头肌",
+    "肩胛下肌",
+    "肱三头肌",
+    "肱二头肌",
+    "背阔肌",
+    "胫骨前肌",
+    "胸大肌",
+    "腓肠肌",
+    "腘绳肌",
+    "腹斜肌",
+    "腹横肌",
+    "腹直肌",
+    "臀中肌",
+    "臀大肌",
+    "臀肌",
+    "菱形肌",
+    "足底肌群",
+    "颈部肌群",
+    "髋内收肌群",
+    "髋外展肌群",
+    "髋外旋肌群",
+    "髋屈肌"
+  ],
+  "filterField": "主要肌群明细"
+}
